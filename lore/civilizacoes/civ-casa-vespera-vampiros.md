@@ -5,7 +5,8 @@ category: "civilizacoes"
 status: "provisorio"
 visibility: "public"
 nature: "fact"
-summary: "Potência aristocrática dos vampiros dividida entre o governo linhagístico da Casa Véspera, a força armada da Guarda Carmesim e os dissidentes Filhos do Crepúsculo, condicionada pelo ciclo solar e noturno."
+editorial_tier: "em-revisao"
+summary: "Potência aristocrática dos vampiros dividida entre a Casa Véspera, a Guarda Carmesim e os Filhos do Crepúsculo; preservada na íntegra na Fase 1 enquanto a Seção 16 da v0.5 avalia sua substituição ou coexistência com os Eterianos."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
   species:
@@ -24,16 +25,19 @@ tags:
 related_ids:
   - "evt-queda-da-coroa"
   - "mag-energia-ancestral-e-barreiras"
+  - "civ-eterianos"
 game_refs:
   - game: "card-game"
     ref_id: "faction:vampire"
     role: "Facção jogável no card game (Conde Noctis e Drácula)"
 sources:
   - "sources/biblia-do-universo-v0.1.md"
+  - "sources/biblia-do-universo-v0.5.md"
   - "previa/code/narrative-cinco-coroas.js"
   - "ricsclf/cronicas-da-arena/index.html"
 open_questions:
-  - "Decisão conjunta Paulo + Ricardo (D5): manter 'Drácula' como título/lenda canônica na Casa Véspera ou renomear para um nome original do universo?"
+  - "Revisão v0.5 Seção 16 (D9): aprovar em conjunto se os Eterianos substituirão os Vampiros como facção noturna jogável (herdando/adaptando mecânicas), ou se Vampiros permanecem como povo secundário, criatura ou facção ativa."
+  - "Decisão conjunta Paulo + Ricardo (D5): manter 'Drácula' como título/lenda canônica na Casa Véspera ou renomear caso a facção permaneça."
   - "Explicitar como cidades da Casa Véspera mitigam o ciclo solar (06h–17:59) na arquitetura civil."
 updated_at: "2026-12-13"
 ---

@@ -38,7 +38,25 @@
       "canon_id": "civ-velaria-coroa-humana",
       "visibility": "public",
       "status": "provisorio",
-      "notes": "Mapeamento provisório condicionado à definição D2 (época pré-Queda vs reino humano pós-Queda)."
+      "notes": "Ambientação confirmada na v0.5 dentro do Reino Humano; data exata e relação institucional seguem pendentes em D2."
+    },
+    {
+      "game_entity_id": "rpg:culto-solar",
+      "game_entity_name": "Tradição Solar no Reino Humano",
+      "entity_type": "religion",
+      "canon_id": "rel-culto-solar",
+      "visibility": "public",
+      "status": "provisorio",
+      "notes": "Pilar cultural público da preservação no Reino Humano (aspectos ocultos permanecem restritos em camada privada)."
+    },
+    {
+      "game_entity_id": "rpg:ruinas-ancestrais",
+      "game_entity_name": "Ruínas Ancestrais e Regressão Pós-Imperial",
+      "entity_type": "setting",
+      "canon_id": "evt-regressao-tecnologica",
+      "visibility": "public",
+      "status": "provisorio",
+      "notes": "Base para a missão inicial de resgate prevista na revisão gradual da v0.5 Seção 20."
     },
     {
       "game_entity_id": "rpg:secret-barreira",

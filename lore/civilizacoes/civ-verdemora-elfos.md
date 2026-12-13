@@ -5,7 +5,8 @@ category: "civilizacoes"
 status: "provisorio"
 visibility: "public"
 nature: "fact"
-summary: "Potência élfica das Florestas de Verdemora que controla a extração e o fluxo do Elixir, organizada entre as Sentinelas de Verdemora, o Círculo Alquímico e a dissidência da Ordem da Raiz Partida."
+editorial_tier: "nucleo-ativo"
+summary: "Uma das três grandes potências pós-imperiais no Ano 137: civilização élfica das Florestas de Verdemora detentora de alquimia avançada, controle do Elixir (possível forma refinada da energia ancestral) e leitura dos ciclos naturais e celestes."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
   species:
@@ -26,6 +27,8 @@ related_ids:
   - "evt-grande-calamidade"
   - "loc-vau-da-lua"
   - "mag-energia-ancestral-e-barreiras"
+  - "mag-ressonancia-cosmica"
+  - "civ-orcs"
 perspectives:
   - holder: "Círculo Alquímico"
     status: "provisorio"
@@ -37,10 +40,12 @@ game_refs:
     role: "Facção jogável no card game (Regente Sylvaris e Sentinela Kaelith)"
 sources:
   - "sources/biblia-do-universo-v0.1.md"
+  - "sources/biblia-do-universo-v0.5.md"
   - "previa/code/narrative-cinco-coroas.js"
   - "ricsclf/cronicas-da-arena/index.html"
 open_questions:
-  - "Detalhar o processo de coleta e refino do Elixir de Verdemora e sua eventual ligação com o sistema de MP no RPG."
+  - "Detalhar a relação causal entre a extração do Elixir de Verdemora, a energia ancestral e o agravamento/mitigação da Grande Calamidade."
+  - "Confirmar ou descartar a hipótese editorial v0.5 de que os Orcs descendem de populações élficas transformadas pela energia ancestral."
 updated_at: "2026-12-13"
 ---
 

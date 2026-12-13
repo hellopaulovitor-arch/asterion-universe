@@ -5,7 +5,8 @@ category: "magia"
 status: "provisorio"
 visibility: "public"
 nature: "fact"
-summary: "Síntese pública dos fenômenos mágicos documentados nos dois jogos: a energia ancestral ligada à Grande Calamidade, as barreiras de contenção, o Elixir de Verdemora e o rito local Apressar a Lua."
+editorial_tier: "nucleo-ativo"
+summary: "Síntese pública dos sistemas e manifestações mágicas ligadas à energia ancestral nos dois jogos: contenção por barreiras, alquimia (Elixir de Verdemora), engenharia rúnica, magia biológica, elemental e transformação biológica."
 era: "Trans-era (até Ano 137)"
 tags:
   - "energia-ancestral"
@@ -14,8 +15,10 @@ tags:
   - "apressar-a-lua"
 related_ids:
   - "evt-grande-calamidade"
+  - "mag-ressonancia-cosmica"
   - "civ-verdemora-elfos"
   - "civ-cidadelas-de-ferrolume"
+  - "cre-elementais"
   - "loc-vau-da-lua"
   - "org-os-esquecidos"
 perspectives:
@@ -39,11 +42,12 @@ game_refs:
 sources:
   - "Diretriz editorial Paulo Vitor (2026-12-13)"
   - "sources/biblia-do-universo-v0.1.md"
+  - "sources/biblia-do-universo-v0.5.md"
   - "sources/rpg-historia-2026-12-13.md"
   - "sources/rpg-atributos-e-classes-2026-12-13.md"
 open_questions:
-  - "Unificar ou diferenciar explicitamente a relação causal entre energia ancestral (Calamidade), Elixir de Verdemora (Card Game) e MP/afinidade inata (RPG)."
-  - "Definir o alcance do rito 'Apressar a Lua' fora dos limites da Arena."
+  - "Definir como as seis manifestações da v0.5 (magia biológica, alquimia/Elixir, engenharia arcana, magia elemental, transformação biológica e contenção) correspondem aos custos mecânicos dos dois jogos (Elixir no card game × MP no RPG)."
+  - "Definir o alcance do rito 'Apressar a Lua' fora da Arena e sua compatibilidade caso Lobisomens sejam revisados (Seção 16)."
 updated_at: "2026-12-13"
 ---
 

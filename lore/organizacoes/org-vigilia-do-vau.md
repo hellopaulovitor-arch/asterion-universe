@@ -5,6 +5,7 @@ category: "organizacoes"
 status: "provisorio"
 visibility: "public"
 nature: "fact"
+editorial_tier: "em-revisao"
 summary: "Organização militar da Confederação das Alcateias encarregada de fiscalizar os acordos de travessia no Vau da Lua e fazer cumprir os horários decretados pelo Conselho das Alcateias."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
@@ -27,9 +28,11 @@ game_refs:
     role: "Patrulha e guarda armada da fronteira"
 sources:
   - "sources/biblia-do-universo-v0.1.md"
+  - "sources/biblia-do-universo-v0.5.md"
   - "previa/code/narrative-cinco-coroas.js"
 open_questions:
   - "Formalizar a cadeia de comando entre Maera, Fenris e Luna dentro da Vigília do Vau."
+  - "Compatibilidade v0.5 Seção 16: avaliar impacto na Vigília do Vau caso os Lobisomens sejam reposicionados como povo secundário ou substituídos pelos Orcs no elenco principal."
 updated_at: "2026-12-13"
 ---
 

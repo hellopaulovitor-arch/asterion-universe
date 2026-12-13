@@ -18,16 +18,19 @@ cinco-coroas-universe/
 ├── package.json
 ├── tsconfig.json
 ├── docs/
-│   ├── alinhamento-editorial-paulo-ricardo.md  # Pauta objetiva de aprovação conjunta
-│   ├── auditoria-narrativa.md                  # Auditoria dos 2 projetos + 7 divergências
-│   └── guia-editorial-e-visual.md              # Direção artística mãe e famílias visuais
+│   ├── alinhamento-editorial-paulo-ricardo.md  # Pauta objetiva de aprovação conjunta (D1–D10)
+│   ├── auditoria-narrativa.md                  # Auditoria dos 2 projetos + tensões v0.5
+│   ├── card-design-bible-rfc.md                # Documento inicial de discussão (Q1–Q7)
+│   └── guia-editorial-e-visual.md              # Fantasia pós-apocalíptica arcana & referências
 ├── lore/
 │   ├── cronologia/             # Eventos e marcos temporais (evt-*)
-│   ├── civilizacoes/           # Potências políticas e regiões centrais (civ-*)
+│   ├── civilizacoes/           # Potências, povos e hipóteses (civ-*)
 │   ├── personagens/            # Figuras nomeadas (char-*)
 │   ├── organizacoes/           # Forças militares, conselhos e dissidências (org-*)
 │   ├── geografia/              # Locais, travessias e territórios (loc-*)
-│   └── magia/                  # Sistemas arcanos, recursos e barreiras (mag-*)
+│   ├── magia/                  # Cosmologia (Modelo C), barreiras e ritos (mag-*)
+│   ├── religioes/              # Tradições religiosas e filosóficas (rel-*)
+│   └── criaturas/              # Elementais, dragões e fauna em estudo (cre-*)
 ├── games/
 │   ├── card-game/              # Mapeamento não-invasivo -> ricsclf/cronicas-da-arena
 │   └── rpg/                    # Mapeamento não-invasivo -> ricsclf/rpg-cronicas-da-arena

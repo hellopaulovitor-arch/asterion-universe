@@ -5,6 +5,7 @@ category: "personagens"
 status: "provisorio"
 visibility: "public"
 nature: "fact"
+editorial_tier: "em-revisao"
 summary: "Comandante da Vigília do Vau que controla a passagem pelo Vau da Lua e protagoniza o dilema ético-tático entre proteger uma caravana de elixir e obedecer à reserva militar da meia-noite."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
@@ -30,10 +31,12 @@ game_refs:
     role: "Heroína do piloto Fase 4 do tutorial (21h no Vau da Lua)"
 sources:
   - "sources/biblia-do-universo-v0.1.md"
+  - "sources/biblia-do-universo-v0.5.md"
   - "ricsclf/cronicas-da-arena/index.html"
 open_questions:
   - "Definir como Maera, Fenris (o Alfa) e Luna (a Vigia) convivem na escala de heróis dos Lobisomens."
   - "Padronizar epíteto em UI: 'Guardiã do Vau' (Bíblia) × aparição na Fase 4 do tutorial."
+  - "Compatibilidade v0.5 Seção 16: preservar Maera no tutorial Fase 4 durante a revisão conjunta; só alterar aparência, espécie ou papel após aprovação explícita."
 updated_at: "2026-12-13"
 ---
 

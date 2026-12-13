@@ -47,7 +47,7 @@ test("repositório real valida sem erros e separa export público/privado sem va
   const res = validateCanon(entries, mappings);
 
   assert.equal(res.ok, true, res.errors.join("\n"));
-  assert.ok(res.parsedEntries.length >= 14);
+  assert.ok(res.parsedEntries.length >= 23, `Esperado >= 23 verbetes, recebido ${res.parsedEntries.length}`);
 
   const bundle = buildExports(res.parsedEntries, res.parsedMappings);
   assert.doesNotThrow(() => assertNoPrivateLeak(bundle, res.parsedEntries));
@@ -57,13 +57,34 @@ test("repositório real valida sem erros e separa export público/privado sem va
 
   assert.equal(privateIds.has("mag-verdade-oculta-das-barreiras"), true);
   assert.equal(publicIds.has("mag-verdade-oculta-das-barreiras"), false);
+  assert.equal(publicIds.has("mag-ressonancia-cosmica"), true);
+  assert.equal(publicIds.has("civ-eterianos"), true);
+  assert.equal(publicIds.has("civ-orcs"), true);
 
   const publicSerialized = JSON.stringify({
     canon: bundle.publicCanon,
     games: bundle.publicGamesIndex,
-  });
+  }).toLowerCase();
+  const privateSerialized = JSON.stringify({
+    canon: bundle.privateCanon,
+    games: bundle.privateGamesIndex,
+  }).toLowerCase();
+
   assert.equal(publicSerialized.includes("mag-verdade-oculta-das-barreiras"), false);
-  assert.equal(publicSerialized.includes("PRIVATE:START"), false);
+  assert.equal(publicSerialized.includes("private:start"), false);
+  assert.equal(publicSerialized.includes("crianças com afinidade"), false);
+  assert.equal(publicSerialized.includes("morre pelas mãos do mentor"), false);
+  assert.equal(publicSerialized.includes("destruição consciente do vilarejo"), false);
+
+  assert.equal(privateSerialized.includes("crianças com afinidade"), true);
+  assert.equal(privateSerialized.includes("destruição consciente do vilarejo"), true);
+
+  for (const id of ["rel-culto-solar", "civ-velaria-coroa-humana", "org-os-esquecidos"]) {
+    const pubEntry = bundle.publicCanon.entries.find((e) => e.id === id);
+    assert.ok(pubEntry, `Verbete público ${id} ausente do export`);
+    assert.equal(pubEntry.body.toLowerCase().includes("crianças com afinidade"), false);
+    assert.equal(pubEntry.body.includes("PRIVATE:START"), false);
+  }
 });
 
 test("stripPrivateBlocks remove blocos privados mantendo texto público intacto", () => {

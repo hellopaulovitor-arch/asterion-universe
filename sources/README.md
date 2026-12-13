@@ -7,6 +7,7 @@ Nenhuma divergência entre esses arquivos foi resolvida unilateralmente. Altera�
 | Snapshot local | Origem | Versão / Estado observado | Observação |
 |---|---|---|---|
 | `biblia-do-universo-v0.1.md` | `biblia-do-universo.md` (workspace local do card game) | `v0.1` (`2026-12-12`) | Base de Ano 0 / Ano 137, 5 povos, organizações e piloto Vau da Lua. |
+| `biblia-do-universo-v0.5.md` | Reuniões Paulo Vitor + Ricardo + discussões criativas posteriores | `v0.5` provisória (`2026-12-13`) | Fantasia pós-apocalíptica arcana, Modelo C (Ressonância Cósmica), 3 potências + Eterianos/Orcs + hipóteses e spoilers do RPG (**restrita ao repositório privado**). |
 | `rpg-historia-2026-12-13.md` | `ricsclf/rpg-cronicas-da-arena/historia.md` | `main` (`2026-12-13`) | Arco narrativo da calamidade, barreiras mágicas alimentadas em segredo, Os Esquecidos, mentor e protagonista. |
 | `rpg-atributos-e-classes-2026-12-13.md` | `ricsclf/rpg-cronicas-da-arena/atributos-e-classes.md` | `main` (`2026-12-13`) | Regras numéricas da planilha "rpg turnos": 7 atributos, MP/WIS, Guardião, Ladino, Feiticeiro e Druida. |
 

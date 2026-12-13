@@ -5,7 +5,8 @@ category: "cronologia"
 status: "provisorio"
 visibility: "public"
 nature: "fact"
-summary: "Morte do último soberano sem sucessor reconhecido no Ano 0, precipitando o colapso político de um império já fragilizado pela Grande Calamidade e abrindo a disputa entre as Cinco Coroas."
+editorial_tier: "nucleo-ativo"
+summary: "Morte do último soberano sem sucessor reconhecido no Ano 0, precipitando a fragmentação política do império (Coroa Primordial), a regressão tecnológica e a disputa entre potências sucessoras até o Ano 137."
 era: "Ano 0 (marco zero da era pós-imperial)"
 year_start: 0
 year_end: 0
@@ -15,11 +16,12 @@ tags:
   - "sucessao"
 related_ids:
   - "evt-grande-calamidade"
+  - "evt-regressao-tecnologica"
   - "civ-velaria-coroa-humana"
   - "civ-verdemora-elfos"
+  - "civ-cidadelas-de-ferrolume"
   - "civ-casa-vespera-vampiros"
   - "civ-confederacao-das-alcateias"
-  - "civ-cidadelas-de-ferrolume"
 perspectives:
   - holder: "Versão das cortes sucessoras"
     source_id: "civ-velaria-coroa-humana"
@@ -32,10 +34,12 @@ game_refs:
     role: "Marco temporal fundador (Ano 0 → Ano 137)"
 sources:
   - "sources/biblia-do-universo-v0.1.md"
+  - "sources/biblia-do-universo-v0.5.md"
   - "Diretriz editorial Paulo Vitor (2026-12-13)"
 open_questions:
   - "Qual foi a causa real da morte do último soberano e qual foi sua intenção final?"
-  - "Como conectar formalmente a linha temporal de `rpg-historia-2026-12-13.md` ao Ano 0 ou ao Ano 137?"
+  - "Na v0.5, Humanos, Elfos e Anões são as três principais potências que reivindicam a herança imperial (sem forçar cinco potências pelo nome operacional 'Cinco Coroas'): como calibrar a memória desse título nos dois jogos?"
+  - "Qual é a data exata do RPG (ambientado no Reino Humano) em relação ao Ano 137?"
 updated_at: "2026-12-13"
 ---
 
