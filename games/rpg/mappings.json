@@ -1,0 +1,53 @@
+{
+  "game": "rpg",
+  "repository": "ricsclf/rpg-cronicas-da-arena",
+  "source_ref": "main@2026-12-13",
+  "note": "Referências narrativas para o RPG sem alterar atributos, classes ou balanceamento definidos pelo Ricardo.",
+  "entries": [
+    {
+      "game_entity_id": "rpg:calamidade",
+      "game_entity_name": "A Calamidade e a Falha da Barreira",
+      "entity_type": "event",
+      "canon_id": "evt-grande-calamidade",
+      "visibility": "public",
+      "status": "provisorio",
+      "notes": "Evento de abertura em historia.md conectado à deterioração contínua do continente."
+    },
+    {
+      "game_entity_id": "rpg:os-esquecidos",
+      "game_entity_name": "Os Esquecidos",
+      "entity_type": "organization",
+      "canon_id": "org-os-esquecidos",
+      "visibility": "public",
+      "status": "provisorio",
+      "notes": "Apenas a atuação visível do grupo rebelde é pública; spoilers de liderança permanecem protegidos."
+    },
+    {
+      "game_entity_id": "rpg:mp-e-barreiras",
+      "game_entity_name": "Barreiras, MP e Afinidade Mágica",
+      "entity_type": "magic-system",
+      "canon_id": "mag-energia-ancestral-e-barreiras",
+      "visibility": "public",
+      "status": "provisorio",
+      "notes": "Relação entre MP/afinidade inata (RPG) e Elixir (Card Game) segue em aberto para alinhamento."
+    },
+    {
+      "game_entity_id": "rpg:coroa-e-guarda-real",
+      "game_entity_name": "A Coroa e a Guarda Real (no RPG)",
+      "entity_type": "polity",
+      "canon_id": "civ-velaria-coroa-humana",
+      "visibility": "public",
+      "status": "provisorio",
+      "notes": "Mapeamento provisório condicionado à definição D2 (época pré-Queda vs reino humano pós-Queda)."
+    },
+    {
+      "game_entity_id": "rpg:secret-barreira",
+      "game_entity_name": "Mecanismo Oculto de Sustentação da Barreira",
+      "entity_type": "spoiler-lore",
+      "canon_id": "mag-verdade-oculta-das-barreiras",
+      "visibility": "private",
+      "status": "provisorio",
+      "notes": "Exclusivo da camada privada: sacrifício oculto e papel do mentor/irmã."
+    }
+  ]
+}

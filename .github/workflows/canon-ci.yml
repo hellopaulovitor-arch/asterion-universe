@@ -1,0 +1,32 @@
+name: Validação do Cânone
+
+on:
+  push:
+    branches: ["main", "lore/**", "games/**", "chore/**"]
+  pull_request:
+
+jobs:
+  check-canon:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck, validate, export & anti-leak tests
+        run: npm run check
+
+      - name: Garantir ausência de vazamento nos artefatos públicos
+        run: |
+          test -f dist/public/canon.public.json
+          test -f dist/public/games-index.public.json
+          ! grep -q "mag-verdade-oculta-das-barreiras" dist/public/*.json
+          ! grep -q "PRIVATE:START" dist/public/*.json

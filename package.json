@@ -1,0 +1,23 @@
+{
+  "name": "cinco-coroas-universe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Arquivo das Cinco Coroas — Fonte central oficial do universo compartilhado, cânone, governança editorial e integração entre jogos.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx scripts/validate.ts",
+    "export": "tsx scripts/export.ts",
+    "test": "tsx --test scripts/test-canon.ts",
+    "check": "npm run typecheck && npm run validate && npm run export && npm test"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
