@@ -6,6 +6,22 @@ O formato segue o padrão cronológico de revisão editorial entre **Paulo Vitor
 
 ---
 
+## [0.2.0-provisorio] — 2026-12-13 (Consolidação Provisória Bíblia v0.5 & Card Design Bible RFC)
+
+### Adicionado
+- Snapshot integral `sources/biblia-do-universo-v0.5.md` preservado no repositório privado ao lado da `v0.1` intacta.
+- Suporte de schema a `religioes/` (`rel-*`), `criaturas/` (`cre-*`) e ao campo `editorial_tier` (`nucleo-ativo`, `horizonte-expansao`, `em-revisao`).
+- **9 novos verbetes piloto** (todos `status: provisorio`):
+  - Núcleo ativo: `mag-ressonancia-cosmica` (Modelo C), `evt-regressao-tecnologica`, `rel-culto-solar`, `rel-culto-lunar`, `civ-eterianos`, `civ-orcs`.
+  - Horizonte de expansão (`nature: hypothesis`): `civ-forjados`, `civ-abissais`, `cre-elementais`.
+- Documento inicial de discussão da **Card Design Bible** em `docs/card-design-bible-rfc.md` (`Q1`–`Q7`).
+- Bloqueio determinístico expandido em `assertNoPrivateLeak`, `test-canon.ts` e CI para impedir vazamento de spoilers do RPG nos artefatos públicos.
+
+### Atualizado
+- Constituição editorial (`CANON.md`), guia de direção artística (**fantasia pós-apocalíptica arcana**), auditoria (`D8`–`D10`), pauta Paulo + Ricardo, pontes `games/*/mappings.json` e metadados dos 14 verbetes existentes — preservando integralmente os IDs antigos, mecânicas dos jogos e conteúdos em revisão (`Vampiros`, `Lobisomens`, `Maera`, `Iven`, `Vau da Lua`).
+
+---
+
 ## [0.1.0] — 2026-12-13 (Fundação Narrativa · Fase 1)
 
 ### Adicionado

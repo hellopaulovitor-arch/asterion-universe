@@ -38,7 +38,7 @@
       "canon_id": "civ-casa-vespera-vampiros",
       "visibility": "public",
       "status": "provisorio",
-      "notes": "Heróis em jogo: Conde Noctis e Drácula (nome Drácula pendente de alinhamento D5)."
+      "notes": "Heróis em jogo: Conde Noctis e Drácula. Em revisão na v0.5 Seção 16 (possível substituição temática por Eterianos mantendo mecânicas, pendente D5/D9)."
     },
     {
       "game_entity_id": "faction:werewolf",
@@ -47,7 +47,7 @@
       "canon_id": "civ-confederacao-das-alcateias",
       "visibility": "public",
       "status": "provisorio",
-      "notes": "Heróis em jogo: Fenris e Luna; tutorial Fase 4 protagonizado por Maera."
+      "notes": "Heróis em jogo: Fenris e Luna; tutorial Fase 4 protagonizado por Maera. Em revisão na v0.5 Seção 16 (possível substituição temática por Orcs mantendo mecânicas, pendente D4/D9)."
     },
     {
       "game_entity_id": "faction:dwarf",
@@ -65,7 +65,7 @@
       "canon_id": "char-maera",
       "visibility": "public",
       "status": "provisorio",
-      "notes": "Guardiã do Vau na Bíblia v0.1 e heroína em campo na Fase 4 do tutorial."
+      "notes": "Guardiã do Vau na Bíblia v0.1 e heroína em campo na Fase 4 do tutorial (preservada durante revisão D9)."
     },
     {
       "game_entity_id": "location:tutorial-phase-4",
@@ -74,7 +74,7 @@
       "canon_id": "loc-vau-da-lua",
       "visibility": "public",
       "status": "provisorio",
-      "notes": "Cenário piloto da travessia às 21h antes da janela da meia-noite."
+      "notes": "Cenário piloto da travessia às 21h antes da janela da meia-noite (preservado durante revisão D9)."
     },
     {
       "game_entity_id": "mechanic:elixir-and-clock",
@@ -84,6 +84,15 @@
       "visibility": "public",
       "status": "provisorio",
       "notes": "Mapeamento puramente narrativo; valores e regras permanecem em index.html."
+    },
+    {
+      "game_entity_id": "mechanic:clock-24h",
+      "game_entity_name": "Ciclo Celeste do Relógio Compartilhado (06h–03h)",
+      "entity_type": "cosmology",
+      "canon_id": "mag-ressonancia-cosmica",
+      "visibility": "public",
+      "status": "provisorio",
+      "notes": "Proposta v0.5 Modelo C — fundamentação astrológica arcana das variações diurnas/noturnas sem alterar o balanceamento atual."
     }
   ]
 }

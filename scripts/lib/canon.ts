@@ -369,6 +369,15 @@ export function buildExports(
   };
 }
 
+export const PRIVATE_SPOILER_PHRASES = [
+  "sacrifício oculto",
+  "crianças com afinidade mágica",
+  "crianças utilizadas na manutenção das barreiras",
+  "morre pelas mãos do mentor",
+  "destruição consciente do vilarejo",
+  "destrói conscientemente o vilarejo",
+];
+
 export function assertNoPrivateLeak(
   bundle: CanonExportBundle,
   parsedEntries: ParsedLoreEntry[]
@@ -377,12 +386,21 @@ export function assertNoPrivateLeak(
     canon: bundle.publicCanon,
     games: bundle.publicGamesIndex,
   });
+  const publicLower = publicSerialized.toLowerCase();
 
   if (
     publicSerialized.includes(PRIVATE_START_TAG) ||
     publicSerialized.includes(PRIVATE_END_TAG)
   ) {
     throw new Error("Vazamento detectado no export público: marcadores PRIVATE permaneceram.");
+  }
+
+  for (const phrase of PRIVATE_SPOILER_PHRASES) {
+    if (publicLower.includes(phrase.toLowerCase())) {
+      throw new Error(
+        `Vazamento detectado no export público: expressão confidencial "${phrase}" apareceu na saída pública.`
+      );
+    }
   }
 
   for (const entry of parsedEntries) {
