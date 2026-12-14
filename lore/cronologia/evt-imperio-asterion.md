@@ -70,4 +70,4 @@ A deterioração ambiental comprometia recursos produtivos; as alterações biol
 
 A mesma Coroa que antes preservava a unidade necessária à competição regional passou a enfrentar uma sociedade cuja estabilidade dependia de sistemas cada vez mais interligados. A centralização progressiva enfraqueceu mecanismos de adaptação que haviam contribuído para a prosperidade imperial.
 
-A morte do último soberano sem sucessor reconhecido, no Ano 0, precipitou a desintegração política de uma ordem já fragilizada. A Queda não encerrou a Grande Calamidade: suas consequências permanecem presentes no Ano 137.
+A desintegração política resultou de crises interligadas, movimentos separatistas e pressões externas. O Ano 0 marca a ruptura da autoridade imperial comum; o acontecimento preciso e o papel da sucessão ainda não estão estabelecidos. A Queda não encerrou a Grande Calamidade: suas consequências permanecem presentes no Ano 137.
