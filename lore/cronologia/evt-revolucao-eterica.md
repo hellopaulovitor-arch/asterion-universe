@@ -24,7 +24,7 @@ A exploração do éter transformou a ciência, a produção e a infraestrutura.
 ## Quatro crises interdependentes
 
 - Ambiental: alterações ecológicas e materiais, com riscos e novas possibilidades naturais.
-- Biológica: alterações em organismos e na estabilidade de configurações etéricas.
+- Biológica: transformações de populações humanas e élficas expostas, originando Eterianos e Orcs.
 - Econômica: dependência de infraestrutura e concentração de recursos.
 - Política: centralização crescente e perda de autonomia regional.
 
