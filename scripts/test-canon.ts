@@ -47,7 +47,7 @@ test("repositório real valida sem erros e separa export público/privado sem va
   const res = validateCanon(entries, mappings);
 
   assert.equal(res.ok, true, res.errors.join("\n"));
-  assert.ok(res.parsedEntries.length >= 23, `Esperado >= 23 verbetes, recebido ${res.parsedEntries.length}`);
+  assert.ok(res.parsedEntries.length >= 28, `Esperado >= 28 verbetes, recebido ${res.parsedEntries.length}`);
 
   const bundle = buildExports(res.parsedEntries, res.parsedMappings);
   assert.doesNotThrow(() => assertNoPrivateLeak(bundle, res.parsedEntries));
@@ -60,6 +60,11 @@ test("repositório real valida sem erros e separa export público/privado sem va
   assert.equal(publicIds.has("mag-ressonancia-cosmica"), true);
   assert.equal(publicIds.has("civ-eterianos"), true);
   assert.equal(publicIds.has("civ-orcs"), true);
+  assert.equal(publicIds.has("fil-cosmognosia"), true);
+  assert.equal(publicIds.has("fil-primeiros-principios"), true);
+  assert.equal(publicIds.has("fil-escolas-de-finalidade"), true);
+  assert.equal(publicIds.has("evt-imperio-asterion"), true);
+  assert.equal(publicIds.has("mag-crise-ontologica"), true);
 
   const publicSerialized = JSON.stringify({
     canon: bundle.publicCanon,

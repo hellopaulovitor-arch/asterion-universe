@@ -13,6 +13,7 @@ export const CategoryEnum = z.enum([
   "magia",
   "religioes",
   "criaturas",
+  "filosofias",
 ]);
 
 export type CanonStatus = z.infer<typeof StatusEnum>;
@@ -30,9 +31,10 @@ export const CATEGORY_PREFIX: Record<CanonCategory, string> = {
   magia: "mag",
   religioes: "rel",
   criaturas: "cre",
+  filosofias: "fil",
 };
 
-export const ID_REGEX = /^(evt|civ|char|org|loc|mag|rel|cre)-[a-z0-9]+(?:-[a-z0-9]+)*$/;
+export const ID_REGEX = /^(evt|civ|char|org|loc|mag|rel|cre|fil)-[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 export const perspectiveSchema = z.object({
   holder: z.string().min(1),

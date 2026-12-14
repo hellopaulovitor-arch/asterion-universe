@@ -17,9 +17,12 @@ tags:
 related_ids:
   - "mag-ressonancia-cosmica"
   - "mag-energia-ancestral-e-barreiras"
+  - "mag-crise-ontologica"
+  - "fil-primeiros-principios"
   - "evt-grande-calamidade"
 sources:
   - "sources/biblia-do-universo-v0.5.md"
+  - "docs/biblia-do-universo-v0.6.md"
 open_questions:
   - "Qual o nível de consciência/inteligência dos Elementais e como surgem a partir da concentração de energia ancestral na matéria?"
   - "Definir o papel dos dragões (estabelecidos na v0.5 preferencialmente como criaturas propriamente ditas, não humanoides draconianos) nas ameaças ambientais ou pactos antigos."

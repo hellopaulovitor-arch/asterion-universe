@@ -18,19 +18,24 @@ cinco-coroas-universe/
 ├── package.json
 ├── tsconfig.json
 ├── docs/
-│   ├── alinhamento-editorial-paulo-ricardo.md  # Pauta objetiva de aprovação conjunta (D1–D10)
-│   ├── auditoria-narrativa.md                  # Auditoria dos 2 projetos + tensões v0.5
+│   ├── alinhamento-editorial-paulo-ricardo.md  # Pauta objetiva de aprovação conjunta (D1–D15)
+│   ├── auditoria-narrativa.md                  # Auditoria dos 2 projetos + tensões v0.5/v0.6
+│   ├── biblia-do-universo-v0.6.md              # Proposta consolidada v0.6 (para deliberação)
 │   ├── card-design-bible-rfc.md                # Documento inicial de discussão (Q1–Q7)
-│   └── guia-editorial-e-visual.md              # Fantasia pós-apocalíptica arcana & referências
+│   ├── guia-editorial-e-visual.md              # Fantasia metafísica pós-imperial & referências
+│   ├── guia-linguistico-e-onomastico.md        # Asterion, Astérico ("Astra te varen") e raízes
+│   ├── relatorio-estrategico-card-game.md      # Estratégia + auditoria real das 135 cartas
+│   └── tratado-dos-primeiros-principios.md     # Ontologia, Primeiros Princípios e incompatibilidades
 ├── lore/
 │   ├── cronologia/             # Eventos e marcos temporais (evt-*)
 │   ├── civilizacoes/           # Potências, povos e hipóteses (civ-*)
 │   ├── personagens/            # Figuras nomeadas (char-*)
 │   ├── organizacoes/           # Forças militares, conselhos e dissidências (org-*)
 │   ├── geografia/              # Locais, travessias e territórios (loc-*)
-│   ├── magia/                  # Cosmologia (Modelo C), barreiras e ritos (mag-*)
+│   ├── magia/                  # Cosmologia (Modelo C), crise ontológica e barreiras (mag-*)
 │   ├── religioes/              # Tradições religiosas e filosóficas (rel-*)
-│   └── criaturas/              # Elementais, dragões e fauna em estudo (cre-*)
+│   ├── criaturas/              # Elementais, dragões e fauna em estudo (cre-*)
+│   └── filosofias/             # Cosmognosia, Primeiros Princípios e escolas de finalidade (fil-*)
 ├── games/
 │   ├── card-game/              # Mapeamento não-invasivo -> ricsclf/cronicas-da-arena
 │   └── rpg/                    # Mapeamento não-invasivo -> ricsclf/rpg-cronicas-da-arena

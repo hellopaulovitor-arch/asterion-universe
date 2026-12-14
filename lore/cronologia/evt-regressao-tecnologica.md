@@ -15,8 +15,10 @@ tags:
   - "ruinas"
   - "regressao"
 related_ids:
+  - "evt-imperio-asterion"
   - "evt-queda-da-coroa"
   - "evt-grande-calamidade"
+  - "fil-cosmognosia"
   - "civ-cidadelas-de-ferrolume"
   - "mag-energia-ancestral-e-barreiras"
 game_refs:
@@ -25,6 +27,7 @@ game_refs:
     role: "Ambientação visual e exploração de ruínas herdadas do antigo império"
 sources:
   - "sources/biblia-do-universo-v0.5.md"
+  - "docs/biblia-do-universo-v0.6.md"
 open_questions:
   - "Mapear quais tecnologias imperiais seguem funcionais sem manutenção plena (ex.: barreiras, observatórios, autômatos antigos) e o que foi completamente perdido."
 updated_at: "2026-12-13"

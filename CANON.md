@@ -24,7 +24,7 @@ Permite que o universo tenha **narradores não confiáveis, propaganda de corte 
 ## 2. Governança e Aprovação Conjunta
 
 - **Aprovação bicameral:** nenhuma mudança estrutural de cronologia, cosmologia, sistema de magia, evento fundador, facção central ou regra do cânone passa para `status: canonico` sem concordância explícita de **Paulo Vitor** e **Ricardo**.
-- **Registro da consolidação v0.5 (`provisorio`):** a síntese de `sources/biblia-do-universo-v0.5.md` combina decisões de duas reuniões entre Paulo e Ricardo, discussões criativas posteriores e a escolha recente de Paulo pelo **Modelo C — Ressonância Cósmica**. Todo o conjunto permanece como `provisorio` até aprovação formal em PR conjunto.
+- **Registro da consolidação v0.5 / v0.6 (`provisorio`):** `sources/biblia-do-universo-v0.5.md` sintetiza duas reuniões entre Paulo e Ricardo + discussões posteriores + escolha de Paulo pelo **Modelo C — Ressonância Cósmica**; `docs/biblia-do-universo-v0.6.md` acrescenta as propostas metafísicas, ontológicas, linguísticas (*Asterion* / *Astérico*), filosóficas (**Cosmognosia**) e estratégicas (auditoria das 135 cartas) para deliberação conjunta. Todo o conjunto permanece como `provisorio` até aprovação formal em PR conjunto.
 - **Autonomia respeitada em paralelo:**
   - Balanceamento numérico, cartas, atributos, classes e mecânicas dos jogos são responsabilidade direta de cada projeto de jogo (com o trabalho de Ricardo preservado nos repositórios originais).
   - Direção visual, experiência do jogador e identidade editorial respeitam o guia visual definido neste repositório.
@@ -34,7 +34,9 @@ Permite que o universo tenha **narradores não confiáveis, propaganda de corte 
 
 ## 3. Identidade, Cosmologia e Premissa Histórica (`provisorio`)
 
-- **Gênero oficial proposto (v0.5):** **fantasia pós-apocalíptica arcana** — civilizações medievais erguidas sobre vestígios tecnológicos e arcanos de um antigo império mais avançado.
+- **Gênero oficial proposto (v0.6):** **fantasia metafísica pós-imperial**, preservando a estética **pós-apocalíptica arcana** — civilizações medievais erguidas sobre os vestígios materiais, rúnicos e intelectuais de um império antigo avançado (**Asterion**, nome provisório; em alinhamento com *Coroa Primordial*).
+- **Tradição de conhecimento e idioma (v0.6 provisório):** **Cosmognosia** (reunindo filosofia, metafísica, lógica, empirismo, astrologia arcana, alquimia e engenharia arcana) e **Astérico** (*"Que os astros te guiem"* / *"Astra te varen"*).
+- **Pluralidade filosófica:** nenhuma espécie inteira deve ser reduzida a uma única ideologia ou religião (`fil-escolas-de-finalidade`).
 - **Nome operacional × marca definitiva:** mantém-se **Guerra das Cinco Coroas** como nome operacional do card game enquanto a identidade definitiva da marca do universo segue como decisão pendente (**D1/D8**), **sem forçar** a existência de cinco potências políticas apenas para justificar o nome atual.
 - **Cosmologia proposta — Modelo C (Ressonância Cósmica):** a energia ancestral permeia o universo e tem intensidade e manifestação moduladas pela interação entre o planeta e os corpos celestes (múltiplas luas ainda em estudo). Leis fundamentais propostas: *Universalidade, Ressonância, Afinidade, Canalização* e *Desequilíbrio*.
 - **Cronologia estrutural proposta:**
@@ -69,8 +71,9 @@ Todo verbete usa um `id` imutável em `kebab-case` com prefixo vinculado à cate
 | `magia` | `mag-` | `mag-ressonancia-cosmica` |
 | `religioes` | `rel-` | `rel-culto-solar` |
 | `criaturas` | `cre-` | `cre-elementais` |
+| `filosofias` | `fil-` | `fil-cosmognosia` |
 
-Prefixos reservados para etapas futuras: `art-` (artefatos), `con-` (conflitos), `fil-` (filosofias). **IDs existentes nunca devem ser renomeados ou apagados sem processo formal de descontinuação.**
+Prefixos reservados para etapas futuras: `art-` (artefatos), `con-` (conflitos). **IDs existentes nunca devem ser renomeados ou apagados sem processo formal de descontinuação.**
 
 ---
 
