@@ -2,7 +2,7 @@
 id: "rel-culto-lunar"
 title: "Culto Lunar"
 category: "religioes"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "perspective"
 editorial_tier: "nucleo-ativo"
@@ -26,10 +26,10 @@ related_ids:
 sources:
   - "sources/biblia-do-universo-v0.5.md"
   - "docs/biblia-do-universo-v0.6.md"
+  - "DEC-009: Culto Lunar eteriano"
 open_questions:
-  - "Se o mundo possuir múltiplas luas (Modelo C), como o Culto Lunar interpreta cada astro?"
-  - "Separar claramente na enciclopédia o Culto Lunar eteriano dos ritos locais de meia-noite ligados ao Vau da Lua caso Vampiros/Lobisomens permaneçam no cenário."
-updated_at: "2026-12-13"
+  - "Se o mundo possuir múltiplas luas (Modelo C · DEC-020), como o Culto Lunar interpreta cada astro?"
+updated_at: "2026-12-14"
 ---
 
 ## Doutrina da transformação

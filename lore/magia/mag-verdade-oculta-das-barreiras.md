@@ -2,11 +2,11 @@
 id: "mag-verdade-oculta-das-barreiras"
 title: "Verdade Oculta das Barreiras e da Calamidade"
 category: "magia"
-status: "provisorio"
+status: "canonico"
 visibility: "private"
-nature: "hypothesis"
+nature: "fact"
 editorial_tier: "nucleo-ativo"
-summary: "Dossiê sigiloso dos criadores: mecanismo oculto de sustentação das barreiras por crianças com afinidade mágica no Reino Humano (RPG), arco do familiar rebelde e revisão gradual da campanha v0.5."
+summary: "Dossiê sigiloso dos criadores: mecanismo oculto de sustentação das barreiras por crianças com afinidade mágica no Reino Humano (RPG), arco dos 3 capítulos, conflito filosófico entre Aldric, irmã e protagonista e queda moral."
 era: "Trans-era / arco confidencial do RPG"
 tags:
   - "secreto"
@@ -19,33 +19,38 @@ related_ids:
   - "civ-velaria-coroa-humana"
   - "rel-culto-solar"
   - "org-os-esquecidos"
+  - "char-aldric"
   - "mag-energia-ancestral-e-barreiras"
 game_refs:
   - game: "rpg"
-    ref_id: "rpg-plot-twist-barreira"
+    ref_id: "rpg:secret-barreira"
     role: "Segredo central da virada narrativa do RPG"
 sources:
   - "sources/rpg-historia-2026-12-13.md"
+  - "sources/rpg-historia-2026-12-14.md"
   - "sources/biblia-do-universo-v0.5.md"
-  - "Diretriz editorial Paulo Vitor (2026-12-13)"
+  - "DEC-006: estrutura dramática do RPG (Paulo + Ricardo)"
 open_questions:
-  - "Os sacrifícios humanos provocam também transformações biológicas ou apenas esgotam a afinidade mágica?"
-  - "A Coroa humana recorre ou cogita sequestrar crianças dotadas de afinidade mágica de outras espécies (ex.: elfos)?"
-  - "Existe alternativa técnica ou alquímica (ex.: Elixir de Verdemora ou engenharia de Ferrolume) ao sacrifício humano para manter as barreiras?"
-  - "Qual é a data exata do RPG dentro do Reino Humano e o desfecho definitivo após a destruição consciente do vilarejo inicial?"
-updated_at: "2026-12-13"
+  - "Os sacrifícios humanos provocam também transformações biológicas além da redução drástica da expectativa de vida?"
+  - "A Coroa humana recorre ou cogita sequestrar crianças dotadas de afinidade mágica de outras espécies?"
+  - "Existe alternativa técnica ou alquímica (hipótese da irmã) ao sacrifício humano para manter as barreiras? (DEC-026)"
+  - "A irmã descobre os motivos reais do reino (o mal ancestral maior) antes de morrer? (DEC-026)"
+  - "Qual é a data exata do RPG dentro do Reino Humano e o desfecho definitivo de Aldric e do protagonista após a destruição consciente do vilarejo inicial? (DEC-023 / DEC-026)"
+updated_at: "2026-12-14"
 ---
 
-## Dossiê Privado — Não Expor aos Jogadores
+## Dossiê Privado — Filtro de Exportação (`visibility: private`)
 
-Este documento consolida verdades e hipóteses **confidenciais** reservadas exclusivamente aos criadores (**Paulo Vitor** e **Ricardo**) e agentes autorizados de desenvolvimento. **Nenhuma parte deste conteúdo deve ser publicada na enciclopédia pública nem em textos públicos dos jogos.**
+Este documento consolida verdades **confidenciais** da campanha do RPG (`ricsclf/rpg-cronicas-da-arena/historia.md@7625c89`) reservadas aos criadores (**Paulo Vitor** e **Ricardo**) e agentes autorizados. **Nunca deve integrar exports públicos (`dist/public/`) nem textos públicos dos jogos.** *(Nota operacional `DEC-008`: enquanto o repositório permanecer público no GitHub para colaboração, o isolamento é garantido apenas nos builds exportados; privatizar ou separar antes do lançamento em `DEC-027`.)*
 
-### 1. O segredo da proteção do Reino Humano (`rpg-historia-2026-12-13.md` + v0.5)
-- Na v0.5, o RPG situa-se dentro do **Reino Humano**, preservando os acontecimentos centrais originais do Ricardo com ritmo narrativo mais gradual.
-- A barreira mágica apresentada à população como escudo protetor contra os monstros da calamidade **não se sustenta sozinha**.
-- A **Coroa** e a **ordem de magos** mantêm a barreira utilizando **crianças dotadas de afinidade mágica** em sacrifício oculto — prática justificada internamente pelo Culto Solar como necessidade de sobrevivência coletiva.
-- O grupo rebelde **Os Esquecidos**, caçado oficialmente como ameaça, atua para resgatar e proteger essas crianças — e é liderado pela irmã (ou irmão mais velho) do protagonista.
-- Na proposta original preservada, o familiar morre pelas mãos do mentor (comandante da Guarda Real), levando o protagonista à vingança calculada e à **destruição consciente do vilarejo** onde cresceu.
+### 1. O segredo da proteção do Reino Humano (`historia.md@7625c89` + `v0.5`)
+- Na `v0.5` e `v0.7`, o RPG situa-se no **Reino Humano**, preservando integralmente os acontecimentos centrais escritos por Ricardo com ritmo gradual antes da virada.
+- A ordem de magos (financiada e respeitada pela Coroa) recolhe crianças com afinidade mágica excepcional sob o pretexto de educação e treinamento, mas na verdade **extrai a energia vital delas**, reduzindo drasticamente sua expectativa de vida.
+- **Enfraquecimento real da barreira:** resgatar as crianças provoca consequências reais no mundo — a barreira enfraquece, surgem novas criaturas, ocorrem alterações mágicas e ruínas despertam. A hipótese da irmã é que os criadores originais da barreira não usavam sacrifícios humanos e que a prática surgiu depois da perda do saber antigo.
+- **Revelação guardada para muito mais tarde:** o reino tem um motivo real — o sacrifício das crianças protege a humanidade de um **mal ancestral maior**. **Comandante Aldric** só descobriu esse segredo ao tornar-se comandante (antes não conhecia), e a irmã não conhece os motivos do reino.
 
-### 2. Ritmo gradual e conexões em desenvolvimento (v0.5 Seção 20)
-- Antes da revelação central, o jogador cumprirá mais missões, construirá vínculos e visitará outras civilizações — incluindo uma missão inicial prevista envolvendo o resgate de uma menina em **ruínas ancestrais**, apresentando a estética pós-apocalíptica arcana.
+### 2. Arco dos 3 Capítulos, Conflito dos Três e Queda Moral
+- Nos **Capítulos 1 e 2**, os dois irmãos órfãos aventuram-se juntos sob liderança de **Aldric** (a irmã mais velha é **ladina**). Somente no **Capítulo 3** a irmã desaparece ao libertar crianças e funda **Os Esquecidos**.
+- Ao caçar Os Esquecidos, o protagonista enfrenta a líder e descobre ser a própria irmã; após investigar provas, une-se a ela e lutam juntos até uma batalha contra forças do reino lideradas por **Aldric**, em que a irmã **morre pelas mãos dele**.
+- **Conflito filosófico dos três:** **Irmã** (*nenhuma vida inocente deve ser sacrificada*) × **Aldric** (*algumas vidas devem ser sacrificadas para salvar milhares*) × **Protagonista pós-queda** (*qualquer sacrifício é aceitável para destruir o sistema que tirou sua irmã*).
+- **Queda sem poder desconhecido nem fúria cega:** o protagonista torna-se frio, lúcido e estrategista e executa a **destruição consciente do vilarejo** onde cresceu (onde fez amizades e ajudava as pessoas), mesmo podendo reconsiderar — adotando na prática a mesma lógica utilitarista do mentor que odeia.

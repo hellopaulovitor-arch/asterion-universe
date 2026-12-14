@@ -2,11 +2,11 @@
 id: "char-maera"
 title: "Maera, Guardiã do Vau"
 category: "personagens"
-status: "provisorio"
+status: "descontinuado"
 visibility: "public"
 nature: "fact"
-editorial_tier: "em-revisao"
-summary: "Comandante da Vigília do Vau que controla a passagem pelo Vau da Lua e protagoniza o dilema ético-tático entre proteger uma caravana de elixir e obedecer à reserva militar da meia-noite."
+editorial_tier: "descontinuado"
+summary: "REGISTRO HISTÓRICO DESCONTINUADO (DEC-001): Maera, Guardiã do Vau (personagem lobisomem da v0.1 e do piloto Fase 4 do tutorial). Mantida exclusivamente como registro histórico e referência para migração do Tutorial Fase 4 para Os Orcs."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
   species:
@@ -34,13 +34,13 @@ sources:
   - "sources/biblia-do-universo-v0.5.md"
   - "ricsclf/cronicas-da-arena/index.html"
 open_questions:
-  - "Definir como Maera, Fenris (o Alfa) e Luna (a Vigia) convivem na escala de heróis dos Lobisomens."
-  - "Padronizar epíteto em UI: 'Guardiã do Vau' (Bíblia) × aparição na Fase 4 do tutorial."
-  - "Compatibilidade v0.5 Seção 16: preservar Maera no tutorial Fase 4 durante a revisão conjunta; só alterar aparência, espécie ou papel após aprovação explícita."
-updated_at: "2026-12-13"
+  - "Definir qual heroína ou líder Orc assumirá ou adaptará a Fase 4 do tutorial no futuro (DEC-016), mantendo intacto o roteiro pedagógico do relógio (21h → 00h)."
+updated_at: "2026-12-14"
 ---
 
-## Perfil e conflito dramático
+> **Registro histórico descontinuado (`DEC-001`):** personagem pertencente aos Lobisomens, oficialmente descontinuados do universo ativo. Preservado sem apagamento para memória da `v0.1` e planejamento da Fase 4 em [`docs/plano-migracao-narrativa-card-game.md`](../../docs/plano-migracao-narrativa-card-game.md).
+
+## Perfil e conflito dramático (histórico)
 
 **Maera** comanda a **Vigília do Vau** no posto de travessia do **Vau da Lua**. Sua autoridade depende de manter o equilíbrio entre os acordos locais com mercadores e as ordens estratégicas do **Conselho das Alcateias**.
 

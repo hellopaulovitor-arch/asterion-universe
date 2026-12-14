@@ -2,7 +2,7 @@
 id: "civ-velaria-coroa-humana"
 title: "Velária e a Legião da Coroa"
 category: "civilizacoes"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "fact"
 editorial_tier: "nucleo-ativo"
@@ -30,11 +30,11 @@ related_ids:
   - "evt-regressao-tecnologica"
   - "rel-culto-solar"
   - "mag-ressonancia-cosmica"
-  - "loc-vau-da-lua"
   - "org-os-esquecidos"
+  - "char-aldric"
 perspectives:
   - holder: "Conselho Solar e Legião da Coroa"
-    status: "provisorio"
+    status: "canonico"
     visibility: "public"
     claim: "A paz prometida após a Queda exige mobilização permanente e controle das antigas estradas reais."
 game_refs:
@@ -46,10 +46,11 @@ sources:
   - "sources/biblia-do-universo-v0.5.md"
   - "previa/code/narrative-cinco-coroas.js"
   - "ricsclf/cronicas-da-arena/index.html"
+  - "DEC-002: Humanos como uma das 3 grandes potências políticas"
 open_questions:
-  - "Na v0.5, o RPG passa a se situar explicitamente no Reino Humano (Velária/Coroa humana); definir se ocorre no Ano 137 ou antes e como a Guarda Real e a Irmandade dos Sem-Coroa/Os Esquecidos se relacionam."
-  - "Confirmar se o Reino Humano mantém denominação 'Velária' ou outro nome canônico para a capital/estado."
-updated_at: "2026-12-13"
+  - "Definir a data exata do RPG (situado no Reino Humano) em relação ao Ano 137 e compatibilizar a linha do tempo de Comandante Aldric (DEC-023)."
+  - "Confirmar se o Reino Humano mantém denominação 'Velária' ou outro nome definitivo (DEC-025) e como se ligam Os Esquecidos e a Irmandade dos Sem-Coroa (DEC-026)."
+updated_at: "2026-12-14"
 ---
 
 ## Panorama político e visual
@@ -63,8 +64,9 @@ Na arquitetura herdada da **v0.1**, esse poder se expressa pelo **Conselho Solar
 Aço uniforme de campanha, bronze escovado, estruturas defensivas erguidas sobre ruínas imperiais e heráldica solar/imperial restaurada; dissidentes empregam equipamento reaproveitado com brasões raspados.
 
 <!-- PRIVATE:START -->
-## Conflito Moral Oculto (Restrito aos Criadores — v0.5 Seção 7)
+## Conflito Moral Oculto (Restrito aos Criadores — v0.5 S.7 + `historia.md@7625c89`)
 
-- A Coroa e a ordem de magos alimentam e mantêm as barreiras que protegem o reino sacrificando em segredo crianças com afinidade mágica, justificando a prática como necessária à sobrevivência coletiva.
-- Permanece em discussão entre Paulo e Ricardo: (a) se ocorre sequestro de crianças de outras espécies; (b) se os sacrifícios geram transformações biológicas; (c) se são de fato indispensáveis ou se existem alternativas ocultas.
+- A Coroa e a ordem de magos recolhem crianças com afinidade mágica excepcional sob pretexto de educação/treinamento e extrai a energia vital delas para manter a barreira — reduzindo drasticamente sua expectativa de vida.
+- O sacrifício tem um motivo real: a barreira enfraquece de fato quando crianças são resgatadas, e a proteção resguarda a humanidade de um mal ancestral maior (revelação tardia ignorada por grande parte da corte e pelos Esquecidos).
+- Permanece em discussão entre Paulo e Ricardo (`DEC-026`): (a) se ocorre sequestro de crianças de outras espécies; (b) se existem alternativas viáveis ao sacrifício.
 <!-- PRIVATE:END -->

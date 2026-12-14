@@ -1,7 +1,7 @@
 {
   "game": "rpg",
   "repository": "ricsclf/rpg-cronicas-da-arena",
-  "source_ref": "main@2026-12-13",
+  "source_ref": "main@7625c89",
   "note": "Referências narrativas para o RPG sem alterar atributos, classes ou balanceamento definidos pelo Ricardo.",
   "entries": [
     {
@@ -10,8 +10,26 @@
       "entity_type": "event",
       "canon_id": "evt-grande-calamidade",
       "visibility": "public",
+      "status": "canonico",
+      "notes": "Evento de abertura em historia.md conectado à deterioração contínua do continente (DEC-005 / DEC-006)."
+    },
+    {
+      "game_entity_id": "rpg:aldric",
+      "game_entity_name": "Comandante Aldric (Mentor)",
+      "entity_type": "character",
+      "canon_id": "char-aldric",
+      "visibility": "public",
+      "status": "canonico",
+      "notes": "Mesmo herói humano do Card Game que salva e cria os dois irmãos no RPG (historia.md@7625c89 · DEC-006)."
+    },
+    {
+      "game_entity_id": "rpg:vale-disputado",
+      "game_entity_name": "O Vale Disputado (Capítulo 2)",
+      "entity_type": "location",
+      "canon_id": "loc-vale-disputado",
+      "visibility": "public",
       "status": "provisorio",
-      "notes": "Evento de abertura em historia.md conectado à deterioração contínua do continente."
+      "notes": "Arco preservado; escolha entre Eterianos/Orcs ou alternativa para substituir Vampiros e Lobisomens aberta em DEC-017 (docs/plano-adaptacao-rpg.md)."
     },
     {
       "game_entity_id": "rpg:os-esquecidos",
@@ -19,7 +37,7 @@
       "entity_type": "organization",
       "canon_id": "org-os-esquecidos",
       "visibility": "public",
-      "status": "provisorio",
+      "status": "canonico",
       "notes": "Apenas a atuação visível do grupo rebelde é pública; spoilers de liderança permanecem protegidos."
     },
     {
@@ -37,8 +55,8 @@
       "entity_type": "polity",
       "canon_id": "civ-velaria-coroa-humana",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Ambientação confirmada na v0.5 dentro do Reino Humano; data exata e relação institucional seguem pendentes em D2."
+      "status": "canonico",
+      "notes": "Ambientação confirmada dentro do Reino Humano (DEC-006); data exata e relação institucional seguem pendentes em DEC-023."
     },
     {
       "game_entity_id": "rpg:culto-solar",
@@ -46,7 +64,7 @@
       "entity_type": "religion",
       "canon_id": "rel-culto-solar",
       "visibility": "public",
-      "status": "provisorio",
+      "status": "canonico",
       "notes": "Pilar cultural público da preservação no Reino Humano (aspectos ocultos permanecem restritos em camada privada)."
     },
     {
@@ -55,8 +73,8 @@
       "entity_type": "setting",
       "canon_id": "evt-regressao-tecnologica",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Base para a missão inicial de resgate prevista na revisão gradual da v0.5 Seção 20."
+      "status": "canonico",
+      "notes": "Base para a missão inicial de resgate prevista na revisão gradual da v0.5 Seção 20 e estética pós-apocalíptica arcana."
     },
     {
       "game_entity_id": "rpg:secret-barreira",
@@ -64,8 +82,8 @@
       "entity_type": "spoiler-lore",
       "canon_id": "mag-verdade-oculta-das-barreiras",
       "visibility": "private",
-      "status": "provisorio",
-      "notes": "Exclusivo da camada privada: sacrifício oculto e papel do mentor/irmã."
+      "status": "canonico",
+      "notes": "Exclusivo da camada de exportação privada: extração vital, mal ancestral maior, morte da irmã por Aldric e queda do protagonista (historia.md@7625c89)."
     }
   ]
 }

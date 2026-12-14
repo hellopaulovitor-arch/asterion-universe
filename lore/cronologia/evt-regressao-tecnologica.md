@@ -2,7 +2,7 @@
 id: "evt-regressao-tecnologica"
 title: "Regressão Tecnológica Pós-Imperial"
 category: "cronologia"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "fact"
 editorial_tier: "nucleo-ativo"
@@ -30,7 +30,8 @@ sources:
   - "docs/biblia-do-universo-v0.6.md"
 open_questions:
   - "Mapear quais tecnologias imperiais seguem funcionais sem manutenção plena (ex.: barreiras, observatórios, autômatos antigos) e o que foi completamente perdido."
-updated_at: "2026-12-13"
+  - "DEC-005: regressão tecnológica pós-Queda"
+updated_at: "2026-12-14"
 ---
 
 ## Um mundo medieval sobre escombros avançados

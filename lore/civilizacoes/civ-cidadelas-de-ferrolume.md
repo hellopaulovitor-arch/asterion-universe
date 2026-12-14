@@ -2,7 +2,7 @@
 id: "civ-cidadelas-de-ferrolume"
 title: "Cidadelas de Ferrolume"
 category: "civilizacoes"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "fact"
 editorial_tier: "nucleo-ativo"
@@ -30,7 +30,7 @@ related_ids:
   - "civ-forjados"
 perspectives:
   - holder: "Observadores de fronteira"
-    status: "provisorio"
+    status: "canonico"
     visibility: "public"
     claim: "A reconstrução das cidades pós-Queda financia as mesmas oficinas e estruturas rúnicas que mantêm a guerra rentável."
 game_refs:
@@ -42,10 +42,11 @@ sources:
   - "sources/biblia-do-universo-v0.5.md"
   - "previa/code/narrative-cinco-coroas.js"
   - "ricsclf/cronicas-da-arena/index.html"
+  - "DEC-002: Anões como uma das 3 grandes potências políticas"
 open_questions:
   - "Explorar quanto da tecnologia imperial preservada pelos Anões eles dominam na prática vs operam sem compreender integralmente os princípios originais."
-  - "Verificar possível vínculo dos Anões com observatórios celestes e com a hipótese futura dos Forjados."
-updated_at: "2026-12-13"
+  - "Verificar possível vínculo dos Anões com observatórios celestes e com a hipótese futura dos Forjados (DEC-019)."
+updated_at: "2026-12-14"
 ---
 
 ## Panorama político e engenharia

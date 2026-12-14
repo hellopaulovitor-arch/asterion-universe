@@ -2,11 +2,11 @@
 id: "char-iven"
 title: "Iven"
 category: "personagens"
-status: "provisorio"
+status: "descontinuado"
 visibility: "public"
 nature: "fact"
-editorial_tier: "em-revisao"
-summary: "Mensageiro ligado aos Lobos sem Lua, criado na margem oposta ao Vau da Lua, portador de um salvo-conduto individual assinado antes do novo decreto que restringiu travessias sem vínculo de alcateia."
+editorial_tier: "descontinuado"
+summary: "REGISTRO HISTÓRICO DESCONTINUADO (DEC-001): Iven, mensageiro dos Lobos sem Lua (personagem lobisomem do piloto da v0.1). Preservado exclusivamente como memória histórica após a remoção canônica dos Lobisomens."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
   species:
@@ -27,11 +27,11 @@ sources:
   - "sources/biblia-do-universo-v0.1.md"
   - "sources/biblia-do-universo-v0.5.md"
   - "previa/code/narrative-cinco-coroas.js"
-open_questions:
-  - "Definir quem assinou o salvo-conduto anterior de Iven e o papel futuro dele como personagem ou carta."
-  - "Compatibilidade v0.5 Seção 16: avaliar permanência de Iven e dos Lobos sem Lua se os Lobisomens passarem por reposicionamento editorial."
-updated_at: "2026-12-13"
+open_questions: []
+updated_at: "2026-12-14"
 ---
+
+> **Registro histórico descontinuado (`DEC-001`):** personagem pertencente aos Lobisomens, oficialmente descontinuados do universo ativo. Preservado integralmente como arquivo histórico da `v0.1`.
 
 ## Perfil e vínculo com a fronteira
 

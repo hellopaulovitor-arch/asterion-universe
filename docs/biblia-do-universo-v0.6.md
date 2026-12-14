@@ -1,6 +1,8 @@
-# Bíblia do Universo — v0.6 (`provisorio` · Proposta para Deliberação)
+# Bíblia do Universo — v0.6 (`HISTÓRICO SUPERADO pela v0.7`)
 
-> **Estatuto editorial:** este documento é uma **proposta de consolidação provisória (`status: provisorio`)** elaborada para deliberação conjunta entre **Paulo Vitor** e **Ricardo**. Nenhum conceito novo aqui substitui automaticamente decisões anteriores sem aprovação conjunta em Pull Request, e **nenhuma regra numérica dos jogos é alterada por este texto**.
+> **AVISO DE HIERARQUIA:** este documento é um **registro histórico preservado** da etapa `v0.6`. **Não utilize este arquivo como cânone vigente** — especialmente porque ainda mantinha Vampiros e Lobisomens em estado `em-revisao`, posteriormente **descontinuados por decisão canônica (`DEC-001`)**. Consulte a versão vigente em [`docs/biblia-do-universo-v0.7.md`](./biblia-do-universo-v0.7.md) e [`docs/registro-central-de-decisoes.md`](./registro-central-de-decisoes.md).
+>
+> **Estatuto editorial:** rascunho histórico da deliberação `v0.6` elaborado para discussão conjunta entre **Paulo Vitor** e **Ricardo**. Nenhum conceito aqui substitui automaticamente decisões aprovadas, e **nenhuma regra numérica dos jogos é alterada por este texto**.
 >
 > **Preservação histórica:** permanecem intactos na camada privada `sources/biblia-do-universo-v0.1.md`, `sources/biblia-do-universo-v0.5.md`, `sources/rpg-historia-2026-12-13.md` e `sources/rpg-atributos-e-classes-2026-12-13.md`.
 

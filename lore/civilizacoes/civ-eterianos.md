@@ -2,7 +2,7 @@
 id: "civ-eterianos"
 title: "Os Eterianos"
 category: "civilizacoes"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "fact"
 editorial_tier: "nucleo-ativo"
@@ -31,16 +31,17 @@ related_ids:
   - "civ-velaria-coroa-humana"
 perspectives:
   - holder: "Organização eteriana expansionista"
-    status: "provisorio"
+    status: "canonico"
     visibility: "public"
     claim: "Não somos humanos corrompidos: ultrapassamos os limites antigos, e espalhar a energia da Calamidade é condição necessária para evoluir o mundo."
 sources:
   - "sources/biblia-do-universo-v0.5.md"
   - "docs/biblia-do-universo-v0.6.md"
+  - "DEC-001: descontinuação canônica de Vampiros e Lobisomens"
+  - "DEC-003: Eterianos no núcleo narrativo ativo"
 open_questions:
-  - "Todos os Eterianos apoiam a disseminação da Grande Calamidade, ou existem dissidências internas pacifistas ou isolacionistas?"
-  - "Decisão conjunta Paulo + Ricardo (D9): os Eterianos substituem os Vampiros (Casa Véspera) como facção jogável noturna no card game preservando mecânicas existentes, ou coexistem com eles?"
-updated_at: "2026-12-13"
+  - "Todos os Eterianos apoiam a disseminação da Grande Calamidade, ou existem dissidências internas pacifistas ou isolacionistas? (DEC-026)"
+updated_at: "2026-12-14"
 ---
 
 ## Identidade e sociedade

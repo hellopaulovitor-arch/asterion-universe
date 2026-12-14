@@ -1,6 +1,8 @@
-# Auditoria Narrativa — Fontes dos Dois Projetos (`2026-12-13`)
+# Auditoria Narrativa — Fontes Iniciais dos Dois Projetos (`2026-12-13` · Registro Histórico)
 
-Este documento registra, de forma estritamente factual, as fontes auditadas do **Card Game** e do **RPG**, e consolida **todas as divergências identificadas** sem resolvê-las unilateralmente.
+> **AVISO DE HIERARQUIA:** este arquivo registra a auditoria inicial das etapas `Fase 1`, `v0.5` e `v0.6` e é preservado por rastreabilidade histórica. Para a auditoria **vigente consolidada (v0.7)** — que inclui o snapshot atualizado `historia.md@7625c89` e o encerramento de `D4`/`D5`/`D9` via remoção canônica de Vampiros e Lobisomens (`DEC-001`) — consulte [`docs/auditoria-inconsistencias-narrativas.md`](./auditoria-inconsistencias-narrativas.md) e [`docs/registro-central-de-decisoes.md`](./registro-central-de-decisoes.md).
+
+Este documento registra, de forma estritamente factual, as fontes auditadas do **Card Game** e do **RPG** na data inicial, consolidando as divergências daquele momento sem resolvê-las unilateralmente.
 
 ---
 

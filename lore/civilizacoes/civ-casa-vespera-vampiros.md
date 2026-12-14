@@ -2,11 +2,11 @@
 id: "civ-casa-vespera-vampiros"
 title: "Domínios da Casa Véspera"
 category: "civilizacoes"
-status: "provisorio"
+status: "descontinuado"
 visibility: "public"
 nature: "fact"
-editorial_tier: "em-revisao"
-summary: "Potência aristocrática dos vampiros dividida entre a Casa Véspera, a Guarda Carmesim e os Filhos do Crepúsculo; preservada na íntegra na Fase 1 enquanto a Seção 16 da v0.5 avalia sua substituição ou coexistência com os Eterianos."
+editorial_tier: "descontinuado"
+summary: "REGISTRO HISTÓRICO DESCONTINUADO (DEC-001): antiga potência aristocrática dos vampiros dividida entre a Casa Véspera, a Guarda Carmesim e os Filhos do Crepúsculo. Os vampiros foram removidos do universo ativo por decisão canônica conjunta de Paulo e Ricardo; conteúdo preservado como memória histórica e base de migração para os Eterianos."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
   species:
@@ -36,13 +36,13 @@ sources:
   - "previa/code/narrative-cinco-coroas.js"
   - "ricsclf/cronicas-da-arena/index.html"
 open_questions:
-  - "Revisão v0.5 Seção 16 (D9): aprovar em conjunto se os Eterianos substituirão os Vampiros como facção noturna jogável (herdando/adaptando mecânicas), ou se Vampiros permanecem como povo secundário, criatura ou facção ativa."
-  - "Decisão conjunta Paulo + Ricardo (D5): manter 'Drácula' como título/lenda canônica na Casa Véspera ou renomear caso a facção permaneça."
-  - "Explicitar como cidades da Casa Véspera mitigam o ciclo solar (06h–17:59) na arquitetura civil."
-updated_at: "2026-12-13"
+  - "Executar em ciclo próprio no código de ricsclf/cronicas-da-arena a migração temática das 27 cartas (v1..vs9) e dos heróis (noctis/dracula) para Os Eterianos conforme docs/plano-migracao-narrativa-card-game.md (DEC-016)."
+updated_at: "2026-12-14"
 ---
 
-## Panorama político e sucessão
+> **Registro histórico descontinuado (`DEC-001`):** os **Vampiros** foram oficialmente retirados do universo ativo por decisão canônica dos dois criadores. Este verbete é preservado exclusivamente como memória da `v0.1` e referência de migração para [`civ-eterianos`](./civ-eterianos.md) (ver [`docs/plano-migracao-narrativa-card-game.md`](../../docs/plano-migracao-narrativa-card-game.md)).
+
+## Panorama político e sucessão (histórico)
 
 Na **Casa Véspera**, poder cívico e linhagem se confundem: as mesmas famílias responsáveis por guardar a memória histórica controlam diretamente a sucessão política e as sanções militares da **Guarda Carmesim**.
 

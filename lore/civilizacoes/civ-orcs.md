@@ -2,7 +2,7 @@
 id: "civ-orcs"
 title: "Os Orcs"
 category: "civilizacoes"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "fact"
 editorial_tier: "nucleo-ativo"
@@ -23,16 +23,17 @@ related_ids:
   - "mag-ressonancia-cosmica"
 perspectives:
   - holder: "Hipótese editorial v0.5 (origem biológica)"
-    status: "provisorio"
+    status: "canonico"
     visibility: "public"
     claim: "Os orcs podem descender de populações élficas transformadas pela exposição à energia ancestral, desenvolvendo vigor físico intensificado em períodos noturnos."
 sources:
   - "sources/biblia-do-universo-v0.5.md"
+  - "DEC-001: descontinuação canônica de Vampiros e Lobisomens"
+  - "DEC-003: Orcs no núcleo narrativo ativo"
 open_questions:
-  - "Confirmar se os Orcs são de fato descendentes élficos transformados pela Calamidade ou uma espécie autônoma anterior."
+  - "Confirmar se os Orcs são de fato descendentes élficos transformados pela Calamidade ou uma espécie autônoma anterior (DEC-020)."
   - "Desenvolver organização política, instituições, economia e cultura próprias (sem malignidade inerente)."
-  - "Decisão conjunta Paulo + Ricardo (D9): os Orcs substituem os Lobisomens como facção noturna no card game preservando mecânicas existentes, ou convivem em papéis distintos?"
-updated_at: "2026-12-13"
+updated_at: "2026-12-14"
 ---
 
 ## Organização social e traços em estudo

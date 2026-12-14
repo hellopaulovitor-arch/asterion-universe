@@ -2,11 +2,11 @@
 id: "civ-confederacao-das-alcateias"
 title: "Confederação das Alcateias"
 category: "civilizacoes"
-status: "provisorio"
+status: "descontinuado"
 visibility: "public"
 nature: "fact"
-editorial_tier: "em-revisao"
-summary: "Potência política dos lobisomens estruturada ao redor do Vau da Lua e da Vigília do Vau; preservada integralmente enquanto a Seção 16 da v0.5 avalia coexistência, papel secundário ou eventual substituição pelos Orcs como facção principal."
+editorial_tier: "descontinuado"
+summary: "REGISTRO HISTÓRICO DESCONTINUADO (DEC-001): antiga Confederação das Alcateias (lobisomens) ligada ao Vau da Lua e à Vigília do Vau. Lobisomens foram removidos do universo ativo por decisão canônica conjunta de Paulo e Ricardo; conteúdo preservado como memória histórica e base de migração para os Orcs."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
   species:
@@ -39,12 +39,13 @@ sources:
   - "sources/biblia-do-universo-v0.5.md"
   - "previa/code/narrative-cinco-coroas.js"
 open_questions:
-  - "Revisão v0.5 Seção 16 (D9): decidir em conjunto se os Orcs substituirão os Lobisomens como facção jogável principal (preservando mecânicas de meia-noite), ou se Lobisomens permanecem ativos / como povo regional ou lobos gigantes (Seção 15)."
-  - "Definir como Fenris, o Alfa, e Luna, a Vigia, se posicionam no Conselho das Alcateias e na hierarquia junto à Guardiã Maera."
-updated_at: "2026-12-13"
+  - "Executar em ciclo próprio no código de ricsclf/cronicas-da-arena a migração temática das 27 cartas (w1..ws9), heróis (fenris/luna) e Tutorial Fase 4 (Maera) para Os Orcs conforme docs/plano-migracao-narrativa-card-game.md (DEC-016)."
+updated_at: "2026-12-14"
 ---
 
-## Organização política e costume
+> **Registro histórico descontinuado (`DEC-001`):** os **Lobisomens** foram oficialmente retirados do universo ativo por decisão canônica dos dois criadores. Este verbete é preservado exclusivamente como memória da `v0.1` e referência de migração para [`civ-orcs`](./civ-orcs.md) (ver [`docs/plano-migracao-narrativa-card-game.md`](../../docs/plano-migracao-narrativa-card-game.md)).
+
+## Organização política e costume (histórico)
 
 A **Confederação das Alcateias** articula comunidades ribeirinhas e de fronteira por meio do **Conselho das Alcateias**, órgão civil composto por representantes eleitos. O Conselho negocia e distribui janelas horárias de passagem em rotas críticas — em especial no **Vau da Lua**, entre **Verdemora** e **Velária**.
 

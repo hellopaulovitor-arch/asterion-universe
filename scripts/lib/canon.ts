@@ -373,7 +373,10 @@ export const PRIVATE_SPOILER_PHRASES = [
   "sacrifício oculto",
   "crianças com afinidade mágica",
   "crianças utilizadas na manutenção das barreiras",
+  "extrai a energia vital delas",
+  "mal ancestral maior",
   "morre pelas mãos do mentor",
+  "morre pelas mãos dele",
   "destruição consciente do vilarejo",
   "destrói conscientemente o vilarejo",
 ];

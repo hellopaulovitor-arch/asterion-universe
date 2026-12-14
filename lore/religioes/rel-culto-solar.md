@@ -2,7 +2,7 @@
 id: "rel-culto-solar"
 title: "Culto Solar"
 category: "religioes"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "perspective"
 editorial_tier: "nucleo-ativo"
@@ -26,10 +26,11 @@ related_ids:
 sources:
   - "sources/biblia-do-universo-v0.5.md"
   - "docs/biblia-do-universo-v0.6.md"
+  - "DEC-009: Culto Solar como eixo religioso humano"
 open_questions:
   - "Confirmar o nome litúrgico oficial da instituição religiosa (e se coincide ou coexiste com o Conselho Solar da v0.1)."
   - "Definir o grau de ligação histórica entre o Culto Solar e a suposta tradição astronômica imperial original."
-updated_at: "2026-12-13"
+updated_at: "2026-12-14"
 ---
 
 ## Doutrina e papel social
@@ -41,5 +42,5 @@ Na hipótese comparada entre povos, tanto o **Culto Solar** quanto o **Culto Lun
 <!-- PRIVATE:START -->
 ## Justificativa Oculta das Barreiras (Restrito aos Criadores)
 
-No plano privado do RPG (`sources/biblia-do-universo-v0.5.md` Seção 7), a teologia da preservação e da sobrevivência coletiva é invocada pelas autoridades humanas e pela ordem de magos para justificar internamente o uso de crianças com afinidade mágica na manutenção das barreiras que protegem o reino.
+No plano privado do RPG (`sources/biblia-do-universo-v0.5.md` Seção 7 e `sources/rpg-historia-2026-12-14.md`), a teologia da preservação e da sobrevivência coletiva sustenta internamente a decisão das autoridades e da ordem de magos de recolher crianças com afinidade mágica excepcional e extrair a energia vital delas na manutenção da barreira contra um mal ancestral maior.
 <!-- PRIVATE:END -->

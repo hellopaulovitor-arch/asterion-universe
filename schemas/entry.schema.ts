@@ -3,7 +3,12 @@ import { z } from "zod";
 export const StatusEnum = z.enum(["canonico", "provisorio", "descontinuado"]);
 export const VisibilityEnum = z.enum(["public", "private"]);
 export const NatureEnum = z.enum(["fact", "perspective", "hypothesis"]);
-export const EditorialTierEnum = z.enum(["nucleo-ativo", "horizonte-expansao", "em-revisao"]);
+export const EditorialTierEnum = z.enum([
+  "nucleo-ativo",
+  "horizonte-expansao",
+  "em-revisao",
+  "descontinuado",
+]);
 export const CategoryEnum = z.enum([
   "cronologia",
   "civilizacoes",

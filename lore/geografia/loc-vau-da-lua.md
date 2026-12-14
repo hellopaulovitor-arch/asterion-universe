@@ -2,11 +2,11 @@
 id: "loc-vau-da-lua"
 title: "Vau da Lua"
 category: "geografia"
-status: "provisorio"
+status: "descontinuado"
 visibility: "public"
 nature: "fact"
-editorial_tier: "em-revisao"
-summary: "Travessia estratégica de fronteira entre as florestas de Verdemora e as estradas de Velária, regulada por horários do Conselho das Alcateias e guardada pela Vigília do Vau."
+editorial_tier: "descontinuado"
+summary: "REGISTRO HISTÓRICO DESCONTINUADO (DEC-001): Vau da Lua, travessia estratégica controlada pela antiga Confederação das Alcateias (lobisomens). Preservado como memória histórica da v0.1 e referência para redesignação geográfica/tutorial na migração para os Orcs (DEC-016)."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
   polities:
@@ -34,12 +34,13 @@ sources:
   - "sources/biblia-do-universo-v0.5.md"
   - "previa/code/narrative-cinco-coroas.js"
 open_questions:
-  - "Consolidar na geografia se a arena conhecida nos duelos como 'Pátio do Marco' fica na abordagem sul ou na praça de pedágio do Vau da Lua."
-  - "Compatibilidade v0.5 Seção 16: caso os Lobisomens mudem de papel como facção principal, definir quem assume a custódia do Vau da Lua (sem alterar a Fase 4 do tutorial antes de decisão conjunta)."
-updated_at: "2026-12-13"
+  - "Definir o novo cenário fronteiriço da Fase 4 do tutorial (em conexão com os Orcs ou ruínas pós-imperiais) no escopo de DEC-016."
+updated_at: "2026-12-14"
 ---
 
-## Função geopolítica
+> **Registro histórico descontinuado (`DEC-001`):** cenário vinculado originalmente à Confederação das Alcateias (Lobisomens), oficialmente retirada do universo ativo. Preservado exclusivamente como histórico da `v0.1` e ponte legada do Tutorial Fase 4.
+
+## Função geopolítica (histórico)
 
 O **Vau da Lua** é o principal ponto de travessia da rota entre **Verdemora** e **Velária**. Por ele passam caravanas de **Elixir**, emissários civis, desertores e comboios militares.
 

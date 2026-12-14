@@ -32,5 +32,8 @@ jobs:
           ! grep -iq "PRIVATE:START" dist/public/*.json
           ! grep -iq "crianças com afinidade" dist/public/*.json
           ! grep -iq "crianças utilizadas na manutenção das barreiras" dist/public/*.json
+          ! grep -iq "extrai a energia vital delas" dist/public/*.json
+          ! grep -iq "mal ancestral maior" dist/public/*.json
           ! grep -iq "destruição consciente do vilarejo" dist/public/*.json
           ! grep -iq "morre pelas mãos do mentor" dist/public/*.json
+          ! grep -iq "morre pelas mãos dele" dist/public/*.json
