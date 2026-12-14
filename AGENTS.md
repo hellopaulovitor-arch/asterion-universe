@@ -1,8 +1,18 @@
 # AGENTS.md — Protocolo Permanente de Integridade Narrativa
 
-Você está trabalhando em um projeto pertencente ao **universo compartilhado de Guerra das Cinco Coroas** (compartilhado entre o **Card Game**, o **RPG** e o **Arquivo das Cinco Coroas**).
+Você está trabalhando em um projeto pertencente ao **universo compartilhado de Asterian** (compartilhado entre o **Card Game**, o **RPG** e o **Codex de Asterian**).
 
-Antes de criar, editar ou propor qualquer conteúdo narrativo (cartas, heróis, descrições, diálogos, missões, eventos, locais, UI com lore ou arte), consulte este repositório oficial e siga **todas** as regras abaixo.
+Antes de criar, editar ou propor qualquer conteúdo narrativo (cartas, heróis, descrições, diálogos, missões, eventos, locais, UI com lore ou arte), consulte este repositório oficial obedecendo rigorosamente à **Hierarquia Documental** abaixo e siga **todas** as regras seguintes.
+
+---
+
+## Hierarquia Documental Obrigatória (para Agentes e IAs)
+
+1. **Regras e Constituição:** `AGENTS.md` e `CANON.md`.
+2. **Fonte Vigente do Universo:** `docs/biblia-do-universo-v0.7.md` e `docs/registro-central-de-decisoes.md` (sempre checar o `DEC-xxx` para distinguir `canonico`, `provisorio`, `hipotese`, `em-aberto` e `descontinuado`).
+3. **Verbetes Ativos:** `lore/**/*.md` cujo `status` seja `canonico` ou `provisorio`, mais `games/*/mappings.json`.
+4. **Planos e Auditorias de Apoio:** `docs/auditoria-inconsistencias-narrativas.md`, `docs/matriz-de-rastreabilidade.md`, `docs/plano-adaptacao-rpg.md`, `docs/plano-migracao-narrativa-card-game.md`.
+5. **Acervo Histórico Proibido como Cânone Atual:** **NUNCA** utilize `sources/*`, `docs/biblia-do-universo-v0.6.md`, `docs/auditoria-narrativa.md` ou verbetes com `status: descontinuado` (`Vampiros`, `Lobisomens`, `Maera`, `Iven`, `Vau da Lua`) como cânone vigente do universo ativo.
 
 ---
 
@@ -28,9 +38,9 @@ Antes de criar, editar ou propor qualquer conteúdo narrativo (cartas, heróis, 
    - Crenças de povos, propaganda de cortes, relatos parciais e interpretações históricas devem ser registradas em `perspectives` (ou `nature: perspective`), com identificação do portador (`holder`).
    - Uma perspectiva pode ser `status: canonico` sem ser verdadeira (é canônico *que aquela facção conta aquela versão*).
 
-5. **Não confunda categorias sociológicas**
-   - Separe explicitamente **espécie/raça**, **potência política/nacionalidade**, **cultura**, **religião** e **ideologia** dentro do campo `taxonomy`.
-   - **Expansibilidade:** as *Cinco Coroas* representam cinco grandes potências políticas, **não** a totalidade de espécies ou civilizações do mundo. Novos povos e culturas devem entrar sem invalidar a premissa central.
+5. **Não confunda categorias sociológicas e respeite a estrutura política ativa**
+   - Separe explicitamente **espécie/raça**, **facção jogável**, **potência política/nacionalidade**, **organização**, **cultura**, **religião** e **afinidade energética** (`taxonomy`).
+   - **Estrutura ativa (`DEC-001`–`DEC-004`):** **Humanos**, **Elfos** e **Anões** são as três grandes potências políticas; **Eterianos** e **Orcs** integram o núcleo ativo; **Vampiros e Lobisomens estão oficialmente descontinuados do universo ativo (`DEC-001`)**. O universo permanece aberto para expansão futura sem invalidar a premissa central.
 
 6. **Preservação mecânica e autonomia entre times**
    - As mecânicas numéricas, custos, atributos e regras de balanceamento desenvolvidas pelo Ricardo (como DEF consumível no card game e atributos/classes no RPG) vivem nos repositórios dos jogos e **não devem ser alteradas nem substituídas por este repositório**.
@@ -39,10 +49,10 @@ Antes de criar, editar ou propor qualquer conteúdo narrativo (cartas, heróis, 
 7. **Não resolva divergências unilateralmente**
    - Ao encontrar contradições entre documentos originais (ex.: *Calamidade* vs *Queda*, *Os Esquecidos* vs *Sem-Coroa*, época do RPG, heróis divergentes), registre a dúvida em `open_questions` e em `docs/auditoria-narrativa.md` até decisão conjunta.
 
-8. **Barreira absoluta de visibilidade (`public` × `private`)**
+8. **Barreira de visibilidade (`public` × `private`) e ciência sobre acesso no GitHub**
    - Artigos `visibility: public` e mapeamentos públicos em `games/*/mappings.json` **nunca** podem depender de nem vazar informações de verbetes `visibility: private`.
-   - Spoilers, verdades ocultas dos criadores e conteúdo restrito do RPG ficam em verbetes `visibility: private` ou dentro de `<!-- PRIVATE:START -->` ... `<!-- PRIVATE:END -->`.
-   - Nunca publique conteúdo privado em repositórios abertos, sites públicos, builds estáticos do card game ou índices de busca públicos.
+   - Spoilers, verdades ocultas dos criadores e conteúdo restrito do RPG ficam em verbetes `visibility: private` ou dentro de `<!-- PRIVATE:START -->` ... `<!-- PRIVATE:END -->`, impedidos pela validação/CI de entrar em `dist/public/*.json`.
+   - **Atenção operacional (`DEC-008` / `DEC-027`):** enquanto este repositório estiver configurado como **público** no GitHub para colaboração entre os criadores, `visibility: private` funciona apenas como **filtro editorial de exportação**, não como controle de acesso no GitHub. Nunca publique em builds de jogadores ou enciclopédias públicas conteúdo marcado como `private`, e privatize/separe o cofre antes do lançamento público.
 
 9. **Identificadores permanentes**
    - Use IDs estáveis (`evt-*`, `civ-*`, `char-*`, `org-*`, `loc-*`, `mag-*`). Se um verbete mudar de título no futuro, mantenha o `id` original.
