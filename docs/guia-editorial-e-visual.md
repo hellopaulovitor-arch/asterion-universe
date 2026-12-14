@@ -1,12 +1,12 @@
 # Guia Editorial e de Identidade Visual (`provisorio`)
 
-Este guia consolida a direção artística aprovada provisoriamente na **Bíblia do Universo — v0.5**, unificando estética do mundo, apresentação editorial da futura enciclopédia e linguagem de interface entre o card game e o RPG.
+Este guia consolida a direção artística e editorial aprovada provisoriamente entre a **v0.5** e a **v0.6**, unificando identidade de mundo, futura enciclopédia e interface dos jogos.
 
 ---
 
-## 1. Direção Artística Central: Fantasia Pós-Apocalíptica Arcana
+## 1. Direção Artística Central: Fantasia Metafísica Pós-Imperial (Estética Pós-Apocalíptica Arcana)
 
-O mundo **não** é fantasia medieval genérica nem ficção científica asséptica: é **fantasia pós-apocalíptica arcana** — civilizações medievais erguidas sobre os vestígios arquitetônicos, tecnológicos e mágicos de uma sociedade imperial muito mais avançada que entrou em colapso.
+O mundo **não** é fantasia medieval genérica nem ficção científica asséptica: combina **fantasia metafísica pós-imperial** na profundidade narrativa com **estética pós-apocalíptica arcana** na materialidade visual — civilizações medievais erguidas sobre vestígios monumentais, observatórios celestes e saberes **cosmognósticos** de um império antigo (**Asterion**, provisório) que entrou em colapso.
 
 ### Elementos visuais prioritários (v0.5 Seção 21)
 1. **Ruínas monumentais** de civilizações antigas integradas à paisagem.

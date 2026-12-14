@@ -9,21 +9,23 @@ Este documento registra a abertura de uma nova frente editorial paralela à *Wor
 ## 1. Status Editorial
 
 - **Status:** `provisorio` (proposta para revisão e debate em PR).
-- **Pré-requisito de universo:** articulado com `sources/biblia-do-universo-v0.5.md` e com o **Modelo C — Ressonância Cósmica** (`mag-ressonancia-cosmica`), que ainda aguardam ratificação conjunta.
+- **Pré-requisito de universo:** articulado com `docs/biblia-do-universo-v0.6.md`, `docs/tratado-dos-primeiros-principios.md`, `docs/relatorio-estrategico-card-game.md` (auditoria real das `135` cartas) e com o **Modelo C — Ressonância Cósmica** (`mag-ressonancia-cosmica`), que ainda aguardam ratificação conjunta.
 
 ---
 
 ## 2. Sete Questões Fundamentais em Aberto
 
 ### Q1 — O que as cartas representam dentro do universo?
-- **Opções em estudo:**
+- **Proposta destacada na v0.6 / Relatório Estratégico:** cartas como **possibilidades reais de intervenção no mundo** (*potência* pronta a virar *ato*, em diálogo direto com `docs/tratado-dos-primeiros-principios.md`).
+- **Outras opções em estudo:**
   - *A) Unidades, forças e ritos em tempo real* mobilizados por uma potência em uma escaramuça ou fronteira (como o Vau da Lua);
   - *B) Registros históricos ou memórias de combate* catalogadas pelos cronistas/observadores do Ano 137;
   - *C) Fórmulas arcanas e invocações* canalizadas através da Ressonância Cósmica e de substâncias como o Elixir.
 - **Em aberto:** a escolha define o tom de texto narrativo (*flavor text*), legendas de tipos e nomes de feitiços.
 
 ### Q2 — Quem o jogador representa?
-- **Opções em estudo:**
+- **Proposta articulada à disputa pelo tempo:** um estrategista, cosmognosta ou comandante capaz de mobilizar intervenções no campo e disputar o pulso do relógio compartilhado.
+- **Outras opções em estudo:**
   - *A) O próprio herói escolhido em campo* (ex.: Aldric, Helena, Sylvaris, Kaelith, Maera, Thorgar, Brunhilda) comandando suas tropas diretamente;
   - *B) Um estrategista/comandante externo* ou observador arcano que coordena o herói e suas fileiras;
   - *C) Um estudioso/duelista em jogos de guerra rituais* realizados nas arenas pós-imperiais.

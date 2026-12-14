@@ -16,6 +16,9 @@ tags:
 related_ids:
   - "evt-grande-calamidade"
   - "mag-energia-ancestral-e-barreiras"
+  - "mag-crise-ontologica"
+  - "fil-cosmognosia"
+  - "fil-primeiros-principios"
   - "rel-culto-solar"
   - "rel-culto-lunar"
   - "civ-cidadelas-de-ferrolume"
@@ -36,6 +39,7 @@ game_refs:
     role: "Justificativa cosmológica do relógio compartilhado de 24h"
 sources:
   - "sources/biblia-do-universo-v0.5.md"
+  - "docs/biblia-do-universo-v0.6.md"
   - "Escolha de Paulo Vitor: Modelo C — Ressonância Cósmica (2026-12-13)"
 open_questions:
   - "Confirmar com o Ricardo a aprovação conjunta do Modelo C como eixo cosmológico oficial."

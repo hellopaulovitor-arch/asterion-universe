@@ -20,10 +20,12 @@ tags:
 related_ids:
   - "civ-velaria-coroa-humana"
   - "rel-culto-lunar"
+  - "fil-escolas-de-finalidade"
   - "mag-ressonancia-cosmica"
   - "evt-grande-calamidade"
 sources:
   - "sources/biblia-do-universo-v0.5.md"
+  - "docs/biblia-do-universo-v0.6.md"
 open_questions:
   - "Confirmar o nome litúrgico oficial da instituição religiosa (e se coincide ou coexiste com o Conselho Solar da v0.1)."
   - "Definir o grau de ligação histórica entre o Culto Solar e a suposta tradição astronômica imperial original."

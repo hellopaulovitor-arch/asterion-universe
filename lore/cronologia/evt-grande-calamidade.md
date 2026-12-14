@@ -14,9 +14,11 @@ tags:
   - "barreiras"
 related_ids:
   - "evt-queda-da-coroa"
+  - "evt-imperio-asterion"
   - "evt-regressao-tecnologica"
   - "mag-energia-ancestral-e-barreiras"
   - "mag-ressonancia-cosmica"
+  - "mag-crise-ontologica"
   - "rel-culto-solar"
   - "rel-culto-lunar"
   - "civ-velaria-coroa-humana"
@@ -58,6 +60,7 @@ sources:
   - "sources/biblia-do-universo-v0.1.md"
   - "sources/biblia-do-universo-v0.5.md"
   - "sources/rpg-historia-2026-12-13.md"
+  - "docs/biblia-do-universo-v0.6.md"
 open_questions:
   - "Definir quanto as antigas autoridades da Era Imperial realmente sabiam sobre o risco energético antes da fragmentação."
   - "Confirmar a data exata do arco do RPG (ambientado no Reino Humano) dentro da linha pós-Queda ou próximo ao Ano 137."

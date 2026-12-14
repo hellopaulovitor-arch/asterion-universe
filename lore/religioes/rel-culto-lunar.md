@@ -20,10 +20,12 @@ tags:
 related_ids:
   - "civ-eterianos"
   - "rel-culto-solar"
+  - "fil-escolas-de-finalidade"
   - "mag-ressonancia-cosmica"
   - "evt-grande-calamidade"
 sources:
   - "sources/biblia-do-universo-v0.5.md"
+  - "docs/biblia-do-universo-v0.6.md"
 open_questions:
   - "Se o mundo possuir múltiplas luas (Modelo C), como o Culto Lunar interpreta cada astro?"
   - "Separar claramente na enciclopédia o Culto Lunar eteriano dos ritos locais de meia-noite ligados ao Vau da Lua caso Vampiros/Lobisomens permaneçam no cenário."

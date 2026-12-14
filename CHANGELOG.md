@@ -6,6 +6,21 @@ O formato segue o padrão cronológico de revisão editorial entre **Paulo Vitor
 
 ---
 
+## [0.3.0-provisorio] — 2026-12-13 (Bíblia v0.6 · Metafísica, Cosmognosia, Astérico e Relatório das 135 Cartas)
+
+### Adicionado
+- Proposta editorial `docs/biblia-do-universo-v0.6.md` (`provisorio`) posicionando o universo como **fantasia metafísica pós-imperial** com estética pós-apocalíptica arcana.
+- Documentos especializados em `docs/`:
+  - `docs/tratado-dos-primeiros-principios.md` (Formas, Primeiro Motor Imóvel, Potência e Ato, Causas Finais, Emanação do Uno, Logos/Harmonia das Esferas, essência/matéria/alma/consciência, natureza do Primeiro Princípio em aberto e incompatibilidades filosóficas).
+  - `docs/guia-linguistico-e-onomastico.md` (*Asterion*, idioma *Astérico*, raízes etimológicas, *"Que os astros te guiem"* / *"Astra te varen"* e variações culturais).
+  - `docs/relatorio-estrategico-card-game.md` (auditoria determinística real das `135` cartas de `ricsclf/cronicas-da-arena`, estratégia da disputa pelo tempo, separação taxonômica, cartas como possibilidades de intervenção e preservação total de mecânicas/IDs existentes).
+- Categoria `filosofias` (`fil-`) em `schemas/entry.schema.ts` e **5 novos verbetes piloto** (`provisorio`): `fil-cosmognosia`, `fil-primeiros-principios`, `fil-escolas-de-finalidade`, `evt-imperio-asterion` e `mag-crise-ontologica`.
+
+### Atualizado
+- Links cruzados em `lore/`, índice completo em `README.md`, constituição `CANON.md`, `docs/guia-editorial-e-visual.md`, `docs/card-design-bible-rfc.md`, `docs/auditoria-narrativa.md` (`D11`–`D15`) e `docs/alinhamento-editorial-paulo-ricardo.md` — mantendo intactas todas as versões preservadas em `sources/`, os spoilers protegidos em camada privada e todos os repositórios dos jogos.
+
+---
+
 ## [0.2.0-provisorio] — 2026-12-13 (Consolidação Provisória Bíblia v0.5 & Card Design Bible RFC)
 
 ### Adicionado

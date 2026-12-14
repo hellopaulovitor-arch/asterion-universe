@@ -19,9 +19,12 @@ tags:
 related_ids:
   - "evt-regressao-tecnologica"
   - "mag-ressonancia-cosmica"
+  - "mag-crise-ontologica"
+  - "fil-primeiros-principios"
   - "civ-cidadelas-de-ferrolume"
 sources:
   - "sources/biblia-do-universo-v0.5.md"
+  - "docs/biblia-do-universo-v0.6.md"
 open_questions:
   - "Quem criou originalmente os Forjados na Era Imperial (magos imperiais, ancestrais anões ou outro órgão)?"
   - "Qual é sua fonte real de sustentação energética (solar, rúnica ou ressonância celeste específica)?"

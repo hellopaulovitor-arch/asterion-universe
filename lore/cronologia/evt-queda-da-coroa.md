@@ -15,6 +15,7 @@ tags:
   - "ano-0"
   - "sucessao"
 related_ids:
+  - "evt-imperio-asterion"
   - "evt-grande-calamidade"
   - "evt-regressao-tecnologica"
   - "civ-velaria-coroa-humana"
@@ -35,6 +36,7 @@ game_refs:
 sources:
   - "sources/biblia-do-universo-v0.1.md"
   - "sources/biblia-do-universo-v0.5.md"
+  - "docs/biblia-do-universo-v0.6.md"
   - "Diretriz editorial Paulo Vitor (2026-12-13)"
 open_questions:
   - "Qual foi a causa real da morte do último soberano e qual foi sua intenção final?"
