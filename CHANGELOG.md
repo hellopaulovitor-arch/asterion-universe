@@ -25,3 +25,7 @@ O formato segue o padrão cronológico de revisão editorial entre **Paulo Vitor
   - `magia`: `mag-energia-ancestral-e-barreiras`, `mag-verdade-oculta-das-barreiras` (`visibility: private`)
 - Pontes de referência cruzada para o Card Game (`games/card-game/`) e para o RPG (`games/rpg/`).
 - Workflow CI determinístico em `.github/workflows/canon-ci.yml`.
+
+## [Em revisão] — 2026-12-14
+
+- Propostas públicas provisórias: Império de Asterion, Éter primordial, Revolução Etérica e Transformações etéricas. Revisão conjunta pendente; nenhuma mecânica alterada.
