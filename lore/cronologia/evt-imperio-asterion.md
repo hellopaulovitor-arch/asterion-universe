@@ -40,13 +40,13 @@ A monarquia institucional distinguia a autoridade sobre o conjunto do territóri
 
 A autonomia, entretanto, não equivalia a soberania. Uma região podia experimentar políticas diferentes das de suas vizinhas, mas não reivindicar unilateralmente a ruptura da unidade imperial. Essa distinção permitia concorrência interna e simultaneamente impunha limites à dissidência.
 
-A organização exata dos órgãos imperiais, seus procedimentos de fiscalização e a distribuição formal de competências ainda não estão estabelecidas.
+A sucessão imperial era hereditária, mas dependia de confirmação institucional. A oposição política era proibida, não apenas a ruptura separatista. A autonomia administrativa não conferia liberdade de oposição à Coroa. A composição dos órgãos de confirmação e fiscalização permanece indeterminada.
 
 ## Mérito e circulação de conhecimento
 
 A seleção por mérito permitia aproveitar capacidades desenvolvidas em diferentes tradições culturais. A engenharia anã, as práticas de investigação natural élficas e as tradições administrativas humanas podiam contribuir para empreendimentos comuns. Essas especializações não constituíam destinos obrigatórios de nascimento.
 
-O sistema dependia de identificar talentos e permitir sua circulação entre regiões. Uma descoberta realizada em uma oficina local podia adquirir importância muito além da cidade onde surgira. A existência de oportunidades, contudo, não demonstra que todos os habitantes tivessem acesso igual à formação ou ao prestígio.
+A seleção administrativa combinava mérito e nomeação. O sistema dependia de identificar talentos e permitir sua circulação entre regiões. Uma descoberta realizada em uma oficina local podia adquirir importância muito além da cidade onde surgira. A existência de oportunidades, contudo, não demonstra que todos os habitantes tivessem acesso igual à formação ou ao prestígio.
 
 ## Economia e competição regional
 
@@ -54,7 +54,11 @@ O comércio entre regiões permitia combinar recursos e conhecimentos que nenhum
 
 O benefício institucional da diversidade estava na possibilidade de uma solução fracassar localmente sem comprometer necessariamente todo o sistema. A circulação de práticas bem-sucedidas permitia ao Império aprender com experiências regionais.
 
-As regras monetárias, tributárias, comerciais e de propriedade permanecem objeto de investigação histórica.
+O mercado era relativamente livre, com setores estratégicos sob controle imperial. A delimitação desses setores e as regras monetárias, tributárias e de propriedade permanecem objeto de investigação histórica.
+
+## Cidadania imperial
+
+A cidadania era adquirida mediante requisitos, não concedida automaticamente a todos os habitantes. A origem étnica não definia por si só a função profissional. Os requisitos de cidadania, os direitos dos não cidadãos e as formas de acesso à condição cívica ainda precisam ser definidos.
 
 ## A transformação etérica
 
