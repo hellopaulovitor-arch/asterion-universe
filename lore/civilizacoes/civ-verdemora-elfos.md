@@ -2,10 +2,11 @@
 id: "civ-verdemora-elfos"
 title: "Verdemora e o Círculo Alquímico"
 category: "civilizacoes"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "fact"
-summary: "Potência élfica das Florestas de Verdemora que controla a extração e o fluxo do Elixir, organizada entre as Sentinelas de Verdemora, o Círculo Alquímico e a dissidência da Ordem da Raiz Partida."
+editorial_tier: "nucleo-ativo"
+summary: "Uma das três grandes potências pós-imperiais no Ano 137: civilização élfica das Florestas de Verdemora detentora de alquimia avançada, controle do Elixir (possível forma refinada da energia ancestral) e leitura dos ciclos naturais e celestes."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
   species:
@@ -24,11 +25,12 @@ tags:
 related_ids:
   - "evt-queda-da-coroa"
   - "evt-grande-calamidade"
-  - "loc-vau-da-lua"
   - "mag-energia-ancestral-e-barreiras"
+  - "mag-ressonancia-cosmica"
+  - "civ-orcs"
 perspectives:
   - holder: "Círculo Alquímico"
-    status: "provisorio"
+    status: "canonico"
     visibility: "public"
     claim: "A proteção dos bosques contra a deterioração da Calamidade exige controle rigoroso sobre a circulação do Elixir de Verdemora."
 game_refs:
@@ -37,16 +39,20 @@ game_refs:
     role: "Facção jogável no card game (Regente Sylvaris e Sentinela Kaelith)"
 sources:
   - "sources/biblia-do-universo-v0.1.md"
+  - "sources/biblia-do-universo-v0.5.md"
   - "previa/code/narrative-cinco-coroas.js"
   - "ricsclf/cronicas-da-arena/index.html"
+  - "DEC-002: Elfos como uma das 3 grandes potências políticas"
 open_questions:
-  - "Detalhar o processo de coleta e refino do Elixir de Verdemora e sua eventual ligação com o sistema de MP no RPG."
-updated_at: "2026-12-13"
+  - "Detalhar a relação causal entre a extração do Elixir de Verdemora, a energia ancestral e a Grande Calamidade (DEC-026)."
+  - "Confirmar ou descartar a hipótese editorial v0.5 de que os Orcs descendem de populações élficas transformadas pela energia ancestral (DEC-020)."
+  - "Definir qual heroína elfa do Card Game (Sylvaris ou Kaelith) fecha o Capítulo 1 do RPG e por que lutam (DEC-024)."
+updated_at: "2026-12-14"
 ---
 
 ## Panorama político e recursos
 
-As **Florestas de Verdemora** concentram a origem do **Elixir de Verdemora**, substância vital para pactos políticos, sustento de cercos e rituais de fronteira. A **Sentinelas de Verdemora** defendem o território enquanto o **Círculo Alquímico** decide cotas, preços políticos e quem recebe carregamentos através de pontos como o **Vau da Lua**.
+As **Florestas de Verdemora** concentram a origem do **Elixir de Verdemora**, substância vital para pactos políticos, sustento de cercos e rituais de fronteira. As **Sentinelas de Verdemora** defendem o território enquanto o **Círculo Alquímico** decide cotas e distribuição estratégica do recurso *(nota histórica: referências antigas de escoamento pelo Vau da Lua referem-se à camada descontinuada em `DEC-001`)*.
 
 Essa concentração de poder alimenta atritos internos com a **Ordem da Raiz Partida**, movimento dissidente que questiona a distribuição e o preço ambiental dessa tutela.
 

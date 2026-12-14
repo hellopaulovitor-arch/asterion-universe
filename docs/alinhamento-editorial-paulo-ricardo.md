@@ -1,45 +1,47 @@
-# Alinhamento Editorial — Paulo Vitor & Ricardo
+# Alinhamento Editorial — Paulo Vitor & Ricardo (`v0.7`)
 
-Documento curto de trabalho para alinhar a governança do universo compartilhado entre **Paulo Vitor** e **Ricardo** antes de qualquer promoção do conteúdo atual de `provisorio` para `canonico`.
-
----
-
-## 1. Objetivo deste acordo
-
-Com os dois jogos evoluindo em paralelo (`cronicas-da-arena` e `rpg-cronicas-da-arena`) e mais de uma IA escrevendo texto, código e interface, precisamos de **uma fonte central do universo** (`cinco-coroas-universe`) para evitar que nomes, datas, facções ou regras do mundo entrem em contradição acidental.
+Documento de pauta objetiva para revisão conjunta do Pull Request consolidado `v0.7` entre **Paulo Vitor** e **Ricardo**. Separa com precisão **o que já está decidido**, **o que já foi encerrado por `DEC-001`** e **o que ainda depende de decisão conjunta (`DEC-011` a `DEC-027`)**.
 
 ---
 
-## 2. Como propomos dividir e proteger o trabalho
+## 1. Já Confirmado no Núcleo Canônico (`DEC-001` a `DEC-010`)
 
-| Frente | Responsabilidade e autonomia | O que este repositório faz |
-|---|---|---|
-| **Cânone e regras estruturais do mundo** | **Aprovação conjunta (Paulo + Ricardo)** | Só promove a `canonico` com concordância dos dois. |
-| **Mecânicas, atributos, balanceamento e sistemas** | **Preservado nos jogos (trabalho do Ricardo)** | Apenas referencia IDs e aponta discrepâncias em texto, sem alterar números nem regras de jogo. |
-| **Direção artística, UI/UX e identidade editorial** | **Guia visual unificado (liderado pelo Paulo)** | Define direção pós-imperial (*LoL/LoR* + *Overwatch* + *Universo de LoL*) como referência para ambos os jogos e futura enciclopédia. |
-| **Segredos e spoilers de campanha (RPG)** | **Camada `visibility: private`** | Ficam fora dos artefatos públicos e sites para não vazar surpresas aos jogadores. |
-
----
-
-## 3. Premissa histórica proposta para aprovação conjunta
-
-- **Grande Calamidade** (processo contínuo, ainda ativo): a exploração da energia ancestral causou deterioração ambiental, biológica e mágica; para contê-la, o antigo império passou a depender de estruturas de contenção e barreiras mágicas. A natureza real da Calamidade segue desconhecida pela população.
-- **Queda da Coroa (Ano 0):** a morte do último soberano sem sucessor reconhecido desencadeou o colapso político desse império já fragilizado, abrindo a disputa entre cinco grandes potências (**Cinco Coroas**).
-- **Presente do Card Game:** **Ano 137 após a Queda**.
-- **Expansibilidade:** as Cinco Coroas são **cinco grandes potências políticas**, não a totalidade das espécies, povos ou culturas do mundo.
+- **Remoção definitiva de Vampiros e Lobisomens (`DEC-001`):** tratados como `status: descontinuado` no universo ativo (memória preservada sem apagar o passado nem tocar em código nesta etapa).
+- **Três grandes potências políticas (`DEC-002`):** Humanos, Elfos e Anões.
+- **Núcleo ativo com Eterianos e Orcs (`DEC-003`)** + **separação sociológica e expansibilidade (`DEC-004`)**.
+- **Cronologia estrutural (`DEC-005`):** Grande Calamidade contínua ≠ Queda (`Ano 0`), Regressão Tecnológica e `Ano 137` no Card Game.
+- **Estrutura dramática do RPG (`DEC-006`):** campanha no Reino Humano fiel a `historia.md@7625c89` (Comandante Aldric como mentor, irmãos juntos, 3 capítulos, Os Esquecidos, extração vital e enfraquecimento real da barreira, conflito dos três e queda fria/lúcida do protagonista).
+- **Preservação mecânica (`DEC-007`), Cultos Solar/Lunar e negação de bem×mal absoluto (`DEC-009`), estética pós-apocalíptica arcana (`DEC-010`)**.
+- **Encerradas enquanto dúvida antiga (`D4`, `D5`, `D9`):** Maera, Drácula e a permanência de Vampiros/Lobisomens estão encerrados pela decisão canônica `DEC-001`.
 
 ---
 
-## 4. Sete pontos que dependem de decisão conjunta (Paulo + Ricardo)
+## 2. Lista de Decisões Realmente Pendentes (Paulo + Ricardo)
 
-Todos os verbetes piloto foram registrados como **`status: provisorio`**. Para transformá-los no primeiro bloco canônico, precisamos decidir juntos estes 7 pontos levantados na auditoria:
+Para facilitar a revisão no PR, as pendências reais dividem-se em **dois grupos**:
 
-| # | Tema em aberto | Posição nos arquivos atuais | Pergunta para decidirmos juntos |
+### 2.1 Pendências Imediatas / Críticas (Impactam a Execução nos Jogos)
+
+| ID | Tema pendente | Opções ou proposta na mesa | Documentos de referência |
 |---|---|---|---|
-| **D1** | **Nome oficial do universo** | UI/Bíblia usam *Guerra das Cinco Coroas*; repositórios e `historia.md` usam *Crônicas da Arena*. | *Guerra das Cinco Coroas* é o nome oficial do universo e *Crônicas da Arena* o subtítulo/marca legada de código, ou são títulos separados por jogo? |
-| **D2** | **Época do RPG** | Bíblia coloca a Queda da Coroa no Ano 0 (presente no Ano 137); `rpg/historia.md` fala de "a Coroa" e "Guarda Real" ativas mantendo uma barreira. | O RPG se passa antes da Queda (fim da Era Imperial), ou em um reino específico do Ano 137 (ex.: Velária/Legião) que ainda usa o título "Coroa"? |
-| **D3** | **Grupos rebeldes** | RPG cita **Os Esquecidos**; Bíblia cita **Irmandade dos Sem-Coroa**, **Filhos do Crepúsculo**, **Lobos sem Lua**, etc. | *Os Esquecidos* são uma célula anterior, uma alcunha popular ou uma organização distinta dos movimentos do Ano 137? |
-| **D4** | **Heróis Lobisomens** | Bíblia + Fase 4 do tutorial destacam **Maera, Guardiã do Vau** e **Iven**; `HERO_LIST` tem **Fenris, o Alfa** e **Luna, a Vigia**. | Como os três personagens da Vigília do Vau (*Fenris*, *Luna*, *Maera*) se situam na hierarquia e linha do tempo? |
-| **D5** | **Nome "Drácula"** | `HERO_LIST` traz **Drácula** como herói heroico dos Vampiros, enquanto os demais nomes são originais do cenário. | Mantemos *Drácula* como título/lenda canônica da Casa Véspera ou adotamos um nome próprio original no universo? |
-| **D6** | **Sincronia entre lore e mecânica** | `narrative-cinco-coroas.js` (45d9a27c) descreve efeitos antigos de Luna/Thorgar que Ricardo já rebalanceou em `main` (`febf33d`: DEF consumível). | Acordamos que os textos públicos do universo **não duplicam números de balanceamento** (lendo os dados vivos dos jogos quando aplicável)? |
-| **D7** | **Sistema de magia e estética do RPG** | Card game usa **Elixir** + ciclo solar/lunar 24h; RPG usa **MP** + 4 classes e cita "fantasia medieval" estilo DragonFable. | Como conectamos Elixir (recurso refinado de Verdemora) à afinidade mágica/MP do RPG, e confirmamos **fantasia épica pós-imperial** também para o visual do RPG? |
+| **`DEC-017`** | **Adaptação do Capítulo II do RPG (*O Vale Disputado*) pós-`DEC-001`** | Escolher entre **Alternativa A** (*Eterianos × Orcs*, recomendada), **Alternativa B** (cisão eteriana × fronteira) ou **Alternativa C** (Elfos × Orcs), preservando 100% do dilema e do sistema de reputação de Ricardo. | [`docs/plano-adaptacao-rpg.md`](./plano-adaptacao-rpg.md), [`loc-vale-disputado.md`](../lore/geografia/loc-vale-disputado.md) |
+| **`DEC-023`** | **Data exata do RPG e ponte temporal de Comandante Aldric** | Como posicionar a campanha do RPG em relação ao **Ano 137** do Card Game (já que Aldric é o mesmo personagem nos dois jogos)? Quando Aldric virou comandante e qual seu desfecho final? | [`char-aldric.md`](../lore/personagens/char-aldric.md), [`docs/auditoria-inconsistencias-narrativas.md`](./auditoria-inconsistencias-narrativas.md) |
+| **`DEC-016`** | **Aprovação do Plano de Migração Narrativa do Card Game (`54` cartas, `4` heróis, Tutorial Fases 3–4)** | Ratificar a matriz `v1..vs9` → **Eterianos** e `w1..ws9` → **Orcs**, definir os novos nomes dos 4 heróis sucessores (`noctis`/`dracula`, `fenris`/`luna`) e o substituto de **Maera / Vau da Lua** na Fase 4 do tutorial antes de qualquer alteração no repo do Card Game. | [`docs/plano-migracao-narrativa-card-game.md`](./plano-migracao-narrativa-card-game.md) |
+| **`DEC-011`** | **Ratificação conjunta do Modelo C — Ressonância Cósmica** | Paulo já escolheu o **Modelo C** (astrologia arcana + 5 leis da energia ancestral + justificativa do relógio 24h); falta concordância formal de **Ricardo**. | [`mag-ressonancia-cosmica.md`](../lore/magia/mag-ressonancia-cosmica.md) |
+| **`DEC-024`** | **Heroína elfa que fecha o Capítulo I do RPG** | Escolher entre **Regente Sylvaris**, **Sentinela Kaelith** ou outra figura élfica e definir o motivo dramático do combate final do Cap. I. | [`docs/plano-adaptacao-rpg.md`](./plano-adaptacao-rpg.md) |
+| **`DEC-025`** | **Nomes definitivos do RPG e colisão nominal `Asterion`** | Confirmar os nomes definitivos de reino, vilarejo e irmã (`Lyra, Valedouro, Asterion, Nina` ainda não estão fechados) e arbitrar se **Asterion** fica reservado ao antigo Império (`DEC-014`). | [`docs/auditoria-inconsistencias-narrativas.md`](./auditoria-inconsistencias-narrativas.md) |
+
+### 2.2 Pendências Estruturais de Universo, Metafísica, Estratégia e Segurança
+
+| ID | Tema pendente | Proposta / Questão para deliberar | Documentos de referência |
+|---|---|---|---|
+| **`DEC-022`** | **Identidade definitiva da marca (`D1` / `D8`)** | Como *Guerra das Cinco Coroas* (nome operacional do Card Game) e *Crônicas da Arena* evoluem para uma marca definitiva compatível com **3 grandes potências**. | [`docs/auditoria-inconsistencias-narrativas.md`](./auditoria-inconsistencias-narrativas.md) |
+| **`DEC-012`** | **Fantasia metafísica pós-imperial + Tratado dos Primeiros Princípios** | Aprovar se Formas, Primeiro Motor, Potência/Ato, Causas Finais, Uno e Logos entram como arquitetura ontológica do universo (proposta v0.6). | [`docs/tratado-dos-primeiros-principios.md`](./tratado-dos-primeiros-principios.md) |
+| **`DEC-013`** | **Cosmognosia como tradição intelectual unificada** | Aprovar o nome *Cosmognosia* e seu papel entre Anões, Elfos e Humanos. | [`fil-cosmognosia.md`](../lore/filosofias/fil-cosmognosia.md) |
+| **`DEC-014`** | **Identidade linguística imperial (`Asterion` / `Astérico` / *"Astra te varen"*)** | Aprovar relação *Asterion* × *Coroa Primordial*, saudação e futuras diretrizes onomásticas. | [`docs/guia-linguistico-e-onomastico.md`](./guia-linguistico-e-onomastico.md) |
+| **`DEC-015`** | **Estratégia do Card Game (`Disputa pelo Tempo`) & Card Design Bible (`Q1`–`Q7`)** | Definir o que cartas e jogador representam no mundo, taxonomia futura nas cartas e foco competitivo no relógio sem tocar nas regras atuais. | [`docs/relatorio-estrategico-card-game.md`](./docs/relatorio-estrategico-card-game.md), [`docs/card-design-bible-rfc.md`](./docs/card-design-bible-rfc.md) |
+| **`DEC-018`** | **Grande Calamidade como Crise Ontológica** | Avaliar se entra como explicação profunda do cânone sem complicar o texto dos jogos (`D13`). | [`mag-crise-ontologica.md`](../lore/magia/mag-crise-ontologica.md) |
+| **`DEC-019` / `DEC-020`** | **Horizonte de expansão e hipóteses abertas** | Prioridade e origens de **Forjados**, **Abissais**, **Elementais**, dragões; confirmar ou descartar origem élfica dos **Orcs** e número definitivo de **luas**. | [`civ-forjados.md`](../lore/civilizacoes/civ-forjados.md), [`civ-abissais.md`](../lore/civilizacoes/civ-abissais.md), [`cre-elementais.md`](../lore/criaturas/cre-elementais.md), [`civ-orcs.md`](../lore/civilizacoes/civ-orcs.md) |
+| **`DEC-021`** | **Ideias pontuais não confirmadas do RPG** | Avaliar depois se entram ou não: pingente dos irmãos, escola da irmã, estátua de Aldric, companheiros, finais sugeridos, etc. | [`sources/rpg-historia-2026-12-14.md`](../sources/rpg-historia-2026-12-14.md) |
+| **`DEC-026`** | **Lacunas abertas de mundo, magia e trama (`D3` / `D7` / v0.5)** | (a) *Os Esquecidos* × *Irmandade dos Sem-Coroa*; (b) relação *Elixir* × *MP*; (c) alternativa aos sacrifícios e sequestro de outras espécies; (d) se a irmã descobre o mal ancestral antes de morrer; (e) dissidências eterianas; (f) morte do último soberano e destino final de Aldric/protagonista. | [`org-os-esquecidos.md`](../lore/organizacoes/org-os-esquecidos.md), [`mag-energia-ancestral-e-barreiras.md`](../lore/magia/mag-energia-ancestral-e-barreiras.md), [`mag-verdade-oculta-das-barreiras.md`](../lore/magia/mag-verdade-oculta-das-barreiras.md) |
+| **`DEC-027`** | **Primeiro Princípio (pessoal/divino?) & Privatização pré-lançamento do cofre de spoilers** | Arbitrar estatuto divino/pessoal do Primeiro Princípio e definir o momento em que `cinco-coroas-universe` (e `rpg-cronicas-da-arena`) serão privatizados ou separados antes de divulgação aberta ao público. | [`docs/registro-central-de-decisoes.md`](./registro-central-de-decisoes.md) |

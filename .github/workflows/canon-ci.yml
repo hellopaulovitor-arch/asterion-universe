@@ -28,5 +28,12 @@ jobs:
         run: |
           test -f dist/public/canon.public.json
           test -f dist/public/games-index.public.json
-          ! grep -q "mag-verdade-oculta-das-barreiras" dist/public/*.json
-          ! grep -q "PRIVATE:START" dist/public/*.json
+          ! grep -iq "mag-verdade-oculta-das-barreiras" dist/public/*.json
+          ! grep -iq "PRIVATE:START" dist/public/*.json
+          ! grep -iq "crianças com afinidade" dist/public/*.json
+          ! grep -iq "crianças utilizadas na manutenção das barreiras" dist/public/*.json
+          ! grep -iq "extrai a energia vital delas" dist/public/*.json
+          ! grep -iq "mal ancestral maior" dist/public/*.json
+          ! grep -iq "destruição consciente do vilarejo" dist/public/*.json
+          ! grep -iq "morre pelas mãos do mentor" dist/public/*.json
+          ! grep -iq "morre pelas mãos dele" dist/public/*.json

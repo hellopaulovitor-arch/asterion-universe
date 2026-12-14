@@ -2,10 +2,11 @@
 id: "evt-grande-calamidade"
 title: "A Grande Calamidade"
 category: "cronologia"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "fact"
-summary: "Processo progressivo de deterioração ambiental, biológica e mágica associado à exploração da energia ancestral, contido parcialmente por barreiras e estruturas de contenção e ainda ativo no Ano 137."
+editorial_tier: "nucleo-ativo"
+summary: "Processo contínuo de deterioração ambiental, biológica e mágica desencadeado pela exploração excessiva da energia ancestral, gerando ecossistemas alterados, transformações em seres vivos e dependência crítica de barreiras de contenção até o Ano 137."
 era: "Trans-era (iniciada antes do Ano 0 e ativa no Ano 137)"
 tags:
   - "calamidade"
@@ -13,42 +14,59 @@ tags:
   - "barreiras"
 related_ids:
   - "evt-queda-da-coroa"
+  - "evt-imperio-asterion"
+  - "evt-regressao-tecnologica"
   - "mag-energia-ancestral-e-barreiras"
+  - "mag-ressonancia-cosmica"
+  - "mag-crise-ontologica"
+  - "rel-culto-solar"
+  - "rel-culto-lunar"
   - "civ-velaria-coroa-humana"
   - "civ-verdemora-elfos"
-  - "civ-confederacao-das-alcateias"
+  - "civ-cidadelas-de-ferrolume"
+  - "civ-eterianos"
+  - "civ-orcs"
+  - "char-aldric"
 perspectives:
-  - holder: "Versão humana (Velária / Cortes imperiais)"
+  - holder: "Versão humana (Coroa / Culto Solar)"
     source_id: "civ-velaria-coroa-humana"
-    status: "provisorio"
+    status: "canonico"
     visibility: "public"
-    claim: "A desintegração da ordem imperial e o abandono das antigas rotas agravaram o colapso e romperam as defesas que continham a calamidade."
-  - holder: "Versão dos lobisomens (Confederação das Alcateias)"
-    source_id: "civ-confederacao-das-alcateias"
-    status: "provisorio"
-    visibility: "public"
-    claim: "A calamidade é consequência direta da tentativa imperial e arcana de dominar e cercar os ciclos naturais."
+    claim: "A desintegração da ordem imperial e o abandono das antigas rotas agravaram o colapso e exigem barreiras rígidas de contenção contra a Calamidade."
   - holder: "Versão élfica (Círculo Alquímico de Verdemora)"
     source_id: "civ-verdemora-elfos"
-    status: "provisorio"
+    status: "canonico"
     visibility: "public"
     claim: "A exploração desmedida da energia ancestral rompeu o equilíbrio natural do continente."
+  - holder: "Versão dos Eterianos (Culto Lunar)"
+    source_id: "civ-eterianos"
+    status: "canonico"
+    visibility: "public"
+    claim: "As mutações da Calamidade não representam ruína definitiva, mas um processo necessário de evolução biológica e arcana."
+  - holder: "Registro histórico descontinuado dos lobisomens (v0.1)"
+    source_id: "civ-confederacao-das-alcateias"
+    status: "descontinuado"
+    visibility: "public"
+    claim: "Versão herdada da v0.1 segundo a qual a calamidade resultava de tentar cercar ciclos naturais; descontinuada junto aos Lobisomens em DEC-001."
   - holder: "Dossiê interno dos criadores (armazenado no módulo secreto do RPG)"
-    status: "provisorio"
+    status: "canonico"
     visibility: "private"
-    claim: "No recorte do RPG, a falha de uma barreira mágica permitiu a invasão de monstros; a manutenção dessa barreira pela Coroa e pela ordem de magos envolve sacrifício oculto de jovens com afinidade mágica."
+    claim: "No recorte do RPG, a falha de uma barreira mágica permitiu a invasão de monstros; a manutenção dessa barreira pela Coroa e pela ordem de magos extrai a energia vital de crianças com afinidade mágica para conter um mal ancestral maior."
 game_refs:
   - game: "rpg"
-    ref_id: "rpg-calamidade-e-barreira"
+    ref_id: "rpg:calamidade"
     role: "Conflito de abertura e eixo dramático"
 sources:
   - "Diretriz editorial Paulo Vitor (2026-12-13): relação Calamidade x Queda"
-  - "sources/rpg-historia-2026-12-13.md"
   - "sources/biblia-do-universo-v0.1.md"
+  - "sources/biblia-do-universo-v0.5.md"
+  - "sources/rpg-historia-2026-12-14.md"
+  - "docs/biblia-do-universo-v0.7.md"
 open_questions:
-  - "Confirmar se o surto da barreira descrito em rpg-historia-2026-12-13.md ocorre antes do Ano 0 (Era Imperial final) ou em um reino específico durante os 137 anos pós-Queda."
-  - "Definir o nome canônico da ordem de magos ligada às barreiras no RPG."
-updated_at: "2026-12-13"
+  - "Definir quanto as antigas autoridades da Era Imperial realmente sabiam sobre o risco energético antes da fragmentação (DEC-026)."
+  - "Confirmar a data exata do arco do RPG dentro do Reino Humano em relação ao Ano 137 (DEC-023)."
+  - "Confirmar se os Orcs também emergiram de transformações élficas ligadas à Calamidade (DEC-020)."
+updated_at: "2026-12-14"
 ---
 
 ## O que se observa no mundo
@@ -61,13 +79,13 @@ No presente do **Ano 137**, a Calamidade **permanece ativa**, embora sua origem 
 
 ## Interpretações em disputa
 
-Cada potência política ensina uma leitura interessada sobre o fenômeno — nenhuma delas comprovada como explicação total do universo:
-- **Narrativa humana:** associa o agravamento à perda de unidade imperial e defende medidas permanentes de mobilização.
-- **Narrativa dos lobisomens:** atribui a ruína à tentativa de submeter ritmos naturais e fronteiras vivas.
-- **Narrativa élfica:** aponta o rompimento do equilíbrio causado pela exploração da energia ancestral.
+Cada potência e movimento interpreta o fenômeno conforme seus interesses e vivências — nenhuma delas detém sozinha a explicação completa do universo:
+- **Narrativa humana:** associa o agravamento à perda de unidade imperial e defende medidas permanentes de contenção e preservação.
+- **Narrativa élfica:** aponta o rompimento do equilíbrio natural causado pela exploração excessiva da energia ancestral.
+- **Narrativa eteriana:** enxerga as transformações como superação evolutiva inevitável da condição antiga.
 
 <!-- PRIVATE:START -->
 ## Registro Restrito (Criadores / IAs autorizadas)
 
-A relação exata entre a deterioração da Calamidade, a origem dos monstros que rompem as barreiras em `sources/rpg-historia-2026-12-13.md` e o sistema de sacrifício descrito para o RPG está consolidada na hipótese privada `mag-verdade-oculta-das-barreiras`. Nunca expor em verbetes públicos.
+A relação exata entre a deterioração da Calamidade, a falha da barreira na abertura de `sources/rpg-historia-2026-12-14.md` e o mecanismo que extrai a energia vital delas para conter um mal ancestral maior está consolidada em `mag-verdade-oculta-das-barreiras`. Nunca expor em verbetes públicos.
 <!-- PRIVATE:END -->

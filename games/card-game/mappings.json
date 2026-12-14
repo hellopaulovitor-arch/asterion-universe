@@ -10,8 +10,8 @@
       "entity_type": "timeline",
       "canon_id": "evt-queda-da-coroa",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Marco zero de referência do jogo de cartas (Ano 0 → Ano 137)."
+      "status": "canonico",
+      "notes": "Marco zero de referência do jogo de cartas (Ano 0 → Ano 137 · DEC-005)."
     },
     {
       "game_entity_id": "faction:human",
@@ -19,8 +19,17 @@
       "entity_type": "faction",
       "canon_id": "civ-velaria-coroa-humana",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Heróis em jogo: Comandante Aldric e Inquisidora Helena."
+      "status": "canonico",
+      "notes": "Uma das 3 grandes potências (DEC-002). Heróis em jogo: Comandante Aldric e Inquisidora Helena."
+    },
+    {
+      "game_entity_id": "hero:aldric",
+      "game_entity_name": "Comandante Aldric",
+      "entity_type": "hero",
+      "canon_id": "char-aldric",
+      "visibility": "public",
+      "status": "canonico",
+      "notes": "Mesmo personagem que atua como mentor dos irmãos no RPG (historia.md@7625c89); cronologia exata em aberto (DEC-023)."
     },
     {
       "game_entity_id": "faction:elf",
@@ -28,8 +37,8 @@
       "entity_type": "faction",
       "canon_id": "civ-verdemora-elfos",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Heróis em jogo: Regente Sylvaris e Sentinela Kaelith."
+      "status": "canonico",
+      "notes": "Uma das 3 grandes potências (DEC-002). Heróis em jogo: Regente Sylvaris e Sentinela Kaelith."
     },
     {
       "game_entity_id": "faction:vampire",
@@ -37,8 +46,8 @@
       "entity_type": "faction",
       "canon_id": "civ-casa-vespera-vampiros",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Heróis em jogo: Conde Noctis e Drácula (nome Drácula pendente de alinhamento D5)."
+      "status": "descontinuado",
+      "notes": "DESCONTINUADO no universo ativo (DEC-001). Código vivo preservado por ora; migração planejada de v1..vs9, Noctis e Drácula para Os Eterianos em docs/plano-migracao-narrativa-card-game.md (DEC-016)."
     },
     {
       "game_entity_id": "faction:werewolf",
@@ -46,8 +55,8 @@
       "entity_type": "faction",
       "canon_id": "civ-confederacao-das-alcateias",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Heróis em jogo: Fenris e Luna; tutorial Fase 4 protagonizado por Maera."
+      "status": "descontinuado",
+      "notes": "DESCONTINUADO no universo ativo (DEC-001). Código vivo preservado por ora; migração planejada de w1..ws9, Fenris, Luna e Tutorial Fase 4 para Os Orcs em docs/plano-migracao-narrativa-card-game.md (DEC-016)."
     },
     {
       "game_entity_id": "faction:dwarf",
@@ -55,8 +64,8 @@
       "entity_type": "faction",
       "canon_id": "civ-cidadelas-de-ferrolume",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Heróis em jogo: Thorgar e Brunhilda."
+      "status": "canonico",
+      "notes": "Uma das 3 grandes potências (DEC-002). Heróis em jogo: Thorgar e Brunhilda."
     },
     {
       "game_entity_id": "hero:maera",
@@ -64,8 +73,8 @@
       "entity_type": "hero",
       "canon_id": "char-maera",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Guardiã do Vau na Bíblia v0.1 e heroína em campo na Fase 4 do tutorial."
+      "status": "descontinuado",
+      "notes": "DESCONTINUADO com os Lobisomens (DEC-001); mantido no código até execução do plano de migração da Fase 4 para Os Orcs (DEC-016)."
     },
     {
       "game_entity_id": "location:tutorial-phase-4",
@@ -73,8 +82,8 @@
       "entity_type": "arena",
       "canon_id": "loc-vau-da-lua",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Cenário piloto da travessia às 21h antes da janela da meia-noite."
+      "status": "descontinuado",
+      "notes": "DESCONTINUADO com os Lobisomens (DEC-001); aguardando redesignação de cenário para a Fase 4 no plano DEC-016."
     },
     {
       "game_entity_id": "mechanic:elixir-and-clock",
@@ -84,6 +93,15 @@
       "visibility": "public",
       "status": "provisorio",
       "notes": "Mapeamento puramente narrativo; valores e regras permanecem em index.html."
+    },
+    {
+      "game_entity_id": "mechanic:clock-24h",
+      "game_entity_name": "Ciclo Celeste do Relógio Compartilhado (06h–03h)",
+      "entity_type": "cosmology",
+      "canon_id": "mag-ressonancia-cosmica",
+      "visibility": "public",
+      "status": "provisorio",
+      "notes": "Proposta v0.5 Modelo C — fundamentação astrológica arcana das variações diurnas/noturnas sem alterar o balanceamento atual."
     }
   ]
 }

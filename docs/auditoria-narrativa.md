@@ -1,6 +1,8 @@
-# Auditoria Narrativa — Fontes dos Dois Projetos (`2026-12-13`)
+# Auditoria Narrativa — Fontes Iniciais dos Dois Projetos (`2026-12-13` · Registro Histórico)
 
-Este documento registra, de forma estritamente factual, as fontes auditadas do **Card Game** e do **RPG**, e consolida **todas as divergências identificadas** sem resolvê-las unilateralmente.
+> **AVISO DE HIERARQUIA:** este arquivo registra a auditoria inicial das etapas `Fase 1`, `v0.5` e `v0.6` e é preservado por rastreabilidade histórica. Para a auditoria **vigente consolidada (v0.7)** — que inclui o snapshot atualizado `historia.md@7625c89` e o encerramento de `D4`/`D5`/`D9` via remoção canônica de Vampiros e Lobisomens (`DEC-001`) — consulte [`docs/auditoria-inconsistencias-narrativas.md`](./auditoria-inconsistencias-narrativas.md) e [`docs/registro-central-de-decisoes.md`](./registro-central-de-decisoes.md).
+
+Este documento registra, de forma estritamente factual, as fontes auditadas do **Card Game** e do **RPG** na data inicial, consolidando as divergências daquele momento sem resolvê-las unilateralmente.
 
 ---
 
@@ -44,4 +46,31 @@ Este documento registra, de forma estritamente factual, as fontes auditadas do *
 | **D4** | **Personagens em campo nos Lobisomens** | Bíblia v0.1 + Tutorial Fase 4: **Maera, Guardiã do Vau** (comanda a Vigília) e **Iven** (Lobos sem Lua). | `HERO_LIST` (`index.html`): **Fenris, o Alfa** e **Luna, a Vigia**. | Criados `char-maera` e `char-iven` como piloto; `games/card-game/mappings.json` mapeia `maera`, `fenris` e `luna`, deixando a hierarquia entre os três em aberto. |
 | **D5** | **Nomenclatura externa ("Drácula")** | `HERO_LIST` (`index.html`): herói heroico dos Vampiros chama-se **Drácula** (`dracula`, Guarda Carmesim). | Restante do universo: nomes próprios originais (`Aldric`, `Helena`, `Sylvaris`, `Kaelith`, `Noctis`, `Maera`, `Thorgar`, `Brunhilda`). | Registrado em `open_questions` de `civ-casa-vespera-vampiros` para decisão de manter como título/alcunha ou renomear. |
 | **D6** | **Texto narrativo antigo vs balanceamento vivo** | `narrative-cinco-coroas.js` (`45d9a27c`): menciona poderes antigos de Luna (`3 elx`, ignora DEF) e Thorgar (`1 dano`, ignora DEF). | `index.html` (`febf33d`, Ricardo): DEF consumível sem ignorar DEF; Luna custa `2 elx` (`+3 ATK`), Thorgar causa `2` de dano. | O repositório central **não replica stats numéricos nem regras de cartas**, preservando a fonte viva do Ricardo nos jogos. |
-| **D7** | **Magia, recursos e direção estética** | Card game: **Elixir** (recurso refinado em Verdemora), rito local *Apressar a Lua*, ciclo solar/lunar de 24h; direção mãe pós-imperial. | RPG: **MP**, afinidade mágica inata usada nas barreiras, classes mágicas (Feiticeiro/Druida), rascunho cita "fantasia medieval" (AdventureQuest/DragonFable). | `mag-energia-ancestral-e-barreiras` consolida o plano público sem forçar unificação mecânica entre Elixir e MP; `guia-editorial-e-visual.md` registra a direção pós-imperial aprovada para revisão conjunta no RPG. |
+| **D7** | **Magia, recursos e direção estética** | Card game: **Elixir** (recurso refinado em Verdemora), rito local *Apressar a Lua*, ciclo solar/lunar de 24h; direção pós-imperial. | RPG: **MP**, afinidade mágica inata usada nas barreiras, classes mágicas (Feiticeiro/Druida), rascunho cita "fantasia medieval" (AdventureQuest/DragonFable). | A v0.5 propõe a **energia ancestral** e a **Ressonância Cósmica (Modelo C)** como raiz comum de magia e adota **fantasia pós-apocalíptica arcana** como estética unificada para os dois jogos; o detalhamento mecânico Elixir × MP segue em aberto. |
+
+---
+
+## 3. Consolidação Provisória v0.5 (`2026-12-13`) — Novas Tensões Registradas
+
+A entrada de `sources/biblia-do-universo-v0.5.md` (resultante de duas reuniões entre Paulo Vitor e Ricardo mais discussões criativas posteriores, além da escolha de Paulo pelo **Modelo C — Ressonância Cósmica**) resolve ou encaminha parte de D2/D7, mas abre **três novas frentes de divergência e revisão conjunta (D8–D10)** que **não** foram resolvidas unilateralmente:
+
+| ID | Tensão identificada na v0.5 | Elementos em conflito ou transição | Encaminhamento nesta branch (`lore/biblia-v0.5`) |
+|---|---|---|---|
+| **D8** | **Marca definitiva vs 3 grandes potências** | `v0.1` + título operacional do card game falam em **Guerra das Cinco Coroas** (5 povos/coroas); `v0.5` Seção 6 define **Humanos, Elfos e Anões** como as **3 principais potências civilizacionais** (sem forçar 5 potências políticas). | Mantido *Guerra das Cinco Coroas* apenas como **nome operacional do card game**, mantendo `civ-velaria-coroa-humana`, `civ-verdemora-elfos` e `civ-cidadelas-de-ferrolume` no núcleo ativo como as 3 potências e registrando a marca definitiva do universo como decisão pendente. |
+| **D9** | **Revisão de Vampiros e Lobisomens (Seção 16) vs conteúdo vivo do card game** | `v0.5` introduz **Eterianos** e **Orcs** no núcleo ativo e avalia substituir **Vampiros** e **Lobisomens**, enquanto o card game vivo (`febf33d`) e a `v0.1` possuem artes, falas, cartas, heróis (`Noctis`, `Drácula`, `Fenris`, `Luna`) e o tutorial Fase 4 (`Maera`, `Iven`, `Vau da Lua`). | Criados `civ-eterianos` e `civ-orcs` (`nucleo-ativo`) e **preservados integralmente** todos os verbetes existentes de Vampiros, Lobisomens, `Maera`, `Iven` e `Vau da Lua` com `editorial_tier: em-revisao`, sem alterar nada nos jogos até aprovação conjunta. |
+| **D10** | **Falta de base diegética do card game (Card Design Bible)** | Faltam definições compartilhadas sobre o que as cartas representam no universo, quem o jogador representa, natureza das batalhas e como taxonomia e relógio dialogam com a Ressonância Cósmica e uma eventual troca de facções sem tocar nas regras. | Aberta a frente `docs/card-design-bible-rfc.md` registrando as 7 questões em aberto (`Q1`–`Q7`) sem impor mudanças ao código ou balanceamento atual. |
+
+---
+
+## 4. Propostas Filosóficas, Linguísticas e Estratégicas v0.6 (`2026-12-13`) — Incompatibilidades a Arbitrar (D11–D15)
+
+A **v0.6** (`docs/biblia-do-universo-v0.6.md`) aprofunda metafísica, epistemologia, onomástica e estratégia sobre as `135` cartas sem resolver unilateralmente as seguintes tensões:
+
+| ID | Tema na v0.6 | Tensão / Incompatibilidade potencial registrada | Encaminhamento nesta branch (`lore/biblia-v0.6`) |
+|---|---|---|---|
+| **D11** | **Tratado dos Primeiros Princípios e natureza do Primeiro Princípio** | A v0.6 propõe Formas platônicas, Primeiro Motor, Potência/Ato, Causas Finais, Emanação do Uno e Logos como base ontológica; mas deixa **em aberto** se o Primeiro Princípio tem personalidade/vontade/divindade, além da tensão entre Formas fixas × surgimento de novas espécies (`Eterianos`/`Orcs`) e teleologia × livre-arbítrio (`Forjados`/RPG). | Registrado em `docs/tratado-dos-primeiros-principios.md` e `fil-primeiros-principios` com seção própria de incompatibilidades filosóficas. |
+| **D12** | **Asterion × Coroa Primordial & idioma Astérico** | A `v0.1`/`v0.5` chamam o antigo império de *Coroa Primordial*; a `v0.6` propõe **Asterion** e o idioma **Astérico** (*"Astra te varen"*). Além disso, o catálogo atual traz nomes externos/góticos (*Drácula*, *Senhor das Múmias*, *Anjo da Guarda*, *Cavaleiro do Caos*). | Criados `docs/guia-linguistico-e-onomastico.md` e `evt-imperio-asterion` preservando os nomes existentes no jogo e deixando a harmonização para aprovação conjunta. |
+| **D13** | **Calamidade como crise ontológica × acessibilidade narrativa** | Interpretar a Calamidade como *crise ontológica* das essências dá coesão a Forjados, Elementais, Eterianos e barreiras, mas exige cuidado para não tornar o texto dos jogos hermético ou excessivamente abstrato ao jogador comum. | Registrado como `nature: hypothesis` em `mag-crise-ontologica`. |
+| **D14** | **Cosmognosia e pluralismo filosófico** | Conciliar razão metafísica + observação empírica (**Cosmognosia**) com cultos populares (**Culto Solar** / **Culto Lunar**) sem reduzir espécies inteiras a uma ideologia monolítica. | Formalizados `fil-cosmognosia` e `fil-escolas-de-finalidade` enfatizando dissidências internas por sociedade. |
+| **D15** | **Disputa pelo tempo e nomenclatura das 135 cartas** | A auditoria real de `index.html` (`main@febf33d`) mostrou que só `19/135` (`14,1%`) cartas citam tempo/ciclo no texto (`17` Lobisomens, `2` Vampiros, `0` Humanos/Elfos/Anões) e apenas `3` (`e17`, `w12`, `ws4`) manipulam diretamente o relógio. | Registrado em `docs/relatorio-estrategico-card-game.md` mantendo intactos `100%` dos IDs e regras do Ricardo. |
+
