@@ -17,3 +17,13 @@ Proposta: infraestrutura etérica inicialmente regional passa a depender de padr
 
 ## Sucessão
 Alternativas: dinastia com confirmação institucional; eleição entre candidatos elegíveis; modelo misto. Preservar a morte sem sucessor reconhecido no Ano 0. A causa da morte permanece aberta.
+
+## Decisões de Paulo Vitor — 2026-12-14
+
+Estas decisões substituem alternativas incompatíveis acima; revisão conjunta com Ricardo ainda pendente para esta expansão.
+
+- Sucessão hereditária com confirmação institucional.
+- Administração por mérito e nomeação.
+- Mercado livre com setores estratégicos controlados.
+- Toda oposição política proibida; distinguir experimentação técnica e administrativa de oposição política.
+- Cidadania adquirida mediante requisitos, ainda não definidos.
