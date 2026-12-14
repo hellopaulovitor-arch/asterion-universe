@@ -1,15 +1,34 @@
 # Card Design Bible v1.0 — Iconografia Arcana Imperial
 
 **Estatuto editorial:** Documento normativo oficial (`provisorio` para ratificação conjunta entre **Paulo Vitor** e **Ricardo**).  
-**Direção artística mãe:** [Direção Artística Oficial — Renascimento Arcano Pós-Apocalíptico](./direcao-artistica.md) e [Moodboard Oficial](./assets/moodboard-renascimento-arcano.jpg).  
+**Direção artística mãe:** [Direção Artística Oficial — Renascimento Arcano Pós-Apocalíptico](./direcao-artistica.md), [Moodboard Oficial](./assets/moodboard-renascimento-arcano.jpg) e [Prancha Oficial do Template de Cartas](./assets/template-cartas-fall-of-asterian.jpg).  
 **Fronteira técnica inviolável:** nenhuma definição desta Bíblia altera custos em Elixir, ataque, vida, **DEF consumível**, regras do relógio 24h, IDs internos (`h1..ds9`, `vampire`, `werewolf`), `src/engine/` ou balanceamento (`de1ece0`).
+
+![Prancha Oficial — Template de Cartas e Regras de Composição](./assets/template-cartas-fall-of-asterian.jpg)
 
 ---
 
-## 1. Estética Geral e Linguagem Visual das Cartas
+## 1. Estética Geral, Composição e Regras do Template
 
 - **Estética do universo:** **Renascimento Arcano Pós-Apocalíptico** (*Post-Apocalyptic Arcane Renaissance*) — civilizações reconstruindo ordem, astronomia, alquimia e engenharia sobre os vestígios de uma modernidade arcana imperial (**Asterian**).
-- **Linguagem visual das cartas:** **Iconografia Arcana Imperial**, inspirada em lâminas de tarô clássico-imperial (linha dourada dupla com estrelas cardinais `✦`, medalhão circular superior, disco solar/lunar sutil atrás de figuras notáveis, cartela limpa em marfim e lápis-lazúli, ausência de caixas pesadas ou efeitos neon gratuitos).
+- **Linguagem visual das cartas:** **Iconografia Arcana Imperial**, inspirada em lâminas astronômicas e tarô clássico-imperial (arco orbital superior, filete metálico fino com estrelas de quatro pontas `✦`, pequenos círculos de custo e marcadores geométricos limpos, sem caixas pesadas).
+
+### 1.1. Regra Dual de Composição de Personagens
+Toda ilustração de capanga ou figura notável segue estritamente uma destas duas composições clássicas:
+- **Frontal e simétrica:** figuras centralizadas, poses cerimoniais, halos, círculos e geometria astronômica.
+- **Perfil absoluto:** inspirado em moedas antigas, retratos renascentistas e iconografia sacra, transmitindo solenidade.
+
+### 1.2. Regras Normativas do Template
+| Elemento | Diretriz obrigatória |
+|---|---|
+| **Ilustração** | Integral, ocupando aproximadamente **85%** da área da carta (emoldurada por arco orbital no topo). |
+| **Moldura** | Filete metálico fino (`1px–1.4px`), sem relevo exagerado ou bordas pesadas. |
+| **Custo** | Pequeno círculo centralizado no topo, apoiado sobre o ápice do filete. |
+| **Nome** | Tipografia serifada clássica (`Cinzel`) em **versalete**, sem caixa opaca atrás das letras. |
+| **Atributos** | **Três símbolos minimalistas** (espada `ATK`, escudo `DEF`, coração `VIDA`) com números limpos (ou selo arcano nos feitiços). |
+| **Raridade** | Pequeno **marcador geométrico** discreto (estrela/losango colorido pela raridade), evitando etiquetas textuais pesadas na face da carta. |
+| **Facção** | Identificada pela paleta e simbologia de cada povo (sem badges redundantes). |
+| **Habilidades** | Área discreta e legível **somente quando necessárias** (capangas sem habilidade exibem apenas a ilustração, nome, origem e atributos). |
 
 ### Paleta e Tipografia Base
 | Papel visual | Referência cromática | Tipografia |
