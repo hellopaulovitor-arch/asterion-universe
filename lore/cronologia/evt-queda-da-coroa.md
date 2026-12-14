@@ -55,7 +55,7 @@ A proibição de oposição política dificultou a transformação de divergênc
 
 O Ano 0 marca convencionalmente a ruptura da autoridade imperial comum, não o desaparecimento instantâneo de todas as instituições. O acontecimento preciso escolhido para estabelecer esse marco e o papel da sucessão permanecem em discussão.
 
-Algumas regiões conquistaram independência, outras sofreram conquistas, e outras reivindicaram a continuidade legítima de Asterion. No Ano 137, cinco grandes potências disputam seu legado, sem representar a totalidade dos povos e organizações políticas existentes.
+Algumas regiões conquistaram independência, outras sofreram conquistas, e outras reivindicaram a continuidade legítima de Asterian. No Ano 137, cinco grandes potências disputam seu legado, sem representar a totalidade dos povos e organizações políticas existentes.
 
 ## O que permanece em disputa
 
