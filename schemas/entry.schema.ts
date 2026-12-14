@@ -3,6 +3,12 @@ import { z } from "zod";
 export const StatusEnum = z.enum(["canonico", "provisorio", "descontinuado"]);
 export const VisibilityEnum = z.enum(["public", "private"]);
 export const NatureEnum = z.enum(["fact", "perspective", "hypothesis"]);
+export const EditorialTierEnum = z.enum([
+  "nucleo-ativo",
+  "horizonte-expansao",
+  "em-revisao",
+  "descontinuado",
+]);
 export const CategoryEnum = z.enum([
   "cronologia",
   "civilizacoes",
@@ -10,11 +16,15 @@ export const CategoryEnum = z.enum([
   "organizacoes",
   "geografia",
   "magia",
+  "religioes",
+  "criaturas",
+  "filosofias",
 ]);
 
 export type CanonStatus = z.infer<typeof StatusEnum>;
 export type CanonVisibility = z.infer<typeof VisibilityEnum>;
 export type CanonNature = z.infer<typeof NatureEnum>;
+export type EditorialTier = z.infer<typeof EditorialTierEnum>;
 export type CanonCategory = z.infer<typeof CategoryEnum>;
 
 export const CATEGORY_PREFIX: Record<CanonCategory, string> = {
@@ -24,9 +34,12 @@ export const CATEGORY_PREFIX: Record<CanonCategory, string> = {
   organizacoes: "org",
   geografia: "loc",
   magia: "mag",
+  religioes: "rel",
+  criaturas: "cre",
+  filosofias: "fil",
 };
 
-export const ID_REGEX = /^(evt|civ|char|org|loc|mag)-[a-z0-9]+(?:-[a-z0-9]+)*$/;
+export const ID_REGEX = /^(evt|civ|char|org|loc|mag|rel|cre|fil)-[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 export const perspectiveSchema = z.object({
   holder: z.string().min(1),
@@ -59,6 +72,7 @@ export const entryFrontmatterSchema = z
     status: StatusEnum,
     visibility: VisibilityEnum,
     nature: NatureEnum,
+    editorial_tier: EditorialTierEnum.optional(),
     summary: z.string().min(10),
     era: z.string().min(1).optional(),
     year_start: z.number().int().optional(),

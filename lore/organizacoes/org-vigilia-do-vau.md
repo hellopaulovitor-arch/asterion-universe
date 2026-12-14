@@ -2,10 +2,11 @@
 id: "org-vigilia-do-vau"
 title: "Vigília do Vau"
 category: "organizacoes"
-status: "provisorio"
+status: "descontinuado"
 visibility: "public"
 nature: "fact"
-summary: "Organização militar da Confederação das Alcateias encarregada de fiscalizar os acordos de travessia no Vau da Lua e fazer cumprir os horários decretados pelo Conselho das Alcateias."
+editorial_tier: "descontinuado"
+summary: "REGISTRO HISTÓRICO DESCONTINUADO (DEC-001): antiga organização militar dos lobisomens da Confederação das Alcateias no Vau da Lua. Preservada como registro histórico após a remoção canônica dos Lobisomens."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
   species:
@@ -27,13 +28,15 @@ game_refs:
     role: "Patrulha e guarda armada da fronteira"
 sources:
   - "sources/biblia-do-universo-v0.1.md"
+  - "sources/biblia-do-universo-v0.5.md"
   - "previa/code/narrative-cinco-coroas.js"
-open_questions:
-  - "Formalizar a cadeia de comando entre Maera, Fenris e Luna dentro da Vigília do Vau."
-updated_at: "2026-12-13"
+open_questions: []
+updated_at: "2026-12-14"
 ---
 
-## Mandato e contradição
+> **Registro histórico descontinuado (`DEC-001`):** organização pertencente aos Lobisomens, oficialmente descontinuados do universo ativo. Preservado integralmente como registro histórico da `v0.1`.
+
+## Mandato e contradição (histórico)
 
 A **Vigília do Vau** existe para defender a autonomia das comunidades ribeirinhas da Confederação e fiscalizar os tratados assinados no **Vau da Lua**.
 
