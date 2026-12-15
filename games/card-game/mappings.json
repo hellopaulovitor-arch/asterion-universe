@@ -1,8 +1,8 @@
 {
   "game": "card-game",
   "repository": "ricsclf/cronicas-da-arena",
-  "source_ref": "main@febf33d",
-  "note": "Referências não-invasivas preservando integralmente balanceamento, DEF consumível e sistemas do jogo em ricsclf/cronicas-da-arena.",
+  "source_ref": "release/mvp-candidate@a3b5cfc",
+  "note": "Referências editoriais não-invasivas preservando integralmente IDs internos, balanceamento (PR #13), DEF consumível, motor TypeScript e servidor autoritativo.",
   "entries": [
     {
       "game_entity_id": "meta:era-137",
@@ -10,80 +10,134 @@
       "entity_type": "timeline",
       "canon_id": "evt-queda-da-coroa",
       "visibility": "public",
+      "status": "canonico",
+      "notes": "Marco zero pós-imperial de Asterian até o presente do Ano 137."
+    },
+    {
+      "game_entity_id": "meta:asterian",
+      "game_entity_name": "Era Imperial de Asterian",
+      "entity_type": "timeline",
+      "canon_id": "evt-imperio-asterion",
+      "visibility": "public",
       "status": "provisorio",
-      "notes": "Marco zero de referência do jogo de cartas (Ano 0 → Ano 137)."
+      "notes": "Antigo império cosmopolita cuja desintegração multicausal antecede o Ano 0."
+    },
+    {
+      "game_entity_id": "meta:revolucao-eterica",
+      "game_entity_name": "Revolução Etérica",
+      "entity_type": "timeline",
+      "canon_id": "evt-revolucao-eterica",
+      "visibility": "public",
+      "status": "provisorio",
+      "notes": "Transformação científica e econômica imperial que originou quatro crises interdependentes."
+    },
+    {
+      "game_entity_id": "meta:grande-calamidade",
+      "game_entity_name": "A Grande Calamidade",
+      "entity_type": "timeline",
+      "canon_id": "evt-grande-calamidade",
+      "visibility": "public",
+      "status": "canonico",
+      "notes": "Processo contínuo de desgaste ecológico, biológico e arcano ainda ativo no Ano 137."
     },
     {
       "game_entity_id": "faction:human",
-      "game_entity_name": "Humanos (Legião da Coroa)",
+      "game_entity_name": "Humanos (Reino de Solária · Legião da Coroa)",
       "entity_type": "faction",
       "canon_id": "civ-velaria-coroa-humana",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Heróis em jogo: Comandante Aldric e Inquisidora Helena."
+      "status": "canonico",
+      "notes": "Uma das 3 grandes potências, sediada em Velária. Heróis em jogo: Comandante Aldric e Inquisidora Helena."
+    },
+    {
+      "game_entity_id": "hero:aldric",
+      "game_entity_name": "Comandante Aldric",
+      "entity_type": "hero",
+      "canon_id": "char-aldric",
+      "visibility": "public",
+      "status": "canonico",
+      "notes": "Herói base de Solária no Card Game e personagem compartilhado com o RPG."
     },
     {
       "game_entity_id": "faction:elf",
-      "game_entity_name": "Elfos (Verdemora)",
+      "game_entity_name": "Elfos (Verdemora · Círculo Alquímico)",
       "entity_type": "faction",
       "canon_id": "civ-verdemora-elfos",
       "visibility": "public",
+      "status": "canonico",
+      "notes": "Uma das 3 grandes potências. Heróis em jogo: Regente Sylvaris e Sentinela Kaelith."
+    },
+    {
+      "game_entity_id": "hero:sylvaris",
+      "game_entity_name": "Regente Sylvaris",
+      "entity_type": "hero",
+      "canon_id": "char-sylvaris",
+      "visibility": "public",
       "status": "provisorio",
-      "notes": "Heróis em jogo: Regente Sylvaris e Sentinela Kaelith."
+      "notes": "Herói base dos Elfos de Verdemora e liderança do Círculo Alquímico."
     },
     {
       "game_entity_id": "faction:vampire",
-      "game_entity_name": "Vampiros (Casa Véspera)",
+      "game_entity_name": "Os Eterianos (ID interno 'vampire' preservado)",
       "entity_type": "faction",
-      "canon_id": "civ-casa-vespera-vampiros",
+      "canon_id": "civ-eterianos",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Heróis em jogo: Conde Noctis e Drácula (nome Drácula pendente de alinhamento D5)."
+      "status": "canonico",
+      "notes": "Populações humanas transformadas pelo éter desestabilizado; moralidade individual. Heróis em jogo: Arconte Noctis e Vesperion (ID 'dracula' preservado)."
     },
     {
       "game_entity_id": "faction:werewolf",
-      "game_entity_name": "Lobisomens (Confederação das Alcateias)",
+      "game_entity_name": "Os Orcs (ID interno 'werewolf' preservado)",
       "entity_type": "faction",
-      "canon_id": "civ-confederacao-das-alcateias",
+      "canon_id": "civ-orcs",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Heróis em jogo: Fenris e Luna; tutorial Fase 4 protagonizado por Maera."
+      "status": "canonico",
+      "notes": "Populações élficas transformadas pelo éter desestabilizado; moralidade individual. Heróis em jogo: Korgath (ID 'fenris') e Zara (ID 'luna')."
     },
     {
       "game_entity_id": "faction:dwarf",
-      "game_entity_name": "Anões (Ferrolume)",
+      "game_entity_name": "Anões (Cidadelas de Ferrolume)",
       "entity_type": "faction",
       "canon_id": "civ-cidadelas-de-ferrolume",
       "visibility": "public",
-      "status": "provisorio",
-      "notes": "Heróis em jogo: Thorgar e Brunhilda."
+      "status": "canonico",
+      "notes": "Uma das 3 grandes potências. Heróis em jogo: Thorgar, Guardião das Runas e Brunhilda, a Mestra da Forja."
     },
     {
-      "game_entity_id": "hero:maera",
-      "game_entity_name": "Maera (Tutorial Fase 4)",
+      "game_entity_id": "hero:thorgar",
+      "game_entity_name": "Thorgar, Guardião das Runas",
       "entity_type": "hero",
-      "canon_id": "char-maera",
+      "canon_id": "char-thorgar",
       "visibility": "public",
       "status": "provisorio",
-      "notes": "Guardiã do Vau na Bíblia v0.1 e heroína em campo na Fase 4 do tutorial."
-    },
-    {
-      "game_entity_id": "location:tutorial-phase-4",
-      "game_entity_name": "Vau da Lua (Fase 4)",
-      "entity_type": "arena",
-      "canon_id": "loc-vau-da-lua",
-      "visibility": "public",
-      "status": "provisorio",
-      "notes": "Cenário piloto da travessia às 21h antes da janela da meia-noite."
+      "notes": "Título provisório alinhado entre enciclopédia e card game mantendo ID 'thorgar' e Torre Rúnica."
     },
     {
       "game_entity_id": "mechanic:elixir-and-clock",
-      "game_entity_name": "Elixir e Relógio 24h",
+      "game_entity_name": "Elixir e Relógio Compartilhado 24h",
       "entity_type": "system",
-      "canon_id": "mag-energia-ancestral-e-barreiras",
+      "canon_id": "mag-ressonancia-cosmica",
       "visibility": "public",
       "status": "provisorio",
-      "notes": "Mapeamento puramente narrativo; valores e regras permanecem em index.html."
+      "notes": "Base editorial de Ressonância Cósmica, Éter primordial e ciclo diurno/noturno preservando integralmente o motor e o balanceamento."
+    },
+    {
+      "game_entity_id": "lore:eter-primordial",
+      "game_entity_name": "Éter Primordial e Energia Ancestral",
+      "entity_type": "system",
+      "canon_id": "mag-eter-primordial",
+      "visibility": "public",
+      "status": "provisorio",
+      "notes": "Fundamento cosmológico e origem das transformações etéricas; mecanismos de exploração mantidos em aberto."
+    },
+    {
+      "game_entity_id": "lore:culto-aos-astros",
+      "game_entity_name": "Culto aos Astros",
+      "entity_type": "religion",
+      "canon_id": "rel-culto-aos-astros",
+      "visibility": "public",
+      "status": "provisorio",
+      "notes": "Tradição contemplativa e astronômica herdada de Asterian."
     }
   ]
 }

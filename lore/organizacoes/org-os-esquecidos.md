@@ -2,14 +2,15 @@
 id: "org-os-esquecidos"
 title: "Os Esquecidos"
 category: "organizacoes"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "fact"
-summary: "Movimento rebelde armado presente na narrativa do RPG, caçado pela Guarda Real por enfrentar o governo e a ordem de magos diante dos abusos ligados à sustentação das barreiras."
-era: "Em aberto (ver divergência D2 entre pré-Queda e Ano 137)"
+editorial_tier: "nucleo-ativo"
+summary: "Movimento rebelde clandestino presente na narrativa do RPG, caçado pela Coroa e pela Guarda Real por enfrentar abusos estatais e resgatar pessoas ameaçadas nas disputas em torno das barreiras."
+era: "Em aberto (ver pendência DEC-023)"
 taxonomy:
   ideologies:
-    - "Resistência contra abusos estatais e sacrifícios ocultos"
+    - "Resistência clandestina e proteção de vítimas de abusos estatais"
 tags:
   - "rebeldes"
   - "rpg"
@@ -18,25 +19,28 @@ related_ids:
   - "evt-grande-calamidade"
   - "civ-velaria-coroa-humana"
   - "mag-energia-ancestral-e-barreiras"
+  - "char-aldric"
 perspectives:
   - holder: "Versão oficial da Coroa e da Guarda Real (no RPG)"
-    status: "provisorio"
+    status: "canonico"
     visibility: "public"
-    claim: "Grupo insurgente perigoso que sabota a segurança do reino e deve ser perseguido."
+    claim: "Rede criminosa e traidora que sabota a segurança do reino e deve ser perseguida."
   - holder: "Depoimentos e vestígios dos rebeldes (no RPG)"
-    status: "provisorio"
+    status: "canonico"
     visibility: "public"
-    claim: "Atuam para resgatar e proteger jovens com afinidade mágica contra perseguições encobertas pelas autoridades."
+    claim: "Atuam para resgatar e proteger inocentes ameaçados por recrutamentos e abusos encobertos pelas autoridades."
 game_refs:
   - game: "rpg"
-    ref_id: "faction:os-esquecidos"
-    role: "Facção rebelde central do enredo do RPG"
+    ref_id: "rpg:os-esquecidos"
+    role: "Facção rebelde central do Capítulo 3 do RPG"
 sources:
   - "sources/rpg-historia-2026-12-13.md"
+  - "sources/rpg-historia-2026-12-14.md"
+  - "sources/biblia-do-universo-v0.5.md"
 open_questions:
-  - "Definir relação com a Irmandade dos Sem-Coroa: mesmo movimento com nome distinto, célula anterior ou braço regional?"
-  - "Definir nomes próprios da liderança rebelde e dos centros de atuação do RPG."
-updated_at: "2026-12-13"
+  - "Definir relação com a Irmandade dos Sem-Coroa no Reino Humano: mesmo movimento em momentos distintos, célula local ou facções separadas? (DEC-026)"
+  - "Definir o nome definitivo da irmã/irmão que lidera o movimento e se ela descobre os motivos ocultos do reino antes de morrer (DEC-025 / DEC-026)."
+updated_at: "2026-12-14"
 ---
 
 ## O que é conhecido no mundo do RPG
@@ -44,9 +48,9 @@ updated_at: "2026-12-13"
 **Os Esquecidos** surgem nas fronteiras do reino como uma força rebelde clandestina alvo de ordens de caça emitidas pela **Coroa** e executadas pela **Guarda Real**. Para as tropas regulares, tratam-se de criminosos que ameaçam a estabilidade das defesas contra a calamidade; para quem foge de recrutamentos e desaparecimentos suspeitos, atuam como rede de proteção.
 
 <!-- PRIVATE:START -->
-## Verdade Restrita (Spoilers do RPG)
+## Verdade Restrita (Spoilers do RPG — `historia.md@7625c89`)
 
-- A liderança d'**Os Esquecidos** é assumida em segredo pela **irmã (ou irmão mais velho, de gênero oposto ao do protagonista)** que havia desaparecido 3 anos antes do início da campanha.
-- Ela não fugiu por traição gratuita: desertou para proteger crianças com afinidade mágica usadas pela Coroa e pela ordem de magos como combustível humano da barreira (detalhado em `mag-verdade-oculta-das-barreiras`).
-- O protagonista descobre a identidade dela em combate, investiga provas, se une aos Esquecidos e posteriormente vê a irmã ser morta pelo próprio mentor (comandante da Guarda Real).
+- Somente no **Capítulo 3** ocorre o desaparecimento da **irmã mais velha (ladina, de gênero oposto ao protagonista)**: ao descobrir os desaparecimentos de crianças, ela liberta um grupo, abandona a antiga identidade e funda **Os Esquecidos** — rede clandestina composta por cavaleiros, curandeiros, magos desertores e familiares das vítimas.
+- Para a Coroa, são traidores e criminosos; para centenas de crianças resgatadas, são família. Ela lidera o grupo enquanto procura uma alternativa técnica/arcana à sustentação da barreira sem sacrifícios humanos (detalhado em `mag-verdade-oculta-das-barreiras`).
+- O protagonista, enviado para caçar os Esquecidos, enfrenta a líder em batalha e descobre ser a própria irmã; após investigar e comprovar as denúncias, une-se a ela. Posteriormente, em combate contra forças do reino lideradas por **Aldric**, a irmã morre pelas mãos dele.
 <!-- PRIVATE:END -->

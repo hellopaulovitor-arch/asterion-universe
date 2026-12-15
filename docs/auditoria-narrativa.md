@@ -7,8 +7,8 @@ Este documento registra, de forma estritamente factual, as fontes auditadas do *
 ## 1. Inventário de Fontes Auditadas
 
 ### Projeto 1 — Card Game (`ricsclf/cronicas-da-arena`)
-1. `sources/biblia-do-universo-v0.1.md` (cópia de `biblia-do-universo.md`, `v0.1` editorial):
-   - Define o título de trabalho **Guerra das Cinco Coroas** (*"A coroa caiu. A guerra permaneceu."*).
+1. `sources/biblia-do-universo-v0.1.md` (snapshot histórico da `v0.1` editorial):
+   - Registrava o título de trabalho inicial descartado posteriormente (*"A coroa caiu. A guerra permaneceu."*).
    - Cronologia em três marcos: **Antes da Queda** (Coroa Primordial), **Ano 0 após a Queda** (morte do último soberano sem sucessão reconhecida) e **Ano 137** (presente proposto).
    - Tabela das **cinco potências/povos** (Humanos, Vampiros, Lobisomens, Elfos, Anões) com organização militar, instituição civil, movimento dissidente e família visual.
    - Piloto narrativo no **Vau da Lua** (*Confederação das Alcateias*, **Maera**, **Iven**, rito **Apressar a Lua**, travessia de elixir e comboio da meia-noite).
@@ -38,7 +38,7 @@ Este documento registra, de forma estritamente factual, as fontes auditadas do *
 
 | ID | Divergência observada | Fonte A | Fonte B | Encaminhamento na Fase 1 |
 |---|---|---|---|---|
-| **D1** | **Nome do universo** | `Guerra das Cinco Coroas` (`biblia-do-universo.md`, `index.html`, UI) | `Crônicas da Arena` (`ricsclf/cronicas-da-arena`, `rpg-cronicas-da-arena/historia.md`) | `Arquivo das Cinco Coroas` adotado provisoriamente como nome da enciclopédia/repositório; relação exata entre ambos os nomes marcada em `open_questions`. |
+| **D1** | **Nome do universo** | Título antigo da `v0.1` (descartado) | `Crônicas da Arena` (`ricsclf/cronicas-da-arena`, `rpg-cronicas-da-arena/historia.md`) / **Asterian** | Título antigo descartado em favor da identidade centrada em **Asterian** e **Codex de Asterian**; marca definitiva dos jogos em alinhamento conjunto. |
 | **D2** | **Vigência da Coroa & linha do tempo do RPG** | Bíblia v0.1: Coroa Primordial caiu no Ano 0; presente é Ano 137 sem soberano único. | `rpg/historia.md`: cita "a Coroa", "a ordem de magos" e "a Guarda Real" em plena atividade mantendo a barreira contra monstros. | Registrada em `evt-grande-calamidade` e `evt-queda-da-coroa` como questão em aberto: o RPG se passa antes da Queda ou em um reino sucessor no Ano 137? |
 | **D3** | **Movimentos rebeldes** | `rpg/historia.md`: **Os Esquecidos** (liderados pela irmã/irmão do protagonista contra o abuso da Coroa/magos). | Bíblia v0.1: **Irmandade dos Sem-Coroa** (Humanos), **Filhos do Crepúsculo**, **Lobos sem Lua**, **Ordem da Raiz Partida**, **Irmandade das Correntes Quebradas**. | Criado verbete `org-os-esquecidos` como `provisorio` preservando a dúvida sobre vínculo com a Irmandade dos Sem-Coroa. |
 | **D4** | **Personagens em campo nos Lobisomens** | Bíblia v0.1 + Tutorial Fase 4: **Maera, Guardiã do Vau** (comanda a Vigília) e **Iven** (Lobos sem Lua). | `HERO_LIST` (`index.html`): **Fenris, o Alfa** e **Luna, a Vigia**. | Criados `char-maera` e `char-iven` como piloto; `games/card-game/mappings.json` mapeia `maera`, `fenris` e `luna`, deixando a hierarquia entre os três em aberto. |

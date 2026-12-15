@@ -2,10 +2,11 @@
 id: "civ-cidadelas-de-ferrolume"
 title: "Cidadelas de Ferrolume"
 category: "civilizacoes"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "fact"
-summary: "Potência política dos anões sustentada pela engenharia rúnica da Guilda das Nove Forjas e protegida pela Guarda de Ferrolume, enfrentando tensões industriais com a Irmandade das Correntes Quebradas."
+editorial_tier: "nucleo-ativo"
+summary: "Uma das três grandes potências pós-imperiais e principal potência tecnológica no Ano 137: os anões preservaram bibliotecas, oficinas e estruturas rúnicas do antigo império, interpretando os astros de forma matemática."
 era: "Pós-Queda (Ano 137)"
 taxonomy:
   species:
@@ -23,10 +24,13 @@ tags:
   - "ferrolume"
 related_ids:
   - "evt-queda-da-coroa"
+  - "evt-regressao-tecnologica"
   - "mag-energia-ancestral-e-barreiras"
+  - "mag-ressonancia-cosmica"
+  - "civ-forjados"
 perspectives:
   - holder: "Observadores de fronteira"
-    status: "provisorio"
+    status: "canonico"
     visibility: "public"
     claim: "A reconstrução das cidades pós-Queda financia as mesmas oficinas e estruturas rúnicas que mantêm a guerra rentável."
 game_refs:
@@ -35,11 +39,14 @@ game_refs:
     role: "Facção jogável no card game (Thorgar e Brunhilda; mecânica de estruturas)"
 sources:
   - "sources/biblia-do-universo-v0.1.md"
+  - "sources/biblia-do-universo-v0.5.md"
   - "previa/code/narrative-cinco-coroas.js"
   - "ricsclf/cronicas-da-arena/index.html"
+  - "DEC-002: Anões como uma das 3 grandes potências políticas"
 open_questions:
-  - "Explorar se as forjas e estruturas rúnicas de Ferrolume participam também da manutenção das estruturas de contenção da Grande Calamidade."
-updated_at: "2026-12-13"
+  - "Explorar quanto da tecnologia imperial preservada pelos Anões eles dominam na prática vs operam sem compreender integralmente os princípios originais."
+  - "Verificar possível vínculo dos Anões com observatórios celestes e com a hipótese futura dos Forjados (DEC-019)."
+updated_at: "2026-12-14"
 ---
 
 ## Panorama político e engenharia

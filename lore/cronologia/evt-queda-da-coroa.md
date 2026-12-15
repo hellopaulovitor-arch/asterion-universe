@@ -5,7 +5,8 @@ category: "cronologia"
 status: "provisorio"
 visibility: "public"
 nature: "fact"
-summary: "Desintegração da autoridade imperial após crises interligadas, separatismo e pressões externas, convencionalmente marcada pelo Ano 0."
+editorial_tier: "nucleo-ativo"
+summary: "Desintegração multicausal da autoridade imperial de Asterian após crises interligadas, separatismo e pressões externas, convencionalmente marcada pelo Ano 0."
 era: "Ano 0 (marco zero da era pós-imperial)"
 year_start: 0
 year_end: 0
@@ -13,13 +14,17 @@ tags:
   - "queda-da-coroa"
   - "ano-0"
   - "sucessao"
+  - "asterian"
 related_ids:
+  - "evt-imperio-asterion"
+  - "evt-revolucao-eterica"
   - "evt-grande-calamidade"
+  - "evt-regressao-tecnologica"
   - "civ-velaria-coroa-humana"
   - "civ-verdemora-elfos"
-  - "civ-casa-vespera-vampiros"
-  - "civ-confederacao-das-alcateias"
   - "civ-cidadelas-de-ferrolume"
+  - "civ-eterianos"
+  - "civ-orcs"
 perspectives:
   - holder: "Versão das cortes sucessoras"
     source_id: "civ-velaria-coroa-humana"
@@ -55,7 +60,7 @@ A proibição de oposição política dificultou a transformação de divergênc
 
 O Ano 0 marca convencionalmente a ruptura da autoridade imperial comum, não o desaparecimento instantâneo de todas as instituições. O acontecimento preciso escolhido para estabelecer esse marco e o papel da sucessão permanecem em discussão.
 
-Algumas regiões conquistaram independência, outras sofreram conquistas, e outras reivindicaram a continuidade legítima de Asterion. No Ano 137, cinco grandes potências disputam seu legado, sem representar a totalidade dos povos e organizações políticas existentes.
+Algumas regiões conquistaram independência, outras sofreram conquistas, e outras reivindicaram a continuidade legítima de Asterian. No Ano 137, cinco grandes potências disputam seu legado, sem representar a totalidade dos povos e organizações políticas existentes.
 
 ## O que permanece em disputa
 

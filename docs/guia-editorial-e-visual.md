@@ -1,40 +1,51 @@
 # Guia Editorial e de Identidade Visual (`provisorio`)
 
-Este guia consolida a direção artística aprovada para o universo **Guerra das Cinco Coroas**, unificando estética de mundo, apresentação editorial da futura enciclopédia e critérios de interface para os dois jogos.
+Este guia consolida a direção artística e editorial aprovada provisoriamente entre a **v0.5** e a **v0.6**, unificando identidade de mundo, futura enciclopédia e interface dos jogos.
 
 ---
 
-## 1. Direção Artística Central: Fantasia Épica Pós-Imperial
+## 1. Direção Artística Central: Fantasia Metafísica Pós-Imperial (Estética Pós-Apocalíptica Arcana)
 
-A estética oficial do mundo não é fantasia medieval genérica nem ficção científica asséptica — é **fantasia épica pós-imperial**: um mundo monumental onde vestígios arquitetônicos e rúnicos de uma antiga era unificada convivem com crises ecológicas, políticas e arcanas ainda em curso.
+O mundo **não** é fantasia medieval genérica nem ficção científica asséptica: combina **fantasia metafísica pós-imperial** na profundidade narrativa com **estética pós-apocalíptica arcana** na materialidade visual — civilizações medievais erguidas sobre vestígios monumentais, observatórios celestes e saberes **cosmognósticos** de um império antigo (**Asterion**, provisório) que entrou em colapso.
+
+### Elementos visuais prioritários (v0.5 Seção 21)
+1. **Ruínas monumentais** de civilizações antigas integradas à paisagem.
+2. **Arquitetura medieval** construída diretamente sobre ou ao redor de estruturas ancestrais.
+3. **Tecnologias mágicas parcialmente esquecidas** em uso pragmático, remendadas ou incompreendidas.
+4. **Observatórios astronômicos e mecanismos celestes** ligados à astrologia arcana e à **Ressonância Cósmica**.
+5. **Natureza recuperando territórios abandonados** (florestas avançando sobre arcos imperiais, marcas ecológicas da Calamidade).
+6. **Contraste visível** entre o desgaste das sociedades atuais e a escala monumental dos vestígios imperiais.
+7. **Identidades culturais distintas** para cada povo, sem homogeneização visual.
 
 ### Referências complementares (e o papel exato de cada uma)
 
 | Referência | O que adotamos dela | O que **não** copiar literalmente |
 |---|---|---|
-| **League of Legends / Legends of Runeterra** | Pintura digital expressiva, silhuetas marcantes, construção visual coerente por região/povo e peso atmosférico (luz, ruína, vestimenta, brasão). | Não imitar estética cartunesca exagerada fora do tom sombrio-luminoso das Cinco Coroas. |
-| **Overwatch** | Hierarquia visual cirúrgica de UI, minimalismo funcional, alto contraste de telemetria (vida, recursos, cooldowns, fases), formas limpas sem excesso de filigrana ou "template web". | Não transformar as ilustrações do mundo nem o cenário em sci-fi espacial. |
-| **Universo de League of Legends** | Organização editorial de artigos por civilização, história, mapas interativos, galerias de arte e distinção clara entre relato e mito. | Não adotar texto promocional vazio: cada artigo liga entidades concretas. |
+| **League of Legends / Legends of Runeterra** | Pintura digital expressiva, silhuetas marcantes, identidade material por região/povo e peso atmosférico (ruína, luz, vestimenta, brasão). | Não imitar humor cartunesco fora do tom sombrio-luminoso pós-imperial. |
+| **Overwatch** | Hierarquia visual cirúrgica de UI, minimalismo funcional, alto contraste de telemetria (vida, recursos, cooldowns, relógio) sem excesso de molduras pesadas ou "template web". | Não transformar as ilustrações nem os cenários em ficção científica espacial limpa. |
+| **Universo de League of Legends** | Organização editorial de artigos por civilização, história, regiões, galerias de arte e separação entre fato histórico e mito. | Não adotar texto promocional genérico sem lastro no cânone. |
 
 ---
 
-## 2. Identidade das Cinco Potências (Famílias Visuais Provisórias)
+## 2. Identidades Culturais e Materiais (Provisórias)
 
-Base migrada de `sources/biblia-do-universo-v0.1.md`, preservando o contraste simbólico de cada povo:
+### Núcleo ativo de desenvolvimento
+1. **Reino Humano / Velária (`Culto Solar`, `Legião da Coroa`):** aço uniforme de campanha, bronze escovado, iconografia solar da preservação e fortificações construídas sobre estruturas de contenção ou ruínas imperiais.
+2. **Civilização Élfica / Verdemora (`Círculo Alquímico`):** vidro soprado, fibras vegetais tratadas, selos botânicos e frascos translúcidos de **Elixir** ligados aos ciclos da natureza e do dia.
+3. **Civilização dos Anões / Ferrolume (`Guilda das Nove Forjas`):** bronze maciço, pedra talhada, bibliotecas e mecanismos rúnicos herdados das oficinas imperiais, além de instrumentos matemáticos de leitura celeste.
+4. **Os Eterianos (`Culto Lunar`) *(novo no núcleo ativo)*:** vestimentas e signos ligados à **Lua** e à transcendência, marcas biológicas/arcanas assumidas com organização formal e estética de transformação cósmica — sem visual de "horda caótica irracional".
+5. **Os Orcs *(novo no núcleo ativo)*:** estética tribal, comunitária e territorial em acampamentos ou fronteiras naturais, integrando eventual parentesco élfico alterado e sinais de vigor noturno sem caricatura demonizada.
 
-1. **Velária · Humanos (`Legião da Coroa` / `Conselho Solar`):** aço uniforme, bronze escovado, estandartes imperiais restaurados. *Contradição visual:* armaduras impecáveis de parada em fronteiras que nunca conheceram paz.
-2. **Casa Véspera · Vampiros (`Guarda Carmesim` / `Casa Véspera`):** prata fria envelhecida, tecidos carmesins pesados, arquitetura noturna protegida do sol. *Contradição:* luxo funerário preservado pelas mesmas linhagens que disputam a sucessão.
-3. **Confederação das Alcateias · Lobisomens (`Vigília do Vau` / `Conselho das Alcateias`):** couro oleado de travessia, lã escura de vigília, bronze discreto e fivelas de meia-lua. *Contradição:* defesa de fronteiras comunitárias sob regras rígidas de sino e salvo-conduto.
-4. **Verdemora · Elfos (`Sentinelas de Verdemora` / `Círculo Alquímico`):** vidro soprado, fibras vegetais tratadas, lacres botânicos, âmbar/esmeralda translúcido do elixir. *Contradição:* tutela sagrada das florestas operando rotas de monopólio alquímico.
-5. **Ferrolume · Anões (`Guarda de Ferrolume` / `Guilda das Nove Forjas`):** bronze maciço, pedra talhada, estruturas rúnicas moduláveis. *Contradição:* oficinas que financiam a reconstrução civil a partir da indústria contínua de cerco.
-6. **Movimentos Dissidentes (`Sem-Coroa`, `Lobos sem Lua`, `Os Esquecidos`, etc.):** equipamento reaproveitado, selos raspados, marcas de passagem clandestina.
+### Em revisão aberta (preservados da v0.1)
+- **Casa Véspera (`Vampiros`)** (prata envelhecida, tecido carmesim) e **Confederação das Alcateias (`Lobisomens`)** (couro oleado, fivela em meia-lua no Vau da Lua): mantidos como referência histórica/viva do jogo enquanto **D9** decide coexistência ou substituição controlada pelos **Eterianos** e **Orcs**.
+
+### Movimentos dissidentes
+- **Sem-Coroa**, **Os Esquecidos** e demais dissidências: equipamento reaproveitado, selos raspados e sinalização clandestina.
 
 ---
 
-## 3. Regras de Tom Editorial e Público × Privado
+## 3. Regras de Tom Editorial e Sigilo (`public` × `private`)
 
-- **Clareza acima de adjetivo:** prefira fatos observáveis, interesses concretos e conflitos de poder em vez de adjetivos genéricos ("misterioso", "lendário", "épico").
-- **Separar fato, perspectiva e hipótese:** ao registrar lendas ou propaganda de uma corte, atribua o relato ao grupo correspondente no campo `perspectives`.
-- **Respeito estrito à barreira `visibility: private`:**
-  - Nenhum artigo público (`visibility: public`) pode mencionar segredos de campanha reservados ao RPG (`mag-verdade-oculta-das-barreiras`), spoilers de família ou bastidores marcados entre `<!-- PRIVATE:START -->` e `<!-- PRIVATE:END -->`.
-  - O arquivo público deve sempre fazer sentido por si só: se um fato privado explica o "porquê oculto", o texto público descreve apenas o **fenômeno visível** e as **interpretações correntes** dos habitantes.
+- **Clareza acima de adjetivo:** prefira fatos observáveis, conflitos políticos e consequências concretas do mundo.
+- **Separar fato, perspectiva e hipótese:** use `perspectives` com `holder` explícito para visões culturais (como **Culto Solar** vs **Culto Lunar**, sem moralismo maniqueísta de bem × mal).
+- **Barreira absoluta de sigilo:** nenhum verbete público, card ou peça editorial pode expor segredos do RPG (`mag-verdade-oculta-das-barreiras` ou blocos `<!-- PRIVATE:START/END -->`).

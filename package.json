@@ -2,7 +2,7 @@
   "name": "cinco-coroas-universe",
   "version": "0.1.0",
   "private": true,
-  "description": "Arquivo das Cinco Coroas — Fonte central oficial do universo compartilhado, cânone, governança editorial e integração entre jogos.",
+  "description": "Universo de Asterian — Fonte central oficial do universo compartilhado, cânone, direção artística e integração entre jogos.",
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",

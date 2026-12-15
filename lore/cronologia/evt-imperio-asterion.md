@@ -1,18 +1,23 @@
 ---
 id: "evt-imperio-asterion"
-title: "Império de Asterion"
+title: "Império de Asterian"
 category: "cronologia"
 status: "provisorio"
 visibility: "public"
 nature: "fact"
-summary: "Império de origem humana que se tornou cosmopolita, unindo soberania central e autonomia regional."
+editorial_tier: "nucleo-ativo"
+summary: "Império de origem humana que se tornou cosmopolita, unindo soberania central e autonomia regional antes da Queda."
 era: "Era Imperial / Pós-Queda"
+year_end: 0
 related_ids:
   - "evt-grande-calamidade"
   - "evt-queda-da-coroa"
-  - "mag-energia-ancestral-e-barreiras"
+  - "evt-regressao-tecnologica"
   - "evt-revolucao-eterica"
+  - "mag-energia-ancestral-e-barreiras"
   - "mag-eter-primordial"
+  - "fil-cosmognosia"
+  - "rel-culto-aos-astros"
 sources:
   - "Proposta narrativa de Paulo Vitor (2026-12-14), sujeita à revisão conjunta"
 updated_at: "2026-12-14"
@@ -20,7 +25,7 @@ updated_at: "2026-12-14"
 
 ## Organização imperial
 
-Asterion evoluiu de um reino humano para uma monarquia institucional cosmopolita. A Coroa preservava a soberania comum e não admitia dissidência contra a unidade imperial, enquanto cidades e províncias administravam seus assuntos locais, comerciavam e competiam entre si.
+Asterian evoluiu de um reino humano para uma monarquia institucional cosmopolita. A Coroa preservava a soberania comum e não admitia dissidência contra a unidade imperial, enquanto cidades e províncias administravam seus assuntos locais, comerciavam e competiam entre si.
 
 A seleção por mérito e o aproveitamento de competências culturais favoreciam a circulação de talentos, sem determinar profissões pela espécie. A experimentação regional e a difusão de soluções permitiam aprender com crises locais. A sociedade, embora avançada, não era isenta de desigualdades.
 
@@ -30,9 +35,9 @@ A exploração do éter ampliou a prosperidade, mas a dependência tecnológica 
 
 ## Formação e identidade
 
-A origem humana de Asterion não se confunde com a composição de sua sociedade no apogeu. A expansão imperial incorporou povos com tradições próprias de conhecimento, produção e organização. A unidade política não dependia de uniformidade cultural: pertencer ao Império significava reconhecer uma soberania comum, não abandonar a própria identidade.
+A origem humana de Asterian não se confunde com a composição de sua sociedade no apogeu. A expansão imperial incorporou povos com tradições próprias de conhecimento, produção e organização. A unidade política não dependia de uniformidade cultural: pertencer ao Império significava reconhecer uma soberania comum, não abandonar a própria identidade.
 
-Asterion deve ser compreendida como uma civilização complexa, na qual prosperidade, desigualdade, liberdade administrativa e coerção política coexistiam.
+Asterian deve ser compreendida como uma civilização complexa, na qual prosperidade, desigualdade, liberdade administrativa e coerção política coexistiam.
 
 ## A arquitetura do poder
 
