@@ -31,3 +31,5 @@ O formato segue o padrão cronológico de revisão editorial entre **Paulo Vitor
 - Propostas públicas provisórias: Império de Asterion, Éter primordial, Revolução Etérica e Transformações etéricas. Revisão conjunta pendente; nenhuma mecânica alterada.
 
 - Expansão provisória da história institucional de Asterion e estudos de alternativas políticas e econômicas para revisão conjunta.
+
+- Registro da Convergência Celeste, Vigília da Aurora, Última Convergência e correntes eterianas; aprovado por Paulo Vitor. Cronologia precisa em aberto.
