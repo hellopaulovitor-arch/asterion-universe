@@ -39,3 +39,5 @@ O formato segue o padrão cronológico de revisão editorial entre **Paulo Vitor
 - Amplia o documento da Noite Etérica com Paradoxo da Ressonância, Arquitetura Simbiótica, Flutuação Etérica e cinco correntes ideológicas; aprovação criativa de Paulo, status editorial provisório.
 
 - Registra expansionismo estrutural de Mirélion, revisão das correntes pacifistas, fisiologia solar, proteção de fauna, Dermaturgia e paleta azul bioluminescente; aprovação criativa de Paulo, status editorial provisório.
+
+- Refinamento da Anima Nocturna: anatomia distintiva, íris galácticas, filamentos naturais versus ornamentação cultural, vestuário biomórfico, luminosidade revisada e sequência de estudos conceituais; inclui rastreabilidade do Paradoxo da Coexistência. Status editorial provisório.
