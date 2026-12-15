@@ -4,8 +4,8 @@ title: "Transformações etéricas"
 category: "magia"
 status: "provisorio"
 visibility: "public"
-nature: "hypothesis"
-summary: "Hipótese sobre efeitos distintos da exploração do éter em povos preexistentes e a possibilidade de transformação eteriana."
+nature: "fact"
+summary: "Origens dos Orcs e Eterianos por exposição ao éter desestabilizado durante a exploração imperial."
 era: "Era Imperial / Pós-Queda"
 related_ids:
   - "mag-eter-primordial"
@@ -17,6 +17,6 @@ updated_at: "2026-12-14"
 
 ## Povos e transformações
 
-A proposta em estudo considera Orcs e Eterianos povos preexistentes, afetados de maneiras distintas pela exploração imperial. Nos Orcs, investigam-se alterações orgânicas e metabólicas; nos Eterianos, a estabilidade da configuração etérica. A transformação de indivíduos de outros povos em Eterianos é uma possibilidade em investigação.
+A exploração imperial desestabilizou o éter. Populações humanas expostas deram origem aos Eterianos, enquanto populações élficas expostas deram origem aos Orcs. Intensidade, duração e predisposição influenciam os efeitos. Comunidades marginalizadas suportaram custos desproporcionais da exploração.
 
-Nenhuma dessas condições implica malignidade inerente. Os mecanismos, limites e efeitos individuais permanecem indeterminados.
+Transformação biológica não implica corrupção moral: a moralidade é individual. Os mecanismos específicos permanecem em estudo.

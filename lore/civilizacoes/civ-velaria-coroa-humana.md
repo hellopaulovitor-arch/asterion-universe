@@ -1,6 +1,6 @@
 ---
 id: "civ-velaria-coroa-humana"
-title: "Velária e a Legião da Coroa"
+title: "Reino de Solária"
 category: "civilizacoes"
 status: "provisorio"
 visibility: "public"
@@ -11,7 +11,7 @@ taxonomy:
   species:
     - "Humanos"
   polities:
-    - "Velária (uma das Cinco Coroas)"
+    - "Solária (uma das Cinco Coroas)"
   cultures:
     - "Cultura cívico-militar das Estradas Reais"
   ideologies:
@@ -47,7 +47,7 @@ updated_at: "2026-12-13"
 
 ## Panorama político e visual
 
-**Velária** reivindica continuidade administrativa sobre as antigas **Estradas Reais** deixadas pela Coroa Primordial. Seu poder assenta em duas instituições complementares: o **Conselho Solar** (esfera civil e jurídica) e a **Legião da Coroa** (braço militar regular).
+**Solária**, cuja capital é Velária, reivindica continuidade administrativa sobre as antigas **Estradas Reais** deixadas pela Coroa Primordial. Seu poder assenta em duas instituições complementares: o **Conselho Solar** (esfera civil e jurídica) e a **Legião da Coroa** (braço militar regular).
 
 Sua contradição estrutural aparece na própria vida diária: promete restaurar a ordem e a paz imperial enquanto sustenta recrutamento contínuo, censura de fronteira e choque com movimentos internos como a **Irmandade dos Sem-Coroa**.
 
