@@ -31,3 +31,11 @@ O formato segue o padrão cronológico de revisão editorial entre **Paulo Vitor
 - Propostas públicas provisórias: Império de Asterion, Éter primordial, Revolução Etérica e Transformações etéricas. Revisão conjunta pendente; nenhuma mecânica alterada.
 
 - Expansão provisória da história institucional de Asterion e estudos de alternativas políticas e econômicas para revisão conjunta.
+
+
+## 2026-12-15 — Noite Etérica
+- Registrada aprovação criativa de Paulo para Véu Etérico, eterossíntese, fauna e flora ressonantes, Seda Lunar e Anima Nocturna em `docs/noite-eterica-e-anima-nocturna.md`. Status editorial provisório conforme governança vigente; sem spoilers.
+
+- Amplia o documento da Noite Etérica com Paradoxo da Ressonância, Arquitetura Simbiótica, Flutuação Etérica e cinco correntes ideológicas; aprovação criativa de Paulo, status editorial provisório.
+
+- Registra expansionismo estrutural de Mirélion, revisão das correntes pacifistas, fisiologia solar, proteção de fauna, Dermaturgia e paleta azul bioluminescente; aprovação criativa de Paulo, status editorial provisório.
