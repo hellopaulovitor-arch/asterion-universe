@@ -31,3 +31,5 @@ O formato segue o padrão cronológico de revisão editorial entre **Paulo Vitor
 - Propostas públicas provisórias: Império de Asterion, Éter primordial, Revolução Etérica e Transformações etéricas. Revisão conjunta pendente; nenhuma mecânica alterada.
 
 - Expansão provisória da história institucional de Asterion e estudos de alternativas políticas e econômicas para revisão conjunta.
+
+- Aprovação conjunta (Paulo Vitor e Ricardo): função estabilizadora da barreira de Solária e dependência etérica dos povos. Detalhes narrativos reservados não publicados.
