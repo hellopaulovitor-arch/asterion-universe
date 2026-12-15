@@ -2,10 +2,10 @@
 id: "mag-energia-ancestral-e-barreiras"
 title: "Energia Ancestral, Barreiras e Ritos"
 category: "magia"
-status: "provisorio"
+status: "canonico"
 visibility: "public"
 nature: "fact"
-summary: "Síntese pública dos fenômenos mágicos documentados nos dois jogos: a energia ancestral ligada à Grande Calamidade, as barreiras de contenção, o Elixir de Verdemora e o rito local Apressar a Lua."
+summary: "O éter constitui a realidade; as barreiras de Solária estabilizam o ambiente e protegem a vida contra concentrações etéricas excessivas. Sua manutenção depende de éter extraído."
 era: "Trans-era (até Ano 137)"
 tags:
   - "energia-ancestral"
@@ -37,6 +37,7 @@ game_refs:
     ref_id: "rpg:mp-e-barreiras"
     role: "MP, afinidade mágica e barreiras mágicas de contenção"
 sources:
+  - "Decisão conjunta de Paulo Vitor e Ricardo, 2026-12-14"
   - "Diretriz editorial Paulo Vitor (2026-12-13)"
   - "sources/biblia-do-universo-v0.1.md"
   - "sources/rpg-historia-2026-12-13.md"
@@ -44,7 +45,7 @@ sources:
 open_questions:
   - "Unificar ou diferenciar explicitamente a relação causal entre energia ancestral (Calamidade), Elixir de Verdemora (Card Game) e MP/afinidade inata (RPG)."
   - "Definir o alcance do rito 'Apressar a Lua' fora dos limites da Arena."
-updated_at: "2026-12-13"
+updated_at: "2026-12-14"
 ---
 
 ## O que se conhece publicamente
@@ -55,3 +56,11 @@ Nos registros abertos das cinco potências, a prática e contenção mágica man
 2. **Estruturas e barreiras de contenção:** construções e redes arcanas usadas para conter áreas corrompidas e impedir incursões hostis — embora o custo real de mantê-las permaneça opaco para a população comum.
 3. **Elixir de Verdemora:** recurso alquímico processado em **Verdemora**, disputado em fronteiras como o **Vau da Lua** para pactos, armamentos e conjurações.
 4. **Ritos de ciclo e forjas rúnicas:** técnicas regionais como **Apressar a Lua** (capaz de alterar a cadência local do ciclo noturno em campo consagrado) e as engenhocas rúnicas de **Ferrolume**.
+
+## Éter e sobrevivência
+
+Humanos, elfos e anões vivem em concentrações naturais de éter, sem necessidade biológica de extração artificial. Orcs foram transformados pela exposição etérica. Eterianos necessitam de concentrações superiores às humanas e podem absorver éter de outros seres vivos ou de ambientes enriquecidos.
+
+## Barreira de Solária
+
+A barreira é um sistema de estabilização ambiental que reduz a exposição excessiva ao éter, as instabilidades da Ressonância Cósmica, a degradação ecológica e as transformações involuntárias. Sua manutenção exige extração de éter. O funcionamento técnico preciso permanece em estudo.
