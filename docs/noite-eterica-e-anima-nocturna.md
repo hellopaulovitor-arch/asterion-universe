@@ -16,3 +16,23 @@ Descendente da Arte Anímica Asteriana: translucidez, bioluminescência, monumen
 
 ## Questões em aberto
 Limites físicos do Véu, conservação de energia, distribuição geográfica e variação sazonal. Detalhes estratégicos e revelações da campanha não integram este documento público.
+
+## O Paradoxo da Ressonância — A Tragédia Eteriana
+Aprovado por Paulo Vitor em 15/12/2026; status editorial provisório, visibilidade pública. Natureza: fatos ambientais propostos e perspectivas ideológicas explicitamente diferenciadas.
+
+O Véu é um sistema dinâmico: a proliferação de organismos ressonantes aumenta a demanda energética. Quando a reposição local é insuficiente, a estabilidade diminui. Expandir o Véu e absorver energia ambiental adia o colapso, mas transforma ecossistemas e aumenta a demanda futura. Sem expansão ou alternativa sustentável, árvores perdem luminosidade, fauna aérea perde sustentação, construções deixam de regenerar e Eterianos adoecem. A coexistência pacífica é praticamente inviável nas condições conhecidas, não uma impossibilidade metafísica demonstrada. Limites físicos, taxas e alternativas permanecem em investigação.
+
+### Arquitetura Simbiótica
+Edificações cultivadas e transformadas, com cristais, membranas translúcidas e tecidos orgânicos, capazes em alguns casos de crescer, regenerar, respirar e variar transparência. Árvores vivem dentro das construções; animais circulam livremente; organismos luminosos iluminam espaços. Diferentemente da integração ambiental élfica, o ideal eteriano é a união funcional com o ecossistema. A Anima Nocturna expressa essa simbiose.
+
+### Flutuação Etérica
+Correntes atmosféricas em regiões de elevada concentração sustentam organismos adaptados de origem aquática. Medusas celestes, Leviatãs Astrais, cardumes aéreos, raias lunares e corais atmosféricos formam ecossistemas com cadeias alimentares e migrações próprias. A referência visual de medusa translúcida azul com ornamentação metálica delicada orienta a arte, sem estabelecer que toda fauna possua adornos artificiais.
+
+### Correntes ideológicas (perspectivas)
+- Convergencialistas: Noite Eterna, transformação planetária como salvação civilizacional.
+- Expansionistas: expansão territorial para adiar a crise.
+- Conciliadores: negociação e compartilhamento de recursos.
+- Restauracionistas: pesquisa de estabilização sustentável.
+- Abnegacionistas: aceitação da extinção antes de impor a destruição de outras formas de vida.
+
+Mesmo pacifistas reconhecem a necessidade de salvar famílias, fauna, flora e cultura; divergem sobre os meios eticamente admissíveis. A espécie não é moralmente homogênea. A Noite Eterna é uma proposta política e religiosa, não um destino inevitável ou uma solução comprovada. A dependência expansiva reproduz a fragilidade sistêmica do antigo Império.
