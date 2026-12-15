@@ -35,3 +35,5 @@ O formato segue o padrão cronológico de revisão editorial entre **Paulo Vitor
 
 ## 2026-12-15 — Noite Etérica
 - Registrada aprovação criativa de Paulo para Véu Etérico, eterossíntese, fauna e flora ressonantes, Seda Lunar e Anima Nocturna em `docs/noite-eterica-e-anima-nocturna.md`. Status editorial provisório conforme governança vigente; sem spoilers.
+
+- Amplia o documento da Noite Etérica com Paradoxo da Ressonância, Arquitetura Simbiótica, Flutuação Etérica e cinco correntes ideológicas; aprovação criativa de Paulo, status editorial provisório.
