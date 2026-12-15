@@ -71,3 +71,28 @@ A deterioração ambiental comprometia recursos produtivos; as alterações biol
 A mesma Coroa que antes preservava a unidade necessária à competição regional passou a enfrentar uma sociedade cuja estabilidade dependia de sistemas cada vez mais interligados. A centralização progressiva enfraqueceu mecanismos de adaptação que haviam contribuído para a prosperidade imperial.
 
 A desintegração política resultou de crises interligadas, movimentos separatistas e pressões externas. O Ano 0 marca a ruptura da autoridade imperial comum; o acontecimento preciso e o papel da sucessão ainda não estão estabelecidos. A Queda não encerrou a Grande Calamidade: suas consequências permanecem presentes no Ano 137.
+
+
+## Tradição artística imperial — proposta em revisão
+
+## A beleza como manifestação da natureza
+
+Na tradição asteriana, a arte busca revelar a anima — alma ou essência da natureza — através da harmonia dos fluxos contínuos da energia sagrada, chamada éter pelos estudiosos. Beleza e virtude são compreendidas nessa tradição como consonância com a ordem natural, não como prova objetiva da moralidade de um indivíduo.
+
+## Trindade Sagrada
+
+Natureza (vida), astros (ordem celeste) e planeta (matéria e suporte da vida) constituem três dimensões complementares da unidade etérica, não três divindades independentes. A arquitetura ideal procura coexistir com as três: orientação astronômica, integração com vegetação, água e relevo, e respeito aos fluxos naturais.
+
+## Artes e técnicas
+
+- **Vitrais vivos:** materiais sensíveis ao éter animam padrões luminosos e alteram suas cores, especialmente em espaços sagrados.
+- **Cartografia celeste viva:** pigmentos e materiais responsivos representam ciclos, movimentos e registros históricos dos astros.
+- **Escultura anímica:** formas naturais em mármore, porcelana, esmaltes e filigranas delicadas.
+- **Instrumentos de contemplação:** prismas, lentes, caleidoscópios e astrolábios revelam fenômenos naturais.
+- **Ornamentação:** detalhes meticulosos, ouro fino, azul astral, marfim, verdes naturais e opalescência; precisão e reverência acima da ostentação.
+
+## Transformações históricas
+
+Uma interpretação proposta distingue a arte clássica, orgânica e contemplativa, da tendência tardia de monumentalidade e controle tecnológico dos fluxos. A contradição entre reverência à natureza e exploração etérica oferece uma chave de leitura da crise imperial, sem reduzir a Queda a uma causa única.
+
+A denominação interna proposta é Arte Anímica Asteriana. A direção artística geral dos jogos permanece Renascimento Arcano Pós-Apocalíptico.
