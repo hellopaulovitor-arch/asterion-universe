@@ -39,3 +39,7 @@ O formato segue o padrão cronológico de revisão editorial entre **Paulo Vitor
 - Amplia o documento da Noite Etérica com Paradoxo da Ressonância, Arquitetura Simbiótica, Flutuação Etérica e cinco correntes ideológicas; aprovação criativa de Paulo, status editorial provisório.
 
 - Registra expansionismo estrutural de Mirélion, revisão das correntes pacifistas, fisiologia solar, proteção de fauna, Dermaturgia e paleta azul bioluminescente; aprovação criativa de Paulo, status editorial provisório.
+
+## [Em revisão] — 2026-12-16
+
+- Proposta de Ricardo registrada: facção eteriana que propaga a Calamidade (`lore/organizacoes/org-faccao-eteriana-da-calamidade.md`), com status provisório, aguardando aprovação conjunta de Paulo e Ricardo. Sem alteração de cânone ou de mecânicas.
